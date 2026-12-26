@@ -2,6 +2,23 @@
 
 本项目遵循语义化版本号规则，全部版本均提供对应的发布包与 SHA-256 校验摘要。
 
+## [1.0.2] - 2026-12-26
+
+### 修复
+
+- 彻底修复中文模式下切换到「设置 → 显示（Visibility）」页或展开侧边菜单后对应模块变回英文且无法再切回中文的 Bug：
+  - 根因：Flightradar24 部分懒加载 Vue 组件自带 `<i18n global>`（`__i18nGlobal`），挂载时会调用 `i18n.global.mergeLocaleMessage('en', ...)` 把英文词条重新合并进全局词库，同时 `vue-i18n` 内部原地篡改了脚本传入的 `zhEn` 引用。
+  - 修复：拦截并包装 `mergeLocaleMessage` 与 `setLocaleMessage`，将新加载的英文增量同步记录到 `origEn` 并在中文模式下自动叠加中文译文（`overlayZhOntoIncoming`），同时在 `applyLanguage` 中始终传入 `deepClone` 深拷贝防止缓存对象被篡改。
+- 修复侧边菜单底部 4 图标链接（原「订阅资讯简报 / 浏览博客 / 收听播客 / 观看视频」）文字粘连及中文回退宋体问题：
+  - 将 `navigation.subscribe_newsletter` 精简为「订阅简报」，与其他 3 项统一为 4 字。
+  - 注入 `#fr24-zh-style` 样式，为底部 4 项均分宽度与横向间距并指定清晰的无衬线中文字体栈（`"Open Sans", "PingFang SC", "Microsoft YaHei", ...`）。
+
+### 验证
+
+- 在 Chrome 实装页面模拟 `<i18n global>` 的 `mergeLocaleMessage('en', { settings: ... })` 调用，确认 `settings` 节点保持中文不被覆写。
+- 展开侧边菜单截图确认底部 4 图标（`订阅简报` / `浏览博客` / `收听播客` / `观看视频`）各宽 48px、间距 32–33px、字体清晰无粘连。
+- 同时发现侧边菜单 `navigation` 模块也会触发相同的 `<i18n global>` 覆写，本次拦截修复已一并覆盖全站所有同类组件。
+
 ## [1.0.1] - 2026-12-26
 
 ### 优化

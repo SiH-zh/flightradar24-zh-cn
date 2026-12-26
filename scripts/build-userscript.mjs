@@ -271,6 +271,9 @@ const userscript = `// ==UserScript==
   let i18nGlobal = null;
   let origEn = null;
   let zhEn = null;
+  let rawMergeLocaleMessage = null;
+  let rawSetLocaleMessage = null;
+  let isInternalI18nWrite = false;
   let domObserver = null;
   let domPatchScheduled = false;
   let toggleBtn = null;
@@ -305,6 +308,59 @@ const userscript = `// ==UserScript==
       }
     }
     return out;
+  }
+
+  function overlayZhOntoIncoming(incoming, zhMaster) {
+    if (incoming === null || typeof incoming !== 'object') {
+      return (typeof zhMaster === 'string') ? zhMaster : incoming;
+    }
+    if (Array.isArray(incoming)) {
+      if (Array.isArray(zhMaster) && zhMaster.length === incoming.length) {
+        return deepClone(zhMaster);
+      }
+      return deepClone(incoming);
+    }
+    const out = {};
+    for (const k of Object.keys(incoming)) {
+      const iv = incoming[k];
+      const zv = (zhMaster && typeof zhMaster === 'object' && !Array.isArray(zhMaster)) ? zhMaster[k] : undefined;
+      if (zv === undefined) {
+        out[k] = deepClone(iv);
+      } else if (typeof iv === 'string' && typeof zv === 'string') {
+        out[k] = zv;
+      } else if (Array.isArray(iv) && Array.isArray(zv) && iv.length === zv.length) {
+        out[k] = deepClone(zv);
+      } else if (iv && typeof iv === 'object' && !Array.isArray(iv) && zv && typeof zv === 'object' && !Array.isArray(zv)) {
+        out[k] = overlayZhOntoIncoming(iv, zv);
+      } else {
+        out[k] = deepClone(iv);
+      }
+    }
+    return out;
+  }
+
+  function applyZhStyle(enabled) {
+    const id = 'fr24-zh-style';
+    let el = pageDoc.getElementById(id);
+    if (!enabled) {
+      if (el) el.remove();
+      return;
+    }
+    if (!el && (pageDoc.head || pageDoc.documentElement)) {
+      el = pageDoc.createElement('style');
+      el.id = id;
+      el.textContent = [
+        '#aside-main-menu { font-family: "Open Sans", "PingFang SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif; }',
+        '#aside-main-menu > div.bg-gray-1500 > div.grid { column-gap: 6px !important; justify-content: space-between; }',
+        '#aside-main-menu > div.bg-gray-1500 > div.grid > a { flex: 1 1 0%; min-width: 0; padding: 2px; }',
+        '#aside-main-menu > div.bg-gray-1500 > div.grid > a > span { font-size: 12px; line-height: 1.35; white-space: nowrap; font-family: "Open Sans", "PingFang SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif; }',
+      ].join('\\n');
+      (pageDoc.head || pageDoc.documentElement).appendChild(el);
+    }
+  }
+
+  function rebuildZhCatalog() {
+    zhEn = applyOverrides(deepMerge(origEn, ZH_MESSAGES), USER_CUSTOM_OVERRIDES);
   }
 
   function applyOverrides(target, overrides) {
@@ -463,11 +519,19 @@ const userscript = `// ==UserScript==
       }
     }
 
-    if (i18nGlobal && origEn && zhEn) {
-      if (currentLang === 'zh') {
-        i18nGlobal.setLocaleMessage('en', zhEn);
-      } else {
-        i18nGlobal.setLocaleMessage('en', origEn);
+    applyZhStyle(currentLang === 'zh');
+
+    if (i18nGlobal && origEn && zhEn && rawSetLocaleMessage) {
+      isInternalI18nWrite = true;
+      try {
+        // 始终传递深拷贝，防止 vue-i18n 内部 mergeLocaleMessage 原地篡改缓存的 zhEn / origEn
+        if (currentLang === 'zh') {
+          rawSetLocaleMessage('en', deepClone(zhEn));
+        } else {
+          rawSetLocaleMessage('en', deepClone(origEn));
+        }
+      } finally {
+        isInternalI18nWrite = false;
       }
       triggerI18nRefresh(i18nGlobal);
     }
@@ -653,10 +717,54 @@ const userscript = `// ==UserScript==
   function attachI18n(g) {
     if (i18nGlobal === g) return;
     i18nGlobal = g;
+    rawMergeLocaleMessage = g.mergeLocaleMessage.bind(g);
+    rawSetLocaleMessage = g.setLocaleMessage.bind(g);
     origEn = deepClone(g.getLocaleMessage('en'));
-    zhEn = applyOverrides(deepMerge(origEn, ZH_MESSAGES), USER_CUSTOM_OVERRIDES);
+    rebuildZhCatalog();
+
+    // 拦截懒加载组件（如 <i18n global> 的设置/显示页）运行时写入英文覆盖已汉化词库
+    if (!g.__fr24ZhPatched) {
+      g.__fr24ZhPatched = true;
+      g.mergeLocaleMessage = function (locale, message) {
+        if (isInternalI18nWrite || locale !== 'en' || !message || typeof message !== 'object') {
+          return rawMergeLocaleMessage(locale, message);
+        }
+        origEn = deepMerge(origEn, message);
+        rebuildZhCatalog();
+        const payload = currentLang === 'zh'
+          ? overlayZhOntoIncoming(message, zhEn)
+          : deepClone(message);
+        isInternalI18nWrite = true;
+        try {
+          return rawMergeLocaleMessage(locale, payload);
+        } finally {
+          isInternalI18nWrite = false;
+        }
+      };
+
+      g.setLocaleMessage = function (locale, message) {
+        if (isInternalI18nWrite || locale !== 'en' || !message || typeof message !== 'object') {
+          return rawSetLocaleMessage(locale, message);
+        }
+        origEn = deepClone(message);
+        rebuildZhCatalog();
+        const payload = currentLang === 'zh' ? deepClone(zhEn) : deepClone(origEn);
+        isInternalI18nWrite = true;
+        try {
+          return rawSetLocaleMessage(locale, payload);
+        } finally {
+          isInternalI18nWrite = false;
+        }
+      };
+    }
+
     // 防止缺少的临时 locale 触发控制台警告
-    g.setLocaleMessage('__fr24_refresh__', {});
+    isInternalI18nWrite = true;
+    try {
+      rawSetLocaleMessage('__fr24_refresh__', {});
+    } finally {
+      isInternalI18nWrite = false;
+    }
     g.missingWarn = false;
     g.fallbackWarn = false;
     applyLanguage(currentLang);

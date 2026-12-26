@@ -2,7 +2,7 @@
 
 面向 [Flightradar24](https://www.flightradar24.com/) 网页端的专业中文汉化油猴脚本。通过直接注入页面原生的 `vue-i18n` 语言包，精准汉化全站 **92 个模块、5,020 条**界面词条，避免浏览器自带机翻把呼号、注册号、机型代码和航空缩写翻错。
 
-**当前版本：1.0.1** · **油猴脚本** · **MITNC-1.0**
+**当前版本：1.0.2** · **油猴脚本** · **MITNC-1.0**
 
 **[安装 / 更新脚本](https://raw.githubusercontent.com/SiH-zh/flightradar24-zh-cn/main/flightradar24-zh-cn.user.js)** · [打开 Flightradar24](https://www.flightradar24.com/) · [全部版本与发布包](https://github.com/SiH-zh/flightradar24-zh-cn/releases) · [反馈问题](https://github.com/SiH-zh/flightradar24-zh-cn/issues)
 
@@ -102,6 +102,7 @@ npm run release:prepare
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.0.2](https://github.com/SiH-zh/flightradar24-zh-cn/releases/tag/v1.0.2) | 修复懒加载组件（设置/显示页、侧边菜单等）挂载时覆写英文且无法切回的 Bug，并优化侧边菜单底部 4 图标间距与中文字体 |
 | [1.0.1](https://github.com/SiH-zh/flightradar24-zh-cn/releases/tag/v1.0.1) | 将中英切换开关移至右上角世界协调时（`UTC`）左侧，改为双段式 `中 | EN` 亮金选中 / 素白未选中样式 |
 | [1.0.0](https://github.com/SiH-zh/flightradar24-zh-cn/releases/tag/v1.0.0) | 首个正式版：基于原生 `vue-i18n` 注入 5,020 条校准民航中文词条，支持一键 `中 / EN` 切换、防二次机翻与自定义术语覆盖 |
 

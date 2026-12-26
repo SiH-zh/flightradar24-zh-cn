@@ -1,0 +1,549 @@
+{
+  "filters": {
+    "title": "Filters",
+    "tabs": {
+      "categories": "Categories",
+      "custom": "Custom"
+    },
+    "new_filter": "New filter",
+    "remaining": "remaining",
+    "hidden_conditions_short": "{count} hidden",
+    "hidden_conditions": "{count} condition can't be shown or edited here. Saving keeps it. | {count} conditions can't be shown or edited here. Saving keeps them.",
+    "enable_filtering": "Enable filtering",
+    "to_filter_by_aircraft_cat": "To filter by aircraft category, please upgrade to Silver (10 filters), Gold (25) or Business (60).",
+    "aircraft_categories": "Aircraft categories",
+    "deselect_all": "Deselect all",
+    "select_all": "Select all",
+    "or_visit_blog": "Or visit our {link} for a complete guide on how to use filters.",
+    "visit_blog": "Visit our {link} for a complete guide on how to use filters.",
+    "visit_blog_link": "blog",
+    "select_type_of_filter": [
+      "Select the type of filter you",
+      "wish to add."
+    ],
+    "change_imported_filter": "You can change the conditions for the imported filter before saving",
+    "save": "Save",
+    "save_filter": "Save filter",
+    "show_on_map": "Show on map",
+    "cancel": "Cancel",
+    "discard": "Discard",
+    "disable": "Disable",
+    "close": "Close",
+    "edit": "Edit",
+    "edit_with_name": "Edit – {filter_name}",
+    "delete": "Delete",
+    "filter_name": "Filter name",
+    "filter_name_error": "Add a filter name",
+    "filter_min_length_name_error": "Filter name must be at least 3 characters long",
+    "characters_left": "characters left",
+    "delete_filter": "Delete filter",
+    "delete_filter_desc": "Are you sure you want to delete {filter}?",
+    "want_to_clear": "Clear changes",
+    "want_to_clear_desc": "Are you sure you want to clear your changes?",
+    "want_to_save": "Save changes",
+    "want_to_save_desc": "If you return to the previous screen without saving, you will lose your changes.",
+    "filter_with_category_active_title": "Filters with category conditions are currently active",
+    "filter_with_category_active_desc": "To avoid clashing filters, in order to use the category panel, you must either disable your active filter or edit it to remove the category condition.",
+    "invalid_route": "Invalid route",
+    "invalid_route_reason": "You must specify at least one {from} and one {to} condition.",
+    "invalid_route_disclaimer": "If you return to the previous screen, you will lose the current route filter changes.",
+    "filters_disabled_while_editing": "Current active filters are disabled while creating or editing a filter.",
+    "add": "Add",
+    "continue": "Continue",
+    "types": {
+      "callsign": "Call sign",
+      "registration": "Registration",
+      "squawk": "Squawk",
+      "radar": "Radar",
+      "speed": "Ground speed",
+      "altitude": "Barometric altitude",
+      "age": "Aircraft age"
+    },
+    "airports_in_country": "Airports in {country}",
+    "add_filter_by_airline": "Add filter by airline",
+    "find_airline": "Find airline",
+    "enter_airline_name_or_icao_code": "Enter airline name or ICAO code",
+    "enter_airline_name_or_icao_code_desc": "Enter airline name or ICAO code. Separate ICAO codes with a comma e.g. BAW, UAL to filter for multiple airlines.",
+    "results": "results",
+    "cant_find_what_youre_looking_for": "Can't find what you're looking for?",
+    "most_popular_airlines": "Most popular airlines",
+    "try_most_popular_airlines": "Try most popular airline list.",
+    "more": "more",
+    "painted_as": "Painted as",
+    "aircraft_painted_as": "Aircraft painted as",
+    "aircraft_painted_as_desc": "Aircraft wearing an airline's livery, but not necessarily operated by that airline, such as a regional airline operating a flight for a larger airline.",
+    "operating_as": "Operating as",
+    "aircraft_operating_as": "Aircraft operating as",
+    "aircraft_operating_as_desc": "Aircraft operating under an airline's call sign, but not necessarily an aircraft belonging to that airline, such as an aircraft on lease from another airline.",
+    "selected_airline": "Selected airlines",
+    "selected_aircraft": "Selected aircraft",
+    "selected_airport": "Selected airports",
+    "selected_route": "Selected routes",
+    "selected_categoriesfilter": "Selected categories",
+    "no_filters_saved": "You have no saved filters yet",
+    "must_have_account": "To unlock the custom filters feature you must have an account",
+    "account_required": "To use Filters, an account is required.",
+    "create_account": "Create account",
+    "already_have_account": "Already have an account? {login}",
+    "login": "Log in",
+    "add_filter_by_clicking": "Add a filter by clicking the “Add a filter” button below.",
+    "add_filter": "Add new filter",
+    "special": "Special",
+    "selectively_unblocked": "Selectively unblocked",
+    "clear": "Clear",
+    "custom_fleet": "Custom fleet",
+    "unblocked_fleet": "Unblocked fleet",
+    "my_receivers": "Receivers",
+    "limit_notice": {
+      "upgrade": "To add more than 1 filter, upgrade to a {nextPlans} plan. | To add more than {limit} filters, upgrade to {nextPlans} plan.",
+      "upgrade_only_one_left": "To add more than 1 filter, upgrade to a {nextPlans} plan. | To add more than {limit} filters, upgrade to a {nextPlans} plan.",
+      "upgrade_restore_previous_filters": "To restore your previous filters, upgrade to a {nextPlans} plan. | To restore your previous filters, upgrade to a {nextPlans} plan.",
+      "reached": "You have reached the maximum number of filters available. To add more filters please delete an existing one."
+    },
+    "to_use_categories_filters": "To use categories filters, upgrade to a paid plan.",
+    "to_use_advanced_filters": "To use advanced filters, upgrade to a paid plan.",
+    "add_advanced_filter": "Add advanced filter",
+    "categories": {
+      "passenger": [
+        "Passenger",
+        "Commercial aircraft that carry passengers as their primary purpose"
+      ],
+      "cargo": [
+        "Cargo",
+        "Aircraft that carry only cargo"
+      ],
+      "military_and_govt": [
+        "Military or government",
+        "Aircraft operated by military or a governmental agency"
+      ],
+      "business_jets": [
+        "Business jets",
+        "Larger private aircraft, such as Gulfstream, Bombardier, and Pilatus"
+      ],
+      "general_aviation": [
+        "General aviation",
+        "Non-commercial transport flights, including private, ambulance, aerial survey, flight training and instrument calibration aircraft"
+      ],
+      "helicopter": [
+        "Helicopter",
+        "Rotary wing aircraft"
+      ],
+      "lighter_than_air": [
+        "Lighter-than-air",
+        "Lighter-than-air aircraft include gas-filled airships of all kinds"
+      ],
+      "gliders": [
+        "Gliders",
+        "Unpowered aircraft"
+      ],
+      "drones": [
+        "Drones",
+        "Uncrewed aircraft, ranging from small consumer drones to larger UAVs"
+      ],
+      "ground_vehicles": [
+        "Ground vehicles",
+        "Transponder equipped vehicles, such as push-back tugs, fire trucks, and operations vehicles"
+      ],
+      "other": [
+        "Other",
+        "Aircraft appearing on Flightradar24 not classified elsewhere (International Space Station, UFOs, Santa, etc)"
+      ],
+      "non_categorized": [
+        "Non-categorized",
+        "Aircraft not yet placed into a category in the Flightradar24 database"
+      ]
+    },
+    "condition_types": {
+      "airline": "Airline",
+      "aircraft": "Aircraft",
+      "airport": "Airport",
+      "route": "Route",
+      "categoriesfilter": "Categories",
+      "advanced": "Advanced"
+    },
+    "show": {
+      "less": "Less",
+      "more": "+{count} more"
+    },
+    "all_categories": "All categories",
+    "new": "New",
+    "notifications": {
+      "filter_created": "added to filters.",
+      "filter_removed": "removed from filters",
+      "error_filter_created": "Unable to add filter.",
+      "error_filter_updated": "Unable to update filter.",
+      "error_filter_removed": "Unable to remove filter.",
+      "try_again": "Please try again later. If the error persists,",
+      "contact_support": "contact support",
+      "no_aircraft_visible": "No aircraft are visible because all aircraft categories are disabled.",
+      "restore_categories": "Restore all aircraft categories",
+      "filters_disabled_while_editing": "Current active filters are disabled while creating or editing a filter."
+    },
+    "hints": {
+      "callsign": "Call sign can include a combination of letters and numbers, 3-8 characters. Use * at the beginning or end to include all possible combinations, e.g. UAL1* will show all flights that begin with call sign UAL1, *123 will show all flights ending in 123. Use a comma to include multiple call signs, e.g. CPA847,BA55W.",
+      "registration": "Registration can include a combination of letters and numbers, 2 to 12 characters. Use * at the beginning or end to include all possible combinations, e.g. M-* will show all flights that begin with registration M-, *HV will show all flights ending in HV. Use a comma to enter multiple registrations, e.g. D-AIHV,M-ILAN",
+      "squawk": "Squawk has 4 digits from 0 to 7, no letters. Use a comma to enter multiple squawks, e.g. 2000,7000.",
+      "radar": "Radar codes can include a combination of letters and numbers, 5 to 10 characters A-Z, 0-9, and - (hyphen). Use a comma to enter multiple radar codes, e.g. T-KJFK567,F-ESSB2."
+    },
+    "errors": {
+      "callsign": "Call sign can include a combination of letters and numbers, 3 to 8 characters. You can add up to 3 different values.",
+      "registration": "Registration can include a combination of letters and numbers, 2 to 12 characters.",
+      "squawk": "Squawk has 4 digits from 0 to 7, no letters.",
+      "radar": "Radar codes can include a combination of letters and numbers, 5 to 10 characters A-Z, 0-9, and - (hyphen).",
+      "limit": "Individual filters are limited to 100 values. Please create another filter."
+    },
+    "add_filter_by_aircraft": "Add filter by aircraft",
+    "find_aircraft": "Find aircraft",
+    "enter_aircraft_name_or_icao_code": "Enter aircraft ICAO code",
+    "enter_aircraft_name_or_icao_code_desc": "Enter an ICAO code or select from the list below. Filters now show the exact match, e.g. C17 will only show C17s and not C172s as well. Use the * character to show all aircraft matching a partial ICAO code, e.g., B77* for all Boeing 777 models. Separate multiple entries with a comma, e.g., A35*,B789 to see all Airbus A350s and the Boeing 787-9.",
+    "most_popular_aircraft": "Most popular aircraft",
+    "try_most_popular_aircraft": "Try most popular aircraft list.",
+    "add_filter_by_airport": "Add filter by airport",
+    "find_airports": "Find airports",
+    "route_from": "From",
+    "route_to": "To",
+    "enter_airport_name_or_iata_code": "Enter airport name or IATA code",
+    "enter_airport_name_or_iata_code_desc": "Enter an airport name, IATA code or select from the list below. Separate with comma e.g. JFK, ARN to filter multiple airports.",
+    "add_filter_by_route": "Add filter by route",
+    "add_filter_by_category": "Add filter by category",
+    "most_popular_airports": "Most popular airports",
+    "try_most_popular_airports": "Try most popular airports list.",
+    "country": "Country",
+    "inbound": "Inbound",
+    "outbound": "Outbound",
+    "both": "Both",
+    "icao": "ICAO"
+  },
+  "widgets": {
+    "title": "Widgets",
+    "settings": {
+      "airport_disruptions": "Airport Disruptions",
+      "airport_disruptions_desc": "See the top 10 airports with the most cancellations and longest delays.",
+      "drag_n_drop_instructions": "Drag and drop the widget panels by clicking this icon to choose the order in which they appear on the map",
+      "drag_n_drop": "Drag & drop",
+      "already_added": "Already added",
+      "enable_widgets": "Enable widgets",
+      "most_tracked_title": "Most Tracked Flights",
+      "most_tracked_desc": "See the top 10 flights other Flightradar24 users are following right now.",
+      "bookmarks_title": "Bookmarks",
+      "bookmarks_desc": "Add your favorite aircraft, flights, airports and locations in one place.",
+      "last_clicked_title": "Last-Clicked Flights",
+      "last_clicked_desc": "See the last 10 flights you've interacted with on the site.",
+      "statistics_title": "Statistics",
+      "statistics_desc": "The number of aircraft currently tracked by each data source",
+      "tweets_title": "Latest tweets",
+      "tweets_desc": "Latest tweets from our official Flightradar24 Twitter Account",
+      "blog_title": "Latest blog posts",
+      "blog_desc": "Links to our latest blog posts written by industry professionals. Updated every time a new blog post comes out."
+    },
+    "most_tracked_flights": {
+      "title": "Most tracked flights",
+      "help": "See the top 10 flights other Flightradar24 users are following right now.",
+      "no_callsign": "N/A"
+    },
+    "airport_disruptions": {
+      "title": "Airport disruptions",
+      "help": "See the top 10 airports with the most cancellations and longest delays.",
+      "good_traffic": "Good traffic flow",
+      "minor_problems": "Minor problems with some delays or few cancellations.",
+      "major_problems": "Major problems with long delays and several canceled flights.",
+      "weather_not_available": "Weather is currently N/A.",
+      "no_region": "N/A",
+      "variable": "Variable",
+      "calm": "Calm",
+      "disruption_map": "Disruption map"
+    },
+    "bookmarks": {
+      "title": "Bookmarks",
+      "help": "Add your favorite aircraft, flights, airports and locations in one place.",
+      "aircraft": {
+        "title": "Aircraft",
+        "flying": "Flying",
+        "on_ground_at": "On ground at {airport}",
+        "status_na": "Status N/A"
+      },
+      "flights": {
+        "title": "Flights",
+        "eta": "ETA {time}",
+        "not_tracked": "Currently not tracked"
+      },
+      "airports": {
+        "title": "Airports",
+        "wind_calm": "Calm",
+        "wind_variable": "Variable",
+        "weather_not_available": "Weather is currently not available"
+      },
+      "locations": {
+        "title": "Locations"
+      },
+      "actions": {
+        "add_bookmark": "Add bookmark",
+        "reload": "Reload"
+      },
+      "limit_notice": {
+        "upgrade": "To get more than 1 bookmark, please upgrade to a {nextPlans} subscription. | To get more than {limit} bookmarks, please upgrade to a {nextPlans} subscription.",
+        "reached": "You have reached the bookmark limit of {limit}."
+      },
+      "plans": {
+        "basic": "Basic (1)",
+        "silver": "Silver (10)",
+        "gold": "Gold (25)",
+        "business": "Business (60)"
+      },
+      "search": {
+        "select_what_to_bookmark": "Select what you want to bookmark",
+        "already_added": "Already added",
+        "aircraft": "Aircraft",
+        "flight": "Flight",
+        "airport": "Airport",
+        "location": "Location",
+        "characters_left": "0 characters left  | 1 character left  | {n} characters left",
+        "locations_title": "New location",
+        "locations_placeholder": "Name location",
+        "locations_description": "The saved location will be your current position on the map, including zoom.",
+        "locations_submit": "Add location to bookmarks",
+        "locations_error": "Please enter a name for your location",
+        "aircraft_title": "Aircraft registration",
+        "aircraft_placeholder": "Eg. D-AIHV",
+        "aircraft_error": "Incorrect format or non-existing aircraft",
+        "flights_title": "Flight number",
+        "flights_placeholder": "Eg. SQ232 or AM22",
+        "flights_error": "Incorrect format or non-existing flight",
+        "airports_title": "Airport name, IATA or ICAO code",
+        "airports_placeholder": "Eg. London Heathrow or LHR",
+        "airports_error": "Incorrect format or non-existing airport"
+      },
+      "sort": {
+        "sort_by": "SORT BY",
+        "edit": "Edit",
+        "save": "Save",
+        "aircraft_alphabetical": "Registration A-Z",
+        "aircraft_last_added": "Last added",
+        "aircraft_custom": "Custom",
+        "aircraft_status": "Status",
+        "flights_alphabetical": "A-Z",
+        "flights_last_added": "Last added",
+        "flights_custom": "Custom",
+        "flights_status": "Status",
+        "airports_airport_name": "Airport name A-Z",
+        "airports_iata_code": "IATA code A-Z",
+        "airports_last_added": "Last added",
+        "airports_custom": "Custom",
+        "locations_alphabetical": "A-Z",
+        "locations_last_added": "Last added",
+        "locations_custom": "Custom"
+      },
+      "notifications": {
+        "bookmark_created": "added to bookmarks",
+        "bookmark_removed": "removed from bookmarks",
+        "error_bookmark_created": "Unable to add bookmark.",
+        "error_bookmark_removed": "Unable to remove bookmark.",
+        "error_limit_reached_title": "Bookmark limit reached",
+        "error_limit_reached_body": "You have reached the bookmark limit of {limit}. In order to add more, you have to delete other bookmarks.",
+        "try_again": "Please try again later. If the error persists,",
+        "contact_support": "contact support",
+        "error_save_custom_sort": "Couldn't save custom order."
+      },
+      "no_data": {
+        "aircraft": {
+          "title": "Add an aircraft to bookmarks!",
+          "content": "Add an aircraft by clicking the Add bookmark button below or by clicking the star at the top of a flight panel anywhere on the site."
+        },
+        "flights": {
+          "title": "Add a flight to bookmarks!",
+          "content": "Add a flight by clicking the Add bookmark button below or by clicking the star at the top of a flight panel anywhere on the site."
+        },
+        "airports": {
+          "title": "Add an airport to bookmarks!",
+          "content": "Add an airport by clicking the Add bookmark button below or by clicking the star icon at the top of an airport panel anywhere on the site."
+        },
+        "locations": {
+          "title": "Add a location to bookmarks!",
+          "content": "Add a location by clicking the Add bookmark button below. The saved location will be your current position on the map, including zoom."
+        }
+      },
+      "not_allowed": {
+        "content": "Create a free Flightradar24 account to add one bookmark or upgrade to a {nextPlans} subscription to add a higher number of items."
+      }
+    },
+    "last_clicked": {
+      "title": "Last-clicked flights",
+      "help": "See the last 10 flights you've interacted with on the site.",
+      "no_flights": "No clicked flights yet.",
+      "click_on_flight": "Click on a flight on the map to start seeing your last-clicked flights on this widget.",
+      "clear_list": "Clear list"
+    },
+    "statistics": {
+      "title": "Statistics",
+      "help": "The number of flights currently tracked by each data source.",
+      "help_playback": "The number of aircraft tracked by each data source at the given date and time.",
+      "data_source": "Data source",
+      "view": "View",
+      "global": "Global",
+      "total": "TOTAL",
+      "daily_flight_tracking_statistics": "Daily flight tracking statistics",
+      "types": {
+        "adsb": "Terrestrial ADS-B",
+        "mlat": "Terrestrial MLAT",
+        "aireon": "Space based ADS-B",
+        "satellite": "Space based ADS-C",
+        "faa": "ASDE-X",
+        "uat": "UAT",
+        "aus": "Australia radar",
+        "spidertracks": "Spidertracks",
+        "flarm": "OGN/Flarm",
+        "estimated": "Estimations",
+        "other_data_source": "Other"
+      }
+    },
+    "tweets": {
+      "title": "Tweets",
+      "more": "More",
+      "follow_us": "Follow us on Twitter"
+    },
+    "blog_posts": {
+      "title": "Blog posts",
+      "more": "More"
+    }
+  },
+  "views": {
+    "common": {
+      "link_separate_window": "Link opens in a separate window",
+      "filter": "Filter",
+      "errors": {
+        "loading_data": "An error occurred. Please try again.",
+        "something_went_wrong": "Something went wrong",
+        "reload": "Reload"
+      },
+      "settings": {
+        "columns_show_hide": "Columns show/hide",
+        "columns": {
+          "icao": "Icao 24-bit address",
+          "registration": "Registration",
+          "aircraft": "Aircraft type",
+          "callsign": "Call sign",
+          "flight": "Flight",
+          "from": "From",
+          "to": "To",
+          "fromTo": "From/To",
+          "altitude": "Barometric altitude",
+          "speed": "Speed",
+          "vspeed": "Vertical speed",
+          "heading": "Heading",
+          "squawk": "Squawk",
+          "std": "STD",
+          "atd": "ATD",
+          "sta": "STA",
+          "eta": "ETA",
+          "progress": "Progress",
+          "live": "",
+          "airline": "Airline",
+          "schedule": "Scheduled",
+          "scheduleStatus": "Status"
+        }
+      },
+      "tooltips": {
+        "min_2_columns": "You can view a minimum of two columns at a time. Select and deselect the columns to change your preference.",
+        "max_8_columns": "You can view a maximum of eight columns at a time. Select and deselect the columns to change your preference.",
+        "columns": {
+          "icao": "ICAO 24-bit address",
+          "registration": "Aircraft registration",
+          "aircraft": "Aircraft type",
+          "flight": "Flight number",
+          "from": "Origin",
+          "to": "Destination",
+          "altitude": "Barometric altitude",
+          "vspeed": "Vertical speed",
+          "std": "Scheduled time of departure",
+          "atd": "Actual time of departure",
+          "sta": "Scheduled time of arrival",
+          "eta": "Estimated time of arrival",
+          "progress": "Flight progress",
+          "schedule": "Scheduled time"
+        },
+        "filter": "Filter",
+        "settings": "Settings"
+      },
+      "columns": {
+        "icao": "24-bit",
+        "registration": "Reg.",
+        "aircraft": "Type",
+        "callsign": "Call sign",
+        "flight": "Flight",
+        "from": "From",
+        "to": "To",
+        "altitude": "Alt.",
+        "fromTo": "From/To",
+        "speed": "Speed",
+        "vspeed": "V. speed",
+        "heading": "Heading",
+        "squawk": "Squawk",
+        "std": "STD",
+        "atd": "ATD",
+        "sta": "STA",
+        "eta": "ETA",
+        "progress": "Progress",
+        "live": "",
+        "airline": "Airline",
+        "schedule": "Time",
+        "scheduleStatus": "Status"
+      }
+    },
+    "listView": {
+      "title": "Aircraft on map",
+      "subtitle": "List view"
+    },
+    "fleetView": {
+      "subtitle": "Fleet view",
+      "settings": {
+        "list": "Aircraft list",
+        "live_flights_only": "Live flights only",
+        "map": "Map",
+        "show_on_map": "Show on map",
+        "show_on_map_all": "All aircraft",
+        "show_on_map_highlight": "Highlight fleet",
+        "show_on_map_only": "Fleet only"
+      }
+    },
+    "airportView": {
+      "title": "Airport view",
+      "departures": "Departures",
+      "arrivals": "Arrivals",
+      "settings": {
+        "mode": "View",
+        "mode_arrivals_departures": "Arrivals/Departures",
+        "mode_arrivals": "Arrivals",
+        "mode_departures": "Departures",
+        "automatic_refresh": "Automatic refresh",
+        "automatic_refresh_off": "Off",
+        "automatic_refresh_minutes": "{minutes} min",
+        "map": "Map",
+        "default_zoom": "Default airport zoom level",
+        "show_airport_flights": "Show airport flights only",
+        "airport_radius_circles": "Airport radius circles",
+        "circles": "Circles",
+        "circles_color": "Circles color",
+        "circles_distance": "Circles distance (NM)",
+        "automatic_flight_shuffle": "Automatic flight shuffle",
+        "shuffle": "Shuffle",
+        "shuffle_speed": "Shuffle speed",
+        "shuffle_speed_seconds": "{seconds}s"
+      },
+      "tooltips": {
+        "scroll_to_current_time": "Scroll to current time"
+      },
+      "change_airport": "Change airport",
+      "flightScheduleStatus": {
+        "estimated_departure": "Estimated dep. {time}",
+        "estimated_arrival": "Estimated arr. {time}",
+        "landed": "Landed {time}",
+        "departed": "Departed {time}",
+        "unknown": "Unknown",
+        "canceled": "Canceled",
+        "diverted": "Diverted",
+        "scheduled": "Scheduled {time}",
+        "delayed": "Delayed {time}"
+      }
+    }
+  }
+}

@@ -1,0 +1,1751 @@
+{
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "continue_with": "Continue with {provider}",
+    "login_with_email": "Log in with email",
+    "login_with": "Log in with",
+    "or_with_email": "Or with email",
+    "or_your_fr24": "Or your Flightradar24 account",
+    "remember_me": "Remember me",
+    "create_account": "Create account",
+    "dont_have_an_account": "Don't have an account?",
+    "login": "Log in",
+    "sign_up": "Sign up",
+    "profile": "Profile",
+    "subscription_plan": "Subscription plan",
+    "subscription_cycle": {
+      "monthly": "monthly",
+      "annual": "annual",
+      "biennial": "biennial"
+    },
+    "subscription_plans": {
+      "guest": "Guest",
+      "free": "Free",
+      "basic": "Free",
+      "silver": "Silver",
+      "gold": "Gold",
+      "business": "Business",
+      "commercial": "Commercial",
+      "feeder": "Feeder",
+      "contributor": "Contributor",
+      "contributor_short": "Contrib."
+    },
+    "change_subscription_plan": "Change subscription plan",
+    "contributor_plan_name_change": {
+      "message": "Your plan name has changed to {name}. You have access to all the same features as before.",
+      "name": "Contributor plan"
+    },
+    "or": "Or",
+    "log_out": "Log out",
+    "my_account": "My account",
+    "custom_fleets": "Fleets",
+    "billing": "Plan and billing",
+    "email_alerts": "Email alerts",
+    "users": "Users",
+    "non_web_user_notice": "Your subscription was purchased through {platform}. Please refer to your {platform} account for subscription related matters.",
+    "my_data_sharing": "Data sharing",
+    "change_feeder_username": {
+      "change_data_sharing_username": "Change data sharing username"
+    },
+    "registration_platforms": {
+      "ios": "Apple",
+      "android": "Google"
+    },
+    "recovery": {
+      "forgot_password": "Forgot Password?",
+      "enter_email": "Enter your email in order to request a new password.",
+      "request_new_password": "Request new password",
+      "success": "If you have an account associated with this email address, we will send you an email with further instructions.",
+      "error": {
+        "enter_email_address": "Please input your e-mail address.",
+        "wrong_email_format": "Wrong e-mail address. Please enter valid e-mail address.",
+        "invalid_email": "Could not find the e-mail in our database.",
+        "unknown": "An error occurred. Please try again later."
+      }
+    },
+    "change_password": {
+      "link_change": "Change password",
+      "link_create": "Create password"
+    },
+    "change_email": {
+      "title": "Change Email Address",
+      "new_email": "New email",
+      "repeat_new_email": "Repeat new email",
+      "current_email": "Current email",
+      "current_password": "Current password",
+      "cancel": "Cancel",
+      "submit": "Change email",
+      "success": "Change to {email} requested. Please check your inbox to complete this change.",
+      "error": {
+        "wrong_password": "Incorrect password",
+        "mismatch_email": "New email do not match",
+        "invalid_email_format": "Email format is invalid",
+        "email_taken": "This email address is already in use.",
+        "too_many_attempts": "Too many attempts. Please try again in a minute.",
+        "unknown": "An error occurred. Please try again later."
+      }
+    },
+    "email_verify": {
+      "modal_text": "The email address associated with this account {email} has not yet been verified. Please check your inbox for the verification email and click the link to verify.",
+      "having_trouble": "Having trouble?",
+      "contact_support": "Contact support",
+      "or": "or",
+      "update_your_email": "Update your email",
+      "resend_verification_link": "Resend verification link",
+      "verification_link_sent": "Verification link has been sent",
+      "unknown": "An error occurred. Please try again later."
+    },
+    "successfully_logged_in": "Account successfully logged in!",
+    "successfully_created": "Account successfully created."
+  },
+  "errors": {
+    "feature_not_available_mobile": "{feature} is not available on mobile browsers or the app. Please use a tablet or desktop with a screen width of at least 1024px to access this feature.",
+    "feature_not_available_screen": "{feature} is not supported on screens smaller than 1024px wide. Please use a larger screen to access this feature.",
+    "feature_not_available_generic": "{feature} is not available.",
+    "unrecognized_feature_not_available_mobile": "This feature is not available on mobile browsers or the app. Please use a tablet or desktop with a screen width of at least 1024px to access this feature.",
+    "unrecognized_feature_not_available_screen": "This feature is not supported on screens smaller than 1024px wide. Please use a larger screen to access this feature.",
+    "unrecognized_feature_not_available_generic": "This feature is not available.",
+    "enter_email_address": "Please enter a valid email.",
+    "enter_password": "Please enter password.",
+    "enter_password_between": "Please enter a password that is between 7 and 255 characters in length.",
+    "wrong_email_format": "Wrong e-mail address. Please enter valid e-mail address.",
+    "wrong_credentials": "Wrong username or password",
+    "something_went_wrong": [
+      "Something went wrong",
+      "we couldn't load the data."
+    ],
+    "loading_data_error": "Loading data error",
+    "cant_find_aircraft": "Can't find aircraft data for flight: {id}",
+    "cant_find_airport": "Can't find airport data for",
+    "invalid_captcha": "Invalid reCAPTCHA. Please reload the page and try again.",
+    "weak_password": "Please enter a password that is between 7 and 64 characters in length.",
+    "invalid_email": "Correct email is required to access account and reset password.",
+    "existing_email": "This email already exists {forgot_password} or {log_in}",
+    "reset_password": "Reset your password",
+    "something_wrong_reload_page": "Something went wrong, we couldn't load the data. Try reloading the page."
+  },
+  "plans": {
+    "basic": "Free",
+    "silver": "Silver",
+    "gold": "Gold",
+    "business": "Business",
+    "contributor": "Contributor"
+  },
+  "subscriptions": {
+    "upgrade": "Upgrade {'|'} Learn more",
+    "upgrade_short": "Upgrade",
+    "seven_days_free_trial_learn_more": "7 days free trial {'|'} Learn more",
+    "seven_day_free_trial_learn_more": "7-day free trial {'|'} Learn more",
+    "upgrade_seven_days_free_trial": "Upgrade {'|'} 7-day free trial",
+    "try_free_for_7_days": "Try free for 7 days",
+    "seven_day_free_trial": "7-day free trial",
+    "learn_more": "Learn more",
+    "upgrade_now": "Upgrade now",
+    "upgrade_not_available": "Upgrade not available",
+    "subscription_plans_cta": "See all subscription plans",
+    "available_with_upgrade": "Available with upgrade",
+    "learn_more_about_subscriptions": "Learn more about subscriptions",
+    "create_fr24_subscription": "Create free Flightradar24 account"
+  },
+  "free_trial": {
+    "custom_alerts": {
+      "name": "Custom alerts",
+      "description": "Create up to 25 for flights, airlines, aircraft or registrations"
+    },
+    "no_ads": {
+      "name": "No ads",
+      "description": "Remove ads for less disruption plus a smoother and faster performance"
+    },
+    "flight_history": {
+      "name": "Flight history",
+      "description": "Access 365 days of past flight history, aircraft history and playback"
+    },
+    "additional_charts": {
+      "name": "Additional charts",
+      "description": "Unlock detailed aeronautical charts and weather layers"
+    }
+  },
+  "sessionSuspended": {
+    "title": "Your session has timed out",
+    "reason": "To conserve data bandwidth, Flightradar24.com times out after {minutes} minutes. Please reload this page to get another {minutes} minutes.",
+    "upgradeAd": "Upgrade to a subscription plan and join over 1 million subscribers enjoying uninterrupted sessions along with the following benefits:",
+    "upgradeBenefits": [
+      "Ad-free high-speed performance",
+      "Bookmark up to 60 flights, aircrafts, airports or positions",
+      "Create up to 60 custom alerts for flights",
+      "Access to up to 3 years of past flight history",
+      "Access to live aviation weather conditions",
+      "Additional aircraft details and extended history",
+      "Access to detailed aeronautical charts",
+      "Up to 50 premium-only benefits"
+    ],
+    "freeTrialInfo": "Free trial can only be used once.",
+    "membershipInfo": "No payment now. Cancel anytime."
+  },
+  "waiting_room": {
+    "title": "Welcome to Flightradar24",
+    "description": [
+      "We are seeing higher than usual volumes on the site. As a temporary measure, in order to prevent crashing the servers and to protect the integrity of the flight data we offer, there is a waiting room to control the number of users accessing the site. Paying subscribers will be given priority to access our services.",
+      "Our engineers are continuing to work hard to further increase the capacity of our servers.",
+      "Thank you for supporting Flightradar24. We apologize for any inconvenience this has caused."
+    ],
+    "login_title": "Log in or create account",
+    "login_description": "Please log in with your subscription account or create a paid account to access Flightradar24 directly.",
+    "login_btn_text": "Log in or create account",
+    "continue_title": "Continue as a free user",
+    "continue_description": "This may mean longer waiting times",
+    "continue_btn_text": "Continue"
+  },
+  "promo": {
+    "get_more_from_flightradar": "Get more from Flightradar24",
+    "upgrade_today": "Upgrade today to get access to more features and data.",
+    "already_have_an_account": "Already have an account?",
+    "login_here": "Log in here",
+    "see_all_subscription_plan": "See all subscription plans",
+    "free_trial_text": "Free trial can only be used once. Commitment free. Cancel anytime.",
+    "android_user_upgrade": "Your subscription was purchased through Google Play. Please refer to Google Play for subscription related matters.",
+    "ios_user_upgrade": "Your subscription is linked to your Apple ID on iOS. Visit Subscriptions in your Apple ID to upgrade or make changes.",
+    "start_free_trial": "Start 7-day free trial",
+    "annual_gold_subscription": "Annual Gold subscription",
+    "commitment_free_cancel_anytime": "No payment now. Cancel anytime.",
+    "then_price_year": [
+      "Then",
+      "/year"
+    ],
+    "try_gold_plan_for_free": "Try Gold plan for free",
+    "join_and_access_features": "Join over 500,000 subscribers and get access to 60+ premium-only features including:",
+    "unable_to_load_video": "Unable to load video ad. Please try again later.",
+    "unable_to_load_video_privacy_preferences": "TIP: for a higher chance of getting a rewarded ad, change your ad preferences in the",
+    "unable_to_load_video_privacy_preferences_link": "Privacy preference center.",
+    "campaign_ends": "Ends",
+    "campaign_ends_on": "Offer ends {date}",
+    "campaign_offer_unavailable": "This offer is no longer available.",
+    "campaign_offer_free_accounts_only": "This offer is only available to free accounts."
+  },
+  "cookie_consent": {
+    "about_title": "About Flightradar24",
+    "about_desc": "Flightradar24 is a global flight tracking service that provides you with real-time information about thousands of aircraft around the world. Flightradar24 tracks 180,000+ flights, from 1,200+ airlines, flying to or from 4,000+ airports around the world in real time. Our service is currently available online and for your iOS or Android device.",
+    "cookie_title": "This site uses cookies",
+    "cookie_desc": {
+      "main": "By using this site, you agree to the use of cookies. Please see our {privacy_policy} for more information including a full list of cookies used.",
+      "list": [
+        "We use third-party cookies for analytics tracking. We use data gathered from tracking to understand user behavior and to help us improve the website.",
+        "We use our own cookies to store session and settings data."
+      ]
+    },
+    "privacy_policy": "Privacy Policy",
+    "cookie_accept_button": "Accept Cookies"
+  },
+  "update_consent": {
+    "title": "Welcome to Flightradar24",
+    "text": "We have updated our {privacy_policy}. The main change includes: an update of data processors used by Flightradar24 to support our product and service. We encourage you to read these in full. If you have any queries please feel free to {contact_us}. By continuing to use Flightradar24.com, you agree to our {terms_of_service} and {privacy_policy_end}",
+    "privacy_policy": "Privacy Policy",
+    "contact_us": "contact us",
+    "terms_of_service": "Terms of Service"
+  },
+  "cookies": {
+    "accept_toast": [
+      "You can manage your privacy settings by going to",
+      "Manage preferences",
+      "in the hamburger menu."
+    ]
+  },
+  "privacy_policy": {
+    "content": "Content",
+    "last_updated": "Last updated"
+  },
+  "ad_providers": {
+    "url": "URL",
+    "provider": "Provider",
+    "more_info": "More info",
+    "less_info": "Less info",
+    "error_text": "Failed to load list content."
+  },
+  "user": {
+    "confirm": {
+      "email_confirmed": "Email confirmed",
+      "error_verifying_email": "Error verifying email",
+      "continue_to_flightradar": "Continue to Flightradar24",
+      "successfully_verified": "successfully verified.",
+      "email_successfully_verified": "Your email address was successfully verified."
+    },
+    "recover": {
+      "title": "Password reset",
+      "new_password": "New password",
+      "confirm_password": "Confirm new password",
+      "submit": "Change password",
+      "success": "Password successfully changed",
+      "error": {
+        "empty": "Please enter your password",
+        "length": "Please enter a password that is between 7 and 64 characters in length.",
+        "mismatch": "Passwords don't match"
+      }
+    },
+    "recover_expired": {
+      "title": "This link has expired",
+      "message": "This password reset link has expired or was already used. Request a new one and we will email it to {email}.",
+      "send_new_link": "Send a new reset link",
+      "invalid_title": "This link is not valid",
+      "invalid_message": "This password reset link is incomplete or has expired. Request a new one and we will email it to you.",
+      "request_new_link": "Request a new reset link"
+    },
+    "newsletter": {
+      "form_title": "Get email updates from Flightradar24",
+      "yes_email_updates": "Yes, I want email updates from Flightradar24:",
+      "no_email_updates": "No thanks, I don’t want updates from Flightradar24",
+      "occasional_updates": "Occasional updates of the latest features and exclusive offers",
+      "weekly_updates": "A weekly round-up of the latest aviation news every Friday",
+      "submit_button": "Submit",
+      "privacy_policy": "We do not share your personal details with anyone. You can change your email preferences at any time. Read our {link_text} here.",
+      "privacy_policy_link_text": "Privacy policy.",
+      "success_text": "You have successfully selected your email preferences. You can update these anytime in your account.",
+      "error_text": "An error has occured while saving your email preferences.",
+      "continue_to_flightradar_btn": "Continue to Flightradar24",
+      "submitted": "Submitted!"
+    },
+    "subscription_activated": "{plan} subscription activated",
+    "basic_account_created": "Free account created",
+    "access_subscription": "To access your subscription on your phone or tablet, we recommend that you download the Flightradar24 app.",
+    "access_basic": "To access your account on your phone or tablet, we recommend that you download the Flightradar24 app.",
+    "business_account_submitted_title": "Business invoice request submitted",
+    "business_account_submitted_text": "A member of our Business team will be in touch to approve your invoice request and activate your account within three working days."
+  },
+  "involuntary_churn": {
+    "dear_customer": "Dear customer",
+    "action_required": "Action required: there is an issue with your payment method",
+    "up_for_renewal": [
+      "Your Flightradar24 subscription is up for renewal but we encountered a problem whilst attempting to process your payment.",
+      "This is likely due to incorrect or outdated payment details. Please update your payment details to continue your subscription."
+    ],
+    "suspended": [
+      "Your Flightradar24 subscription has been suspended because we encountered a problem whilst attempting to process your payment.",
+      "A potential cause of this issue may be insufficient funds in your account or that the credit card used has since expired. Please log into your account to update your details and reinstate your subscription."
+    ],
+    "update_payment_method": "Update payment method"
+  },
+  "jetphotos_promo": {
+    "title": "Want to view more aviation photos?",
+    "description": "Visit JetPhotos today to access more than 6 million high-quality photos of all types of aircraft."
+  },
+  "grid": {
+    "create_account": "Create account",
+    "start_free_trial": "Start 7-day free trial",
+    "most_popular": "Most popular",
+    "free_users_desc": "The limited number of features available to users without a subscription.",
+    "contributors_desc": "For ADS-B data sharers. {apply_for_free_receiver} or {build_your_own_receiver}.",
+    "apply_for_free_receiver": "Apply for a FREE receiver",
+    "build_your_own_receiver": "Build your own receiver",
+    "share_data_with_your_existing_receiver": "Share data with your existing receiver",
+    "already_a_contributor": "Already a contributor?",
+    "plans_names": {
+      "guest": "Guest",
+      "free": "Free",
+      "free_users": "Free users",
+      "basic": "Basic",
+      "silver": "Silver",
+      "gold": "Gold",
+      "business": "Business",
+      "commercial": "Commercial",
+      "feeder": "Feeder",
+      "contributor": "Contributors"
+    }
+  },
+  "featureLocks": {
+    "feature_is_available_with": "{feature} is available with a {plans} plan{suffix}.",
+    "the_feature_is_available_with": "The @:featureLocks.feature_is_available_with",
+    "upgrade_to": "Upgrade to {plan}",
+    "aircraft_label": {
+      "title": "Aircraft text labels",
+      "description": "Choose what information travels with the aircraft icons. Add identifiers like call sign, flight number or registration and include additional information like type & registration, altitude & speed or origin & destination. The number of text labels you are able to view depends on your subscription plan."
+    },
+    "aircraft_label_logo_text_row": {
+      "title": "Aircraft logo and text",
+      "description": "Add multiple labels to the aircraft that display as it moves on the map including logo and one text field from a selection of 11 including flight number and speed."
+    },
+    "aircraft_label_flag": {
+      "title": "Display flags",
+      "description": "Add the country of registration flag to the aircraft that displays as it moves on the map and one text field from a selection of 11 including flight number and speed."
+    },
+    "high_altitude_charts": {
+      "title": "High altitude charts",
+      "description": "See navigational waypoints and airways for high altitude flights overlaid on map."
+    },
+    "low_altitude_charts": {
+      "title": "Low altitude charts",
+      "description": "See navigational waypoints and airways for low altitude flights overlaid on map."
+    },
+    "atc_boundaries": {
+      "title": "ATC boundaries",
+      "description": "See which air traffic controllers are currently responsible for a flight with worldwide Flight Information Region (FIR) and Upper Information Region (UIR) boundaries overlaid on a live map. The current ATC area for an individual flight is also shown in the flight information box for that flight.",
+      "available_text": "ATC boundaries feature is available with a {plans} plan{suffix}."
+    },
+    "navaids": {
+      "title": "Navaids",
+      "description": "See navigational aids, which are radio beacons that help pilots navigate, overlaid on the map.",
+      "available_text": "The Navaids feature is available with a {plans} plan{suffix}."
+    },
+    "oceanic_tracks": {
+      "title": "Oceanic tracks",
+      "description": "Unlock oceanic tracks on a live map and see how flights follow them to safely navigate over open ocean. Including large ocean areas such as the Atlantic and Pacific Oceans, see how organized flight tracks stay safely separated when outside contact with air traffic control. The tracks are updated twice daily to take wind and weather into account.",
+      "available_text": "The Oceanic tracks feature is available with a {plans} plan{suffix}."
+    },
+    "current_weather": {
+      "title": "Current weather",
+      "description": "Unlock current weather including temperature and sky conditions for over 3,000 airports worldwide overlaid on a live map."
+    },
+    "cloud": {
+      "title": "Cloud",
+      "description": "View global IR satellite generated cloud cover on a map refreshed every 60 minutes."
+    },
+    "total_precipitation": {
+      "title": "Total precipitation",
+      "description": "Unlock current global precipitation overlaid on a live map. The total precipitation layer is refreshed 12 times a day."
+    },
+    "intense_precipitation": {
+      "title": "Intense precipitation",
+      "description": "View areas of intense precipitation overlaid on a live map. Generated by Global Radar, this layer is refreshed every 30 minutes to give you a near-live impact on flights."
+    },
+    "north_american_radar": {
+      "title": "North American radar",
+      "description": "Access the North American Radar, a high-resolution mosaic image of radars covering the continental US, Alaska, Hawaii, Puerto Rico, and the southern portion of Canada. High-resolution North American Radar combines 1 km resolution with frequent updates for the best weather detail and timelines."
+    },
+    "australian_radar": {
+      "title": "Australian radar",
+      "description": "Access the Australian radar, a composite image of precipitation throughout Australia at 2 km resolution."
+    },
+    "winds": {
+      "title": "Winds",
+      "description": "See wind speed and direction on our live map in increments of 1,000 feet from 1,000 to 51,000 feet. Displayed in either wind barbs or a color gradient. The winds layer is refreshed 12 times a day.",
+      "available_text": "The Winds feature is available with a {plans} plan{suffix}."
+    },
+    "lightning": {
+      "title": "Lightning",
+      "description": "View recorded lightning strikes updated every 15 minutes on a live map."
+    },
+    "airmet": {
+      "title": "AIRMETs/SIGMETs",
+      "description": "Access AIRMETs/SIGMETs as issued by authorities to forecast potentially hazardous significant weather events. These are refreshed every 30 min. Click on an AIRMET/SIGMET to see the full text.",
+      "available_text": "The AIRMETs/SIGMETs feature is available with a {plans} plan{suffix}."
+    },
+    "high_level_weather": {
+      "title": "High-level significant weather",
+      "description": "View recorded lightning strikes updated every 15 minutes on a live map."
+    },
+    "icing": {
+      "title": "Hi-res icing",
+      "description": "View high-resolution forecasts of icing severity up to 36 hours ahead. Icing severity is categorized as none, trace, light, moderate, or severe. Flight levels covered range from 6,000 to 30,000 ft.",
+      "available_text": "High-res icing is available with a {plans} plan{suffix}."
+    },
+    "turbulence": {
+      "title": "Hi-res turbulence",
+      "description": "View high-resolution turbulence at various altitudes up to 36 hours ahead. Flight levels covered range from 10,000 to 45,000 ft. Turbulence potential is categorized as none, light, moderate or severe.",
+      "available_text": "High-res turbulence is available with a {plans} plan{suffix}."
+    },
+    "fullscreen": {
+      "title": "Full-screen view",
+      "description": "Want to see even more flights on screen? Hide the top and left menu bars with full-screen mode."
+    },
+    "last_clicked_flights": {
+      "title": "Last-clicked flights",
+      "description": "See the last 10 flights you've interacted with on the site."
+    },
+    "inflight_wind_conditions": {
+      "title": "Inflight Wind Conditions",
+      "description": "See if a flight is flying with the wind or against it. View the wind speed and direction reported directly from the aircraft.",
+      "available_text": "Inflight wind conditions feature is available with a {plans} plan{suffix}."
+    },
+    "aircraft_age": {
+      "title": "Aircraft age",
+      "description": "Wondering if an aircraft is brand new or 20 years old? See the age of the aircraft you're tracking and when it first flew."
+    },
+    "aircraft_country": {
+      "title": "Aircraft country of registration",
+      "description": "See the country of registration for each aircraft on the flight info panel."
+    },
+    "gps_altitude": {
+      "title": "GPS altitude",
+      "description": "The aircraft's altitude reported by GPS, based on an ellipsoid of the entire earth and not necessarily indicative of altitude above ground."
+    },
+    "vertical_speed": {
+      "title": "Vertical speed",
+      "description": "See how quickly an aircraft is ascending or descending."
+    },
+    "aircraft_serial_number": {
+      "title": "Aircraft serial number",
+      "description": "See the aircraft's unique manufacturer's serial number (MSN), which stays the same even when an aircraft's registration changes."
+    },
+    "squawk_code": {
+      "title": "Squawk code",
+      "description": "A four-digit code assigned to a flight by air traffic control to match the flight to its radar screens."
+    },
+    "fir_uir": {
+      "title": "FIR/UIR",
+      "description": "See which air traffic controllers are currently responsible for a flight thanks to worldwide Flight Information Region (FIR) and Upper Information Region (UIR) data."
+    },
+    "temperature": {
+      "title": "Temperature",
+      "description": "See the outside air temperature reported directly from the aircraft."
+    },
+    "indicated_airspeed": {
+      "title": "Indicated airspeed",
+      "description": "Indicated airspeed is the speed of the aircraft through the air taken directly from airspeed indicator without any corrections for temperature or pressure."
+    },
+    "mach": {
+      "title": "Mach",
+      "description": "A Mach number is the ratio of true airspeed to the speed of sound at the altitude of a given flight."
+    },
+    "true_airspeed": {
+      "title": "True airspeed",
+      "description": "True airspeed is the airspeed of an aircraft corrected for position and instrument error and taking pressure and temperature into account."
+    },
+    "3d_view": {
+      "title": "Enable 3D view",
+      "description": "Follow an ultra-realistic 3D model including the airline livery over high-resolution earth imagery.",
+      "available_text": "Unlimited access to 3D view is available with any paid Flightradar24 plan",
+      "rewardTitle": "Or watch videos to unlock 3D view sessions",
+      "watchVideoAndUnlock": "Or watch videos to unlock 3D view sessions",
+      "watchVideo": "Watch a video",
+      "getSessions": "Get { count } session | Get { count } sessions",
+      "adBlocker": "It looks like you’re using an ad blocker. Please disable it in order to load the video.",
+      "note": "Note",
+      "noteText": "Not all aircraft models and liveries are currently available. For a full list of available models and liveries included, see our",
+      "noteLink": "blog post"
+    },
+    "aircraft_on_ground": {
+      "title": "Aircraft on ground",
+      "description": "Access a list of aircraft tracked as landed at a particular airport. An aircraft will remain on the list until we can confirm that it has departed from the airport.",
+      "available_text": "The Aircraft on ground feature is available with a Silver plan (last 7 days), Gold plan (last 30 days) or Business plan (last 90 days)."
+    },
+    "airport_view": {
+      "title": "Airport view",
+      "description": "Access custom views for commercial airports around the world showing a map view, arrivals and departure information.",
+      "available_text": "Airport view is available with a {plans} plan{suffix}."
+    },
+    "airport_history": {
+      "title": "Airport flight history",
+      "description": "See historical takeoff and landing data for each airport, including airline, call sign, flight number, aircraft type, flight time and runway. Plus, see the last four landings and takeoffs for your chosen airport. How far back you're able to go depends on your subscription level. Runway data is only available with a Business subscription.",
+      "available_text": "Airport flight history is available with a Silver (90 days), Gold (365 days) or Business (3 years) plan."
+    },
+    "runway": {
+      "title": "Runway",
+      "description": "Access runway information for historic takeoffs and landings within Airport flight history.",
+      "available_text": "Runway information is available with a Business plan only."
+    },
+    "fleet_view": {
+      "title": "Access fleet view",
+      "description": "Access custom views for passenger airlines showing a list of all airborne flights, map view and relevant flight and aircraft information.",
+      "available_text": "Fleet view is available with a {plans} plan{suffix}."
+    },
+    "list_view": {
+      "title": "Enable list view",
+      "description": "Access flight lists currently visible on the map with detailed information including altitude, heading, registration, route and more.",
+      "available_text": "List view is available with a {plans} plan{suffix}."
+    },
+    "csv_kml": {
+      "title": "Download CSV/KML files",
+      "description": "Manual download of CSV/KML files of past flights with flight data including position, speed and altitude.",
+      "available_text": "Download a daily quota with a Silver (10), Gold (25) or Business plan (60). If interested in automated or commercial products, please visit data services for more information."
+    },
+    "bookmarks_widget": {
+      "title": "Create bookmarks",
+      "available_text": "The Bookmarks feature is available with a {plans} plans{suffix}.",
+      "description": {
+        "nonLogged": "The Bookmarks Widget allows you to add multiple aircraft, flights, airports and locations to a widget on your home screen. Create a free Flightradar24 Basic account to add one bookmark or <strong>upgrade to Silver (10), Gold (25) or Business (60)</strong> to add a higher number of items to your personal widget.",
+        "basic": "You've reached the maximum number of bookmarks for Basic (1). Please <strong>upgrade to Silver (10), Gold (25) or Business (60)</strong> to add a higher number of items to your personal widget.",
+        "silver": "You've reached the maximum number of bookmarks for Silver (10). Please upgrade to <strong>Gold (25) or Business (60)</strong> to add a higher number of items to your personal widget.",
+        "gold": "You've reached the maximum number of bookmarks for Gold (25). Please upgrade <strong>to Business (60)</strong> to add a higher number of items to your personal widget."
+      }
+    },
+    "weather_cloud": {
+      "title": "Cloud",
+      "description": "View global IR satellite generated cloud cover on a map refreshed every 60 minutes."
+    },
+    "extended_playback": {
+      "title": "Access longer playback",
+      "description": "Use playback to see historical airspace on the map. See detailed flight information for a single flight or follow multiple flights with our Multi-view. How far back you're able to see depends on your subscription level."
+    },
+    "airport_panel_events": {
+      "title": "Latest events",
+      "description": "See the last 7 days of total takeoffs and landings for your chosen airport.",
+      "available_text": "Latest events are available with a Silver, Gold or Business plan."
+    },
+    "airport_panel_movements_per_day": {
+      "title": "Movements per day",
+      "description": "See the total number of landings and takeoffs broken down by day for the last 7 days.",
+      "available_text": "Movements per day are available with a Gold or Business plan."
+    },
+    "airport_panel_runway_usage": {
+      "title": "Runway usage",
+      "description": "See the last 7 days of total takeoffs and landings by runway for your chosen airport.",
+      "available_text": "Runway usage is available with a Gold or Business plan."
+    },
+    "airport_panel_runway_details": {
+      "title": "Airport & runway details",
+      "description": "Unlock additional information about an airport and its runways including runway number, length and surface type.",
+      "available_text": "Airport & runway details are available with a Silver, Gold or Business plan."
+    }
+  },
+  "account": {
+    "title": "Account",
+    "unconfirmed_email_banner": "Please confirm your email address. We've sent a confirmation link to {email}.",
+    "your_plan": "Your plan",
+    "start_trial": {
+      "title": "Get more from Flightradar24",
+      "description": "Some inspiring short text goes here",
+      "cta": "Start free trial"
+    },
+    "account_details": {
+      "title": "Account details",
+      "email": {
+        "label": "Email",
+        "action": "Change email",
+        "connected_with": "Connected with {provider}"
+      },
+      "password": {
+        "label": "Password",
+        "none": "No password set",
+        "action_change": "Change password",
+        "action_create": "Create password"
+      },
+      "change": "Change",
+      "create": "Create"
+    },
+    "email_preferences": {
+      "title": "Keep in touch",
+      "newsletter": {
+        "title": "On the radar newsletter",
+        "description": "Aviation news, photography, and great Flightradar24 features directly to your inbox every Friday.",
+        "label": "Newsletter"
+      },
+      "product_updates": {
+        "title": "Product updates",
+        "description": "Occasional Flightradar24 product updates and exclusive subscription offers. You can change your preferences at any time.",
+        "label": "Product updates"
+      },
+      "load_error_title": "Error loading your settings",
+      "load_error_body": "Please refresh the page and try again",
+      "save_error_title": "Error saving {setting} settings",
+      "save_error_body": "Please try again",
+      "save_success": "{setting} settings saved"
+    },
+    "feature_flags": {
+      "title": "Feature flags",
+      "description": "Turn pages that are still being built on or off for your account. Changes apply the next time a page loads.",
+      "flags": {
+        "data_pages_flights": "Flight data pages",
+        "data_pages_airlines": "Airline data pages",
+        "data_pages_index": "Data index page",
+        "data_pages_airport_events": "Takeoffs & landings",
+        "playback_related_flights_list": "Playback related flights list",
+        "search_v2": "Search v2"
+      },
+      "save_error_title": "Error saving {setting}",
+      "save_error_body": "Please try again",
+      "save_success": "{setting} saved"
+    },
+    "delete_account": {
+      "title": "Manage account",
+      "label": "Delete account",
+      "description": "Permanently delete your account and all your data. This action cannot be undone.",
+      "cta": "Delete"
+    },
+    "delete_page": {
+      "title": "Delete account",
+      "description": "Click \"Delete account\" to delete your Flightradar24 account and product data including any active saved filters, settings, alerts, bookmarks across any logged-in device. If you have a myFlightradar24 account it will also be deleted.",
+      "create_new": "This action cannot be undone, but you can create a new account at any time.",
+      "subscription_warning": "Your {plan} subscription will be cancelled. Any remaining time on it will not be refunded.",
+      "feed_warning": "Deleting your account also deletes your data sharing account and its history.",
+      "cancelled_subscription_warning": "Any remaining time on your previously cancelled subscription will not be refunded.",
+      "enter_the_code": "Please enter the code below to confirm that you want to delete your account.",
+      "enter_code": "Enter code",
+      "codes_do_not_match": "Codes do not match",
+      "deletion_failed": "There was a problem deleting your account. Please try again later or contact our support.",
+      "subscription_cancellation_failed": "There was a problem cancelling your subscription, so your account was not deleted. Please try again later or contact our support.",
+      "too_many_attempts": "Too many attempts. Please wait a minute and try again.",
+      "deleted_title": "Account deleted",
+      "deleted_description": "Your Flightradar24 account and all your data have been deleted.",
+      "go_to_map": "Go to flight tracker map",
+      "cancel": "Cancel",
+      "confirm": "Delete account",
+      "blocked": {
+        "intro": "Before you can delete your account, a few things need to be done first. Come back to this page once they’re done.",
+        "things_left": "Things left to do",
+        "back_to_account": "Back to account",
+        "contact_support": "Contact support",
+        "feeder": {
+          "title": "Return your Flightradar24 receiver",
+          "description": "Your account is linked to a receiver provided by Flightradar24.",
+          "action": "How to return"
+        },
+        "group_account": {
+          "title": "Leave your group",
+          "description": "Your account is part of a group. Contact your group administrator to remove you from it before deleting your account."
+        },
+        "group_admin": {
+          "intro": "Before you can delete your account, a few things need to be done first.",
+          "title": "Close or hand over your group",
+          "description": "You manage {group}. Contact business team support at {email} to close it or transfer ownership before deleting your account.",
+          "description_unnamed": "You manage a group. Contact business team support at {email} to close it or transfer ownership before deleting your account.",
+          "action": "Contact us"
+        },
+        "api24_account": {
+          "intro": "Your account can’t be deleted because it’s connected to a Flightradar24 API account. The two accounts need to be handled together.",
+          "title": "Contact the business team",
+          "description": "Email {email} and they’ll help you with both accounts.",
+          "action": "Contact us"
+        },
+        "invoiced_business": {
+          "intro": "Your account can’t be deleted on the website. Your Business subscription is billed by invoice, so the business team has to close it for you.",
+          "title": "Contact the business team",
+          "description": "Email {email} and ask them to cancel your subscription and delete your account.",
+          "action": "Contact us"
+        },
+        "app_store_subscription": {
+          "intro": "Your subscription is managed by the App Store, so your account can’t be deleted here on the website. Two steps to do instead.",
+          "intro_with_plan": "Your {plan} subscription is managed by the App Store, so your account can’t be deleted here on the website. Two steps to do instead.",
+          "title": "1. Cancel your App Store subscription",
+          "description": "Cancel it in your Apple account settings. We can’t cancel App Store subscriptions for you from here.",
+          "delete_in_app": "Once the subscription is cancelled, open the app and go to Settings › Account › Delete account. Deleting from the app makes sure the App Store subscription is fully unlinked first."
+        },
+        "google_play_subscription": {
+          "intro": "Your subscription is managed by Google Play, so your account can’t be deleted here on the website. Two steps to do instead.",
+          "intro_with_plan": "Your {plan} subscription is managed by Google Play, so your account can’t be deleted here on the website. Two steps to do instead.",
+          "title": "1. Cancel your Google Play subscription",
+          "description": "Cancel it in your Google Play subscriptions. We can’t cancel Google Play subscriptions for you from here.",
+          "delete_in_app": "Once the subscription is cancelled, open the app and go to Settings › Account › Delete account. Deleting from the app makes sure the Google Play subscription is fully unlinked first."
+        },
+        "unavailable": {
+          "intro": "Your account can’t be deleted on the website, so our support team has to delete it for you.",
+          "title": "Please contact support to delete your account",
+          "description": "Some of the checks needed before deleting your account can’t be done on the website. Contact support and ask them to delete it."
+        },
+        "delete_in_app_title": "2. Delete your account in the Flightradar24 app",
+        "store_support": "If you get stuck at any point, contact support and we’ll help you through it."
+      }
+    },
+    "alerts": {
+      "title": "Your email alerts",
+      "counter": "{count} of {limit}",
+      "new_alert": "New alert",
+      "create": "Create",
+      "empty": "You don't have any alerts yet!",
+      "locked": {
+        "title": "Email alerts",
+        "description": "Alerts are available on subscription plans."
+      },
+      "form": {
+        "title": "Add alert",
+        "description": "Choose an alert type and enter a trigger to save it. Add options if you want the alert to be more specific.",
+        "close": "Close",
+        "type": "Alert type",
+        "type_placeholder": "Type",
+        "trigger": "Alert trigger",
+        "trigger_placeholders": {
+          "flight": "Flight nr OR callsign",
+          "registration": "",
+          "airline": "ICAO",
+          "aircraft_type": "ICAO begins with"
+        },
+        "suggestions": "Suggestions",
+        "region": "Alert region",
+        "area": "Alert area",
+        "area_caption": "Alerts fire only for aircraft inside this area.",
+        "options": "Options",
+        "option_type": "Option type",
+        "option_operator": "Condition",
+        "option_value": "Value",
+        "option_placeholders": {
+          "altitude": "Feet",
+          "destination": "IATA",
+          "airline": "ICAO",
+          "aircraft_type": "ICAO begins with"
+        },
+        "operators": {
+          "is": "is",
+          "is_not": "is not",
+          "more_than": "more than",
+          "less_than": "less than"
+        },
+        "add_option": "Add options",
+        "delete_option": "Delete option",
+        "save": "Save alert",
+        "errors": {
+          "trigger_min": "Enter at least {min} characters",
+          "trigger_max": "Enter at most {max} characters",
+          "trigger_format": "Use only letters, digits and -",
+          "value_required": "Enter a value",
+          "altitude_format": "Enter a whole number of feet between 0 and 60,000",
+          "destination_format": "Enter a 3-character IATA code"
+        }
+      },
+      "saved": "Alert saved",
+      "save_failed": "The alert could not be saved. Please try again.",
+      "limit_reached": "You have reached the maximum limit of {limit} alerts. Please remove some of your active alerts to be able to add new ones.",
+      "limit_reached_upgrade": "You have reached the maximum limit of {limit} alerts. Please upgrade your subscription or remove some of your active alerts to be able to add new ones.",
+      "columns": {
+        "type": "Type",
+        "trigger": "Trigger",
+        "conditions": "Conditions"
+      },
+      "delete": "Delete alert",
+      "delete_dialog": {
+        "title": "Delete alert",
+        "message": "Are you sure you want to delete this alert?",
+        "cancel": "Cancel",
+        "confirm": "Delete"
+      },
+      "please_wait": "Please wait…",
+      "deleted": "Alert deleted",
+      "delete_failed": "The alert could not be deleted. Please try again.",
+      "delete_outdated": "Your alerts changed in another window, so nothing was deleted. The list is now up to date.",
+      "regions": {
+        "global": "Global",
+        "local": "Local"
+      },
+      "types": {
+        "flight": "Flight",
+        "registration": "Registration",
+        "airline": "Airline",
+        "aircraft_type": "Aircraft type",
+        "squawk": "Squawk",
+        "altitude": "Altitude",
+        "destination": "Destination",
+        "origin": "Origin",
+        "vertical_speed": "Vertical speed",
+        "date": "Date",
+        "special_flight": "Special flight",
+        "news": "News",
+        "unknown": "Other"
+      },
+      "operators": {
+        "is": "",
+        "is_not": "is not",
+        "less_than": "less than",
+        "more_than": "more than",
+        "ascending": "ascending",
+        "descending": "descending"
+      }
+    },
+    "tabs": {
+      "general": "Account",
+      "plan_and_billing": "Plan and billing",
+      "alerts": "Email alerts",
+      "data_sharing": "Data sharing",
+      "fleets": "Fleets",
+      "users": "Users"
+    },
+    "fleets": {
+      "title": "Your custom fleets",
+      "counter": "{count} of {limit}",
+      "new_fleet": "New fleet",
+      "create": "Create",
+      "empty": "You don't have any custom fleets yet.",
+      "aircraft_count": "{count} aircraft",
+      "edit": "Edit fleet",
+      "delete": "Delete fleet",
+      "delete_dialog": {
+        "title": "Delete fleet",
+        "message": "Are you sure you want to remove this fleet from your account?",
+        "cancel": "Cancel",
+        "confirm": "Delete",
+        "please_wait": "Deleting…",
+        "deleted": "Fleet deleted",
+        "error": "Failed to delete fleet. Please try again."
+      },
+      "limit_reached": "Please remove one fleet before adding a new one.",
+      "new_fleet_form": {
+        "title": "New fleet",
+        "description": "Add aircraft by searching the Flightradar24 database, or upload a CSV file with a list of aircraft ({downloadLink} to see the format). A fleet can hold up to {limit} aircraft.",
+        "download_example": "download an example file",
+        "close": "Close",
+        "fleet_name_label": "Fleet name",
+        "fleet_name_placeholder": "Name your fleet",
+        "fr24_aircraft": "Flightradar24 aircraft",
+        "results_count": "{count} results",
+        "search_aircraft_placeholder": "Search for aircraft...",
+        "search_aircraft_empty": "Search for an aircraft by registration, Mode-S, type or airline, or upload a CSV file.",
+        "upload_csv": "Upload CSV file",
+        "add_selected": "Add selected",
+        "add_all": "Add all",
+        "your_fleet": "Your fleet",
+        "search_fleet_placeholder": "Search your fleet",
+        "fleet_empty": "No aircraft yet. Add aircraft from the list above or upload a CSV file.",
+        "remove_selected": "Remove selected",
+        "remove_all": "Remove all",
+        "save": "Save fleet",
+        "saving": "Saving…",
+        "fleet_name_taken": "A fleet with this name already exists.",
+        "fleet_name_invalid": "Fleet name must be 4–30 characters and may only contain letters, numbers, spaces, hyphens, and underscores.",
+        "aircraft_limit_reached": "Maximum number of aircraft reached for this fleet.",
+        "aircraft_not_added": "{count} aircraft couldn't be added. A fleet can hold up to {limit} aircraft.",
+        "aircraft_invalid": "These aircraft have an invalid ICAO code and cannot be saved: {values}. Remove them and try again.",
+        "aircraft_invalid_more": "These aircraft have an invalid ICAO code and cannot be saved: {values} and {count} more. Remove them and try again.",
+        "save_error_fields": "Your fleet could not be saved. Please check the errors below.",
+        "save_error": "There was a problem saving your fleet. Please try again later.",
+        "csv_error_invalid_type": "File must be a CSV or TXT file.",
+        "csv_error_too_large": "File must not exceed 10 MB.",
+        "csv_error_upload_failed": "Upload failed. Please try again.",
+        "csv_error_empty": "The file is empty.",
+        "csv_error_too_many_rows": "The file must not contain more than 1,000 rows.",
+        "csv_error_line_too_long": "Each line in the file must not exceed 1 KB.",
+        "csv_error_unknown": "Failed to process the file. Please try again.",
+        "csv_truncated": "The file contained more aircraft than the {limit} limit. Only the first {limit} are shown.",
+        "csv_unmatched": "{count} values in the file matched no aircraft."
+      },
+      "edit_fleet_form": {
+        "title": "Edit fleet",
+        "close": "Close",
+        "loading_error": "Failed to load fleet data. Please try again."
+      }
+    },
+    "data_sharing": {
+      "head_title": "Data sharing - My account",
+      "title": "My data sharing",
+      "table_label": "My receivers",
+      "columns": {
+        "radar": "Radar",
+        "status": "Status",
+        "last_upload": "Last upload (UTC)",
+        "statistics": "Show statistics"
+      },
+      "status_info": {
+        "title": "Receiver status",
+        "line": "{status}: {help}"
+      },
+      "show_statistics": "Show statistics",
+      "warning": {
+        "offline": "{count} receiver is offline | {count} receivers are offline",
+        "no_data": "{count} receiver is online but not sending data | {count} receivers are online but not sending data",
+        "no_data_after_offline": "{count} is online but not sending data | {count} are online but not sending data",
+        "both": "{offline} and {noData}",
+        "check": "Check its power and network connection. | Check their power and network connection.",
+        "message": "{states}. {check}"
+      },
+      "username": {
+        "title": "Data sharing username",
+        "label": "Username",
+        "none": "Not set — you appear as anonymous",
+        "change": "Change",
+        "action": "Change data sharing username"
+      },
+      "username_page": {
+        "title": "Change data sharing username",
+        "current": "Current username",
+        "none": "Not set — you appear as anonymous",
+        "show": "Show my username",
+        "show_description": "When off, you appear as anonymous on your data sharing profile and in the feeder ranking",
+        "label": "New username",
+        "length_error": "Username must be {min}–{max} characters",
+        "quotes_error": "Username can't contain quotes",
+        "note": "Your username is shown to other users on your data sharing profile and in the feeder ranking.",
+        "submit": "Save",
+        "saving": "Saving…",
+        "cancel": "Cancel",
+        "success": "Username changed",
+        "hidden": "Username hidden",
+        "error": "Something went wrong. Please try again."
+      }
+    },
+    "plans": {
+      "guest": "Free",
+      "basic": "Free",
+      "silver": "Silver",
+      "gold": "Gold",
+      "business": "Business",
+      "commercial": "Commercial",
+      "feeder": "Feeder",
+      "contributor": "Contributor"
+    },
+    "plan_details": {
+      "title": "Plan details",
+      "plan": "Plan",
+      "subscription": "Subscription",
+      "no_subscription": "No active subscription",
+      "active_subscription": "Active",
+      "overdue_subscription": "Payment overdue",
+      "subscribe": "Subscribe",
+      "compare_plans": "Compare plans",
+      "upgrade": "Upgrade",
+      "next_billing_date": "Next billing date",
+      "expiration_date": "Expiration date",
+      "cancel_subscription": "Cancel subscription",
+      "resume_subscription": "Resume subscription",
+      "resume_subscription_error": "There was a problem with resuming your subscription. Please try again later or contact customer support.",
+      "contact_support": "Contact support",
+      "invoice": "Invoice",
+      "update_payment_method": "Update payment method",
+      "invoice_payment_method": "Invoice",
+      "contributor_payment_method": "Your subscription is connected to your contributor account",
+      "app_store": "App Store",
+      "google_play": "Google Play",
+      "app_store_billing_note": "Your subscription was purchased through App Store. Please refer to App Store for billing related matters.",
+      "google_play_billing_note": "Your subscription was purchased through Google Play. Please refer to Google Play for billing related matters.",
+      "invoice_billing_note_group": "Your subscription is billed by invoice. To update billing details, add user licenses or renew, {link}.",
+      "invoice_billing_note": "Your subscription is billed by invoice. To update billing details or renew, {link}.",
+      "contact_business_team": "contact our business team"
+    },
+    "cancel_subscription_modal": {
+      "title": "Cancel subscription",
+      "body": "Are you sure you want to cancel your Flightradar24 subscription?",
+      "body_expiry": "You may continue to use the subscription plan features until {date}.",
+      "dont_cancel": "Don't cancel",
+      "confirm": "Confirm cancellation",
+      "try_again": "Try again",
+      "error": "There was a problem with canceling your subscription. Please try again later or contact customer support.",
+      "contact_support": "Contact support"
+    },
+    "plan_with_billing_period": {
+      "monthly": "{plan} (monthly)",
+      "annual": "{plan} (annual)"
+    },
+    "plan_group_subscription": "{plan} (group subscription)",
+    "plan_invoiced": "{plan} (invoiced)",
+    "plan_gifted": "{plan} (gifted)",
+    "plan_status": {
+      "trial": "Trial",
+      "canceled": "Canceled",
+      "payment_failed": "Payment failed",
+      "suspended": "Suspended",
+      "expired": "Expired"
+    },
+    "group_role": {
+      "administrator": "Administrator",
+      "user": "User"
+    },
+    "billing": {
+      "banners": {
+        "payment_failed": "Payment failed. Please check your payment details or use a different card.",
+        "suspended": "Your subscription is suspended because your last payment failed. Update your payment method to keep using {plan}.",
+        "expires_soon": "Your subscription expires on {date}.",
+        "expired": "Your subscription expired on {date}.",
+        "expired_group_member": "Your subscription expired on {date}. Renewals are handled by your group administrator.",
+        "contact_business_team_to_renew": "Contact the business team to renew"
+      },
+      "head_title": "Plan and billing",
+      "title": "Billing history",
+      "product_filter": {
+        "label": "Show payments for",
+        "all": "All products",
+        "fr24": "Flightradar24",
+        "api24": "API"
+      },
+      "no_history": "No transactions to show.",
+      "fetch_error": "Could not load billing history. Please refresh the page.",
+      "load_more": "Load more",
+      "load_more_error": "Failed to load more payments. Please try again.",
+      "api_badge": "API",
+      "api_credits": "{credits}",
+      "api_credits_auto": "{credits} (auto top-up)",
+      "api_note": "Your API subscription, payments, and credits are managed separately through your API account page.",
+      "manage_api_account": "Manage your API account",
+      "payment_status": {
+        "refunded": "Refunded",
+        "refunded_partially": "Partially refunded",
+        "failed": "Failed"
+      },
+      "column": {
+        "date": "Date",
+        "description": "Description",
+        "payment_method": "Payment method",
+        "price": "Price"
+      },
+      "receipt": "Invoice"
+    },
+    "change_password": {
+      "title": "Change password",
+      "create_title": "Create password",
+      "create_submit": "Create password",
+      "create_success_body": "Your password has been successfully created.",
+      "current_password": "Current password",
+      "new_password": "New password",
+      "new_password_hint": "(at least 7 characters)",
+      "repeat_new_password": "Repeat new password",
+      "log_out_all_devices": "Log out of other devices",
+      "show_password": "Show password",
+      "hide_password": "Hide password",
+      "cancel": "Cancel",
+      "submit": "Change password",
+      "back_to_account": "Back to account",
+      "success_body": "Your password has been successfully changed.",
+      "api_account_warning": "This changes the password for your Flightradar24 account only. Your API account keeps its current password, which only customer support can change.",
+      "contact_support": "Contact customer support",
+      "error": {
+        "current_password_required": "Please enter your current password",
+        "new_password_required": "Please enter a new password",
+        "too_short": "Password must be at least 7 characters",
+        "too_long": "Password must be at most 64 characters",
+        "password_mismatch": "Passwords do not match",
+        "wrong_password": "Wrong password",
+        "server": "Something went wrong. Please try again."
+      }
+    },
+    "change_payment": {
+      "title": "Change payment method",
+      "cancel": "Cancel and go back to My account",
+      "success": "Success",
+      "update_payment_method": "Update payment method",
+      "exceeded_attempts": "You have exceeded the number of allowed attempts to make a payment on this site. For security reasons, please try again later."
+    },
+    "change_email": {
+      "title": "Change email address",
+      "current_email": "Current email",
+      "new_email": "New email",
+      "repeat_new_email": "Repeat new email",
+      "current_password": "Current password",
+      "show_password": "Show password",
+      "hide_password": "Hide password",
+      "cancel": "Cancel",
+      "submit": "Change email",
+      "back_to_account": "Back to account",
+      "success_body": "We've sent a verification link to {email}. The link is valid for 24 hours.",
+      "success_warning": "Confirm your new email by clicking the link we sent. Your email won't change until then.",
+      "api_account_warning": "This changes the email address for your Flightradar24 account only. Your API account keeps its current email address, which only customer support can change.",
+      "contact_support": "Contact customer support",
+      "error": {
+        "invalid_email": "Please enter a valid email address",
+        "email_mismatch": "Email addresses do not match",
+        "password_required": "Please enter your current password",
+        "wrong_password": "The password is incorrect.",
+        "email_taken": "This email address is already in use.",
+        "too_many_attempts": "Too many attempts. Please try again in a minute.",
+        "server": "Something went wrong. Please try again."
+      },
+      "confirmation": {
+        "success": "Email address updated",
+        "expired": "This link has expired. Change your email again to get a new one.",
+        "invalid": "This link is no longer valid. Change your email again to get a new one.",
+        "email_taken": "This email address is already in use.",
+        "too_many_attempts": "Too many attempts. Please try again in a minute.",
+        "failed": "Your email address wasn't updated. Please try again."
+      }
+    }
+  },
+  "sign_up": {
+    "title": "Create account",
+    "start_plan": "Start your {plan} plan {trial}. Cancel anytime.",
+    "start_plan_without_trial": "Create your account, then complete your payment. Cancel anytime.",
+    "no_plan_sub_title": "Please select your registration method",
+    "seven_day_trial": "7-day FREE trial",
+    "sign_up_with": "Sign up with",
+    "with_email": "Or with email",
+    "email_placeholder": "Enter email",
+    "password_placeholder": "Create password (at least 7 characters)",
+    "submit_button": "Agree and create account",
+    "submit_info": "By clicking 'Agree and create account' you agree to Flightradar24 {terms} and {privacy}.",
+    "terms": "Terms of service",
+    "privacy": "Privacy policy",
+    "have_an_account": "Already have an account?",
+    "dont_have_an_account": "Don’t have an account?",
+    "log_in": "Log in",
+    "email_hint": "Correct email is required to access account and reset password."
+  },
+  "delete_account": {
+    "login": "Login",
+    "delete_account": "Delete account",
+    "login_with_the_account": "Log in with the account you wish to delete.",
+    "dont_have_an_account": "Don't have an account?",
+    "sign_up": "Sign up",
+    "logged_as": "Logged in as: {email}",
+    "subscription": "Subscription: {subscription}",
+    "enter_the_code": "Please enter the code below to confirm that you want to delete your account.",
+    "enter_code": "Enter code",
+    "you_will_delete": "You will be deleting the account associated with {email}. Are you sure?",
+    "contact_support": "Contact support",
+    "cancel": "Cancel",
+    "back": "Back",
+    "info": {
+      "tap_delete": "Tap \"Delete account\" to delete your Flightradar24 account and any associated personal data and product data including any active saved filters, settings, alerts, bookmarks and MyFR24 data across any logged-in device. Some product data saved locally in the app will remain on your iOS/Android devices and may require manual deletion.",
+      "google_play_subscription": "If you have a Google Play subscription, this will remain active without a Flightradar24 account attached. If you wish to cancel your Android subscription, visit Payments & subscriptions in your Google Play account.",
+      "you_can_create": "You can create a new account at any time."
+    },
+    "errors": {
+      "userIsGroupAccount": "Your account belongs to a group. Please contact the group administrator to delete your account.",
+      "issuesDuringRemoval": "It is not possible to delete this account. It may be because it is linked to a subscription created on another platform or it is a feeder account.",
+      "feeder": "You are a Flightradar24 feeder. Please contact support to delete your account.",
+      "group_account": "Your account belongs to a group. Please contact the group administrator to delete your account.",
+      "api24_account": "You have an FR24 API account. Please contact support to delete your account."
+    },
+    "an_error_occurred": "An error occurred",
+    "your_account_cannot_be_deleted": "Your account could not be deleted. Please try again later. If the error persists, please contact support.",
+    "try_again": "Try again",
+    "account_deleted": "Account deleted",
+    "your_account_has_been_deleted": "Your account has been permanently deleted."
+  },
+  "mobile_terms_splash": {
+    "title": {
+      "fresh": "Our terms of service",
+      "update": "We have updated our terms of service"
+    },
+    "bullets": {
+      "analytics": "We use anonymized user data for analytics tracking to improve the app's performance. You may opt out through the settings menu.",
+      "crash": "We collect crash reports to make the app more stable. You may opt out through the settings menu.",
+      "ads": "We use third parties to present ads. Some mobile identifiers are sent to these third parties to help personalize the ads."
+    },
+    "read_full": "We recommend that you read our full {link}.",
+    "terms_link": "terms of service",
+    "agree": "By using the Flightradar24 app, you agree to our terms of service.",
+    "continue": "Continue"
+  },
+  "multi_accounts": {
+    "user_list": {
+      "title": "User list",
+      "head_title": "User list - My account",
+      "download_csv": "Download Users CSV",
+      "table_label": "Group members"
+    },
+    "activity": {
+      "title": "Activity",
+      "head_title": "Activity - My account",
+      "download_csv": "Download Activity CSV",
+      "table_label": "Group activity",
+      "empty": "No activity yet",
+      "show_details": "Show details",
+      "hide_details": "Hide details",
+      "pagination_label": "Activity pages"
+    },
+    "tabs": {
+      "label": "Multi-account",
+      "user_list": "User list",
+      "activity": "Activity"
+    },
+    "details": {
+      "title": "Group account overview",
+      "change": "Change",
+      "licenses": "Licenses",
+      "licenses_used": "{used} in use",
+      "licenses_used_of_total": "{used} of {total} in use",
+      "expiration_date": "Expiration date",
+      "domains": "Allowed email domains",
+      "any_domain": "Any email domain",
+      "change_domains": "Change allowed email domains",
+      "more_licenses": "Interested in more user licenses?",
+      "contact_us": "Contact us."
+    },
+    "controls": {
+      "sort_by": "Sort by",
+      "order": "Order",
+      "rows_per_page": "Rows per page",
+      "ascending": "Ascending",
+      "descending": "Descending",
+      "all": "All",
+      "add_user": "Add single user",
+      "import_users": "Add multiple users"
+    },
+    "columns": {
+      "name": "Name",
+      "email": "E-Mail",
+      "role": "Role",
+      "last_access": "Last access",
+      "status": "Status",
+      "actions": "Actions",
+      "requested_by": "Requested by",
+      "affected_user": "Affected user / System",
+      "category": "Category",
+      "action": "Action",
+      "date": "Date",
+      "details": "Details"
+    },
+    "roles": {
+      "administrator": "Administrator",
+      "user": "User"
+    },
+    "statuses": {
+      "active": "Active",
+      "blocked": "Blocked",
+      "disabled": "Disabled",
+      "invitation_pending": "Invitation pending",
+      "invitation_expired": "Invitation expired",
+      "invitation_revoked": "Invitation revoked"
+    },
+    "never": "Never",
+    "menu": {
+      "change_role": "Change user role",
+      "disable": "Disable account",
+      "enable": "Enable account",
+      "delete": "Delete account",
+      "resend": "Re-send invitation",
+      "revoke": "Revoke invitation"
+    },
+    "confirm": {
+      "disable": {
+        "title": "Disable account",
+        "message": "{user} will lose access to the group subscription until the account is enabled again. Their license is freed for someone else.",
+        "action": "Disable account"
+      },
+      "delete": {
+        "title": "Remove from group",
+        "message": "{user} will be removed from the group and lose access to the group subscription. Their license is freed for someone else. Their Flightradar24 account is not deleted.",
+        "message_without_license": "{user} will be removed from the group and lose access to the group subscription. Their Flightradar24 account is not deleted.",
+        "action": "Remove"
+      },
+      "revoke": {
+        "title": "Revoke invitation",
+        "message": "{user} will no longer be able to join the group with this invitation. The license is freed for someone else.",
+        "message_without_license": "{user} will no longer be able to join the group with this invitation.",
+        "action": "Revoke"
+      },
+      "please_wait": "Please wait..."
+    },
+    "action_done": {
+      "disable": "Account disabled",
+      "enable": "Account enabled",
+      "delete": "{user} removed from the group",
+      "resend": "Invitation sent to {email}",
+      "revoke": "Invitation revoked"
+    },
+    "change_role": {
+      "title": "Change user role",
+      "role": "Role",
+      "changed": "Role changed to {role}"
+    },
+    "add_user": {
+      "title": "Add user",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "send_message": "Send a personal message with the invitation",
+      "message": "Message",
+      "action": "Add user",
+      "adding": "Adding user...",
+      "sent": "Invitation sent to {email}",
+      "invalid_domain": "The user domain is invalid. Allowed domains: {domains}"
+    },
+    "account_limit": {
+      "title": "All licenses are in use",
+      "reason": "Your group is using all {total} of its licenses, so no one else can be added right now.",
+      "options": "Remove or disable a user to free a license, or contact the business team at {email} to add more.",
+      "contact": "Contact us"
+    },
+    "dialog": {
+      "cancel": "Cancel",
+      "close": "Close",
+      "save": "Save",
+      "request_failed": "The request failed. Please try again."
+    },
+    "import_wizard": {
+      "title": "Add multiple users",
+      "steps_label": "Import steps",
+      "steps": {
+        "choose": "Choose",
+        "verify": "Verify",
+        "import": "Import"
+      },
+      "manual_label": "Enter one email address per line",
+      "manual_placeholder": "John Smith, john.smith{'@'}example.com",
+      "or": "or",
+      "drop_zone": "Drop a .csv or .vcf file here, or click to choose one",
+      "drop_zone_hint": "Maximum file size: 10 MB",
+      "parsing": "Parsing file...",
+      "file_done": "File analyzed: {name}",
+      "file_size_error": "File size exceeded: {size}MB",
+      "file_type_error": "Only .csv and .vcf files are accepted",
+      "file_read_error": "An error occurred while reading this file",
+      "check_all": "Select all",
+      "missing_email": "Missing email address",
+      "row_status": {
+        "pending": "Pending",
+        "omitted": "Omitted",
+        "invalid": "Invalid",
+        "imported": "Imported",
+        "error": "Error"
+      },
+      "licenses": {
+        "label": "USER ACCOUNTS",
+        "max": "Max",
+        "used": "Used",
+        "left": "Left",
+        "checked": "Checked",
+        "unlimited": "Unlimited"
+      },
+      "over_limit": "You have exceeded your group account user limit. Please contact support to increase your quota.",
+      "import_failed": "The users could not be imported. Please try again later.",
+      "previous": "Previous",
+      "next": "Next",
+      "proceed": "Proceed",
+      "done": "Done"
+    },
+    "domains_dialog": {
+      "title": "Allowed email domains",
+      "description": "Only people with an email address on one of these domains can be added to the group.",
+      "empty": "No domains added yet. People with any email address can be added to the group.",
+      "label": "Domain",
+      "add": "Add domain",
+      "edit": "Change {domain}",
+      "placeholder": "example.com",
+      "invalid": "Enter a valid domain, e.g. example.com",
+      "duplicate": "{domain} is already in the list",
+      "remove": "Remove {domain}"
+    },
+    "pagination": {
+      "label": "User list pages",
+      "previous": "Previous page",
+      "next": "Next page"
+    }
+  },
+  "multi_accounts_activate": {
+    "head": {
+      "title": "Multi-account invitation",
+      "description": "Accept your invitation to join a Flightradar24 group subscription."
+    },
+    "pending": {
+      "title": "Welcome to {typeGroup} subscription",
+      "invited_by": "You've been invited to join {name} by {sender} and you'll be able to enjoy all the benefits of the {plan}.",
+      "invited": "You've been invited to join {name} and you'll be able to enjoy all the benefits of the {plan}.",
+      "plan": "Flightradar24 {typeGroup} plan",
+      "start": "Start using Flightradar24",
+      "accept_error": "There was an error accepting the invitation, please try again",
+      "new_link": "For your security, we need to email you a fresh link to accept this invitation.",
+      "send_link": "Email me a new link",
+      "link_sent": "We sent a new link to your email address",
+      "link_error": "There was an error sending a new link, please try again"
+    },
+    "expired": {
+      "title": "Your invitation has expired",
+      "contact": "Please contact {sender} who invited you to {name} Flightradar24 group subscription."
+    },
+    "group_expired": {
+      "title": "The group subscription has expired!",
+      "contact": "Please contact {sender} who invited you to this group."
+    },
+    "subscribed": {
+      "title": "You already have active {name} subscription",
+      "not_possible": "It is not possible to join a group when you have an existing Business subscription active on the same email address. Your current subscription will expire on {date}.",
+      "different_account": "If you would like to accept the invitation with a different account alongside your existing subscription, please contact your group administrator to resend the invitation to another email address belonging to you."
+    },
+    "set_password": {
+      "title": "Set password",
+      "password": "Password",
+      "password_confirmation": "Confirm password",
+      "cancel": "Cancel",
+      "save": "Save and Accept",
+      "errors": {
+        "too_short": "The password must be at least 7 characters",
+        "mismatch": "The passwords do not match",
+        "unknown": "There was an error saving your password, please try again"
+      }
+    }
+  },
+  "premium": {
+    "subscription_features": {
+      "title": "Subscription features",
+      "desc": "Included in the { selectedPlan } plan:",
+      "email": "Email",
+      "email_hint": "You can edit your account info anytime in My account once you’ve finished your registration."
+    },
+    "subscription_details": {
+      "title": "Subscription details",
+      "desc": "Flightradar24 { selectedPlan } plan",
+      "with_trial": "with 7-day free trial",
+      "billed_period": "Billed {billingPeriod}{trial}.",
+      "billed_period_upgrading": "New plan will be billed {billingPeriod}.",
+      "after_trial": "after free trial",
+      "change_plan": {
+        "title": "Gold and Silver plans are for personal-use only.",
+        "desc": "For business use, upgrade to a Business plan.",
+        "link_text": "Change plan."
+      },
+      "data_service": {
+        "desc": "For data services, visit our",
+        "link_text": "Commercial services page."
+      },
+      "payment_via_invoice": "Payment via invoice",
+      "change_to_annual": "Change to annual billing",
+      "click_here": "Click here",
+      "vat_added_where_applicable": "VAT, if applicable will be calculated on the payment order page.",
+      "vat_added_where_applicable_invoice": "VAT will be added to the invoice where applicable",
+      "invoice_available": "Invoice option available",
+      "for_subscribers_in_country": "For subscribers in {country}",
+      "including": "Including",
+      "plus": "Plus",
+      "for_subscribers_in_country_with_vat": "{including_or_plus} {vat} VAT for subscribers in {country}",
+      "plus_vat": "Plus {vat} VAT for",
+      "for": "For",
+      "subscribers_in": " subscribers in {country}",
+      "upgrading_plan_first_payment": "First payment of {price} calculated as:",
+      "calculation": "{price} minus remaining {plan} {remaining_price}"
+    },
+    "feature_list": {
+      "silver": [
+        "No ads",
+        "Set custom alerts for flights",
+        "Access 90 days of past flights",
+        "Over 30 premium-only features"
+      ],
+      "gold": [
+        "No ads",
+        "Set custom alerts for flights",
+        "Access 365 days of past flights",
+        "Over 50 premium-only features"
+      ],
+      "business": [
+        "Licensed for commercial use",
+        "Access 3 years of past flights",
+        "Access to premium support team",
+        "Over 60 premium-only features"
+      ]
+    },
+    "faq_title": "FAQ",
+    "footer": {
+      "notice": "Flightradar24 reserves the right to change the contents of the subscription plans without advance notice."
+    },
+    "steps": {
+      "account": "Account",
+      "payment": "Payment",
+      "confirmation": "Confirmation"
+    },
+    "premium_faq": [
+      {
+        "question": "How does the free trial work?",
+        "answer": "Simply sign up for a Silver, Gold or Business plan. You will immediately receive\n        subscription benefits, but you will pay nothing for the first 7 days. Please note there\n        is a limit of one free trial per account."
+      },
+      {
+        "question": "How often will I be charged?",
+        "answer": "Silver, Gold and Business subscribers may select either monthly or yearly billing. You\n        may cancel your subscription at any time and your subscription will remain active for\n        the duration of the period for which you have paid. The first charge will be processed\n        at the end of your 7-day free trial."
+      },
+      {
+        "question": "What forms of payment do you accept?",
+        "answer": {
+          "text": "We have several payment options available, including credit, debit cards and PayPal. The\n        payment options available to you depend on the subscription plan type and billing\n        country. You'll see a list of all the payment options available to you in the check-out\n        process. {break}\n        For Business plan subscriptions, an invoicing option is available.",
+          "params": {
+            "break": {
+              "text": "",
+              "attrs": {
+                "class": "block"
+              }
+            }
+          }
+        }
+      },
+      {
+        "question": "Can I change plans or cancel any time?",
+        "answer": "Yes. You can upgrade to a plan with more features or cancel at any time. If you cancel\n        your 7-day free trial of a Silver, Gold or Business subscription within the first week,\n        you will pay nothing for that first week. You may cancel your subscription at any time\n        and your subscription will remain active for the duration of the period for which you\n        have paid."
+      },
+      {
+        "question": "How can I cancel my subscription?",
+        "answer": {
+          "text": "Should you wish to cancel your subscription, please visit the {billing_page}. In the\n        billing section you will see a link to cancel your subscription, please click this link\n        to cancel. Your subscription will be canceled at the end of the current billing\n        cycle.",
+          "params": {
+            "billing_page": {
+              "text": "billing page",
+              "attrs": {
+                "href": "https://www.flightradar24.com/account/billing"
+              }
+            }
+          }
+        }
+      },
+      {
+        "question": "Why do I need to enter my payment information for the 7-day free trial?",
+        "answer": "We're asking for your payment information so that we can ensure an uninterrupted service once your free trial is over."
+      },
+      {
+        "question": "Where can I use my Flightradar24 subscription?",
+        "answer": "Your subscription works on web and mobile with the same log in credentials across all platforms. Track flights on the web or in our iOS and Android mobile apps."
+      },
+      {
+        "question": "I share ADS-B data, how do I activate my Contributor plan?",
+        "answer": {
+          "text": "Please sign up for a free account using the following {link} using the same email address with which you registered your feed. Once your feed is live, your complimentary Contributor plan will be activated.",
+          "params": {
+            "link": {
+              "text": "link",
+              "attrs": {
+                "href": "https://www.flightradar24.com/premium/signup?account=free"
+              }
+            }
+          }
+        }
+      },
+      {
+        "question": "Is API access included with the Silver, Gold or Business plan?",
+        "answer": {
+          "text": "No. The {api24} that offers powerful endpoints to access real-time aircraft positions, comprehensive airline/airport information, and historic flight data, is {available}.",
+          "params": {
+            "api24": {
+              "text": "Flightradar24 API",
+              "attrs": {
+                "href": "https://fr24api.flightradar24.com/?utm_source=premium_page&utm_medium=faq_cta&utm_id=api"
+              }
+            },
+            "available": {
+              "text": "available separately",
+              "attrs": {
+                "href": "https://fr24api.flightradar24.com/subscriptions-and-credits?utm_source=premium_page&utm_medium=faq_cta_available_separately&utm_id=api"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "grid": {
+      "no_commitment": "No commitment. Cancel anytime.",
+      "footnote": "*All prices in {currency}. Sales tax/VAT added to prices where applicable. Actual price will be shown during checkout.",
+      "downgrade_not_available": "Downgrade not available",
+      "upgrade_not_available": "Upgrade not available",
+      "continue_with": "Continue with",
+      "upgrade": "Upgrade",
+      "upgrade_to": "Upgrade to",
+      "upgrade_to_annual": "Upgrade to annual",
+      "downgrades_not_possible": "Direct downgrades are not available at the moment. To downgrade to a lower plan, please cancel your current subscription and start a new one.",
+      "ios_linked_subscription": "Your subscription is linked to your Apple account. Use the iOS app to upgrade or make changes to your subscription.",
+      "android_linked_subscription": "Your subscription was purchased through Google Play. Please refer to Google Play for subscription related matters.",
+      "subscription_plans": "Subscription plans",
+      "choose_your_plan": "Choose your subscription plan",
+      "choose_your_plan_desc": "Join the 1,000,000+ subscribers and thousands of aviation businesses already taking advantage of the 60+ premium-only features. You can use your subscription on any computer, phone or tablet.",
+      "compare_plans": "Compare Plans",
+      "see_additional_features": "See {additionalFeatures} additional features",
+      "collapse": "Collapse",
+      "see_all_features": "See all features | Compare plans",
+      "commercial_and_personal_use": "Commercial & personal use",
+      "commercial_and_personal_use_hint": "This plan (Business) is the only plan that allows for using Flightradar24 in a commercial setting.",
+      "personal_use": "Personal use",
+      "personal_use_hint": "Commercial use of Flightradar24 using anything but the Business plan is prohibited. Please see the Flightradar24's Terms of service for more information.",
+      "year": "year",
+      "month": "month",
+      "save": "Save",
+      "compared_to": "compared to",
+      "by_switching_to": "by switching to",
+      "free": "Free",
+      "limited_features": "Limited number of features."
+    },
+    "campaign": {
+      "cta": "Claim offer",
+      "saving_compared_to_monthly": "{saving} compared to {monthly}",
+      "renews_at": "**Renews at {price} per year.",
+      "billing_message": "First payment today of <span data-testid=\"premium-payment__widget-total-price\">{price}</span>{withTax}. Your subscription will renew {billingPeriod} at the regular price of {renewalPrice}{plusVat}, starting {nextDate}. Cancel anytime.",
+      "plus_vat": "plus VAT",
+      "price_then_renewal": "{price} for the first year, then {renewal_price} per year."
+    },
+    "campaigns": {
+      "black_friday_2026": {
+        "lockup": "Black Week",
+        "title": "73% off Gold annual for your first year*",
+        "title_without_discount": "Black Week: your first year of Gold for less",
+        "description": "Join 1,000,000+ subscribers using 60+ premium-only features on any computer, phone or tablet.",
+        "label": "Black Week · 73% off",
+        "footnote": "**First year only. Renews at {price} per year. {discount}% off the already discounted price of {price}/year for Gold annual compared to Gold monthly.",
+        "footnote_without_discount": "**First year only. Renews at {price} per year."
+      }
+    },
+    "api24": {
+      "title": "Are you looking for the Flightradar24 API?",
+      "desc": "The Flightradar24 API, available separately, offers powerful endpoints to access real-time aircraft positions, comprehensive airline/airport information, and historic flight data.",
+      "cta": "Discover the Flightradar24 API",
+      "available_separately": "Available separately"
+    },
+    "share_data": {
+      "title": "Did you know?",
+      "desc": "By becoming an ADS-B data contributor you get to shape the future of Flightradar24 through our invitation-only {contributor_plan} that allows you to {contributor_desc} {contributor_features}.",
+      "contributor_plan": "Contributor plan",
+      "contributor_desc": "use and provide feedback on",
+      "contributor_features": "60+ premium features",
+      "cta_title": "Learn how to share ADS-B data"
+    },
+    "download_mobile": "Download the Flightradar24 app to have the best mobile experience.",
+    "newspapers_featured": "Flightradar24 has been featured by",
+    "apps": {
+      "available_on": "Available on",
+      "reviews": "reviews"
+    },
+    "trusted_by": "Trusted by the biggest names in aviation",
+    "billing_info": {
+      "title": "Billing information",
+      "desc": "Start your Business plan {free_trial}. Cancel anytime.",
+      "free_trial": "7-day FREE trial",
+      "company": "Company",
+      "optional_private": "Optional. Leave blank if you are a private individual.",
+      "industry": "Industry",
+      "industry_placeholder": "Optional. Please select the industry that best applies to your company.",
+      "industry_other": "Please specify the industry",
+      "name": "Name",
+      "first_name": "First name",
+      "last_name": "Last name",
+      "email_contact": "Email contact for payment",
+      "email": "Email",
+      "email_hint": "Please enter an email address for billing purposes. This is separate to the email associated with the account and log in. Please enter your personal email if you are a private individual.",
+      "address": "Street address",
+      "city": "City",
+      "state": "State",
+      "optional": "Optional.",
+      "zip": "Zip/postal code",
+      "country": "Country",
+      "vat": "VAT registration number",
+      "vat_hint": "VAT registration numbers have the country alpha prefix followed by 8-12 digits. (Eg. SE999999999999)",
+      "reference": "Reference/PO number",
+      "continue": "Continue",
+      "industries": [
+        "Aviation - Aircraft or Engine Manufacturer",
+        "Aviation - Commercial Airline",
+        "Aviation - Cargo Airline",
+        "Aviation - Private, Business or Charter Operations",
+        "Aviation - Aircraft or Engine Lessor",
+        "Aviation - Airport",
+        "Aviation - Ground Handling",
+        "Aviation - IT",
+        "Aviation - Other",
+        "Consultancy",
+        "Insurance",
+        "Finance",
+        "Engineering & Infrastructure",
+        "Government or Public Organization",
+        "Technology, IT",
+        "Academic",
+        "Transport,  Hotels & Travel Agencies",
+        "News & Media",
+        "Other"
+      ]
+    },
+    "invoice_modal": {
+      "title": "Business plan invoice option",
+      "years": "years",
+      "save_amount": "Save {amount} in 2 years compared to a monthly subscription.",
+      "select_invoice_option": "Select invoice option",
+      "redirected": "You will be directed back to the billing page with invoice option selected."
+    },
+    "invoice": {
+      "title": "Payment information",
+      "start_trial": "Start your Business plan {days}.",
+      "seven_days": "7-day FREE trial",
+      "bullets": [
+        "Your Flightradar24 Business Plan free trial will start when we have confirmed your account and billing information.",
+        "You will receive an email to {email} from one of our business representatives within the next 5 working days.",
+        "If you have any questions, or would like to enquire about purchasing multiple accounts, please contact {email}."
+      ],
+      "complete_order": "Complete order"
+    },
+    "payment": {
+      "title": "Payment information",
+      "start_trial": "Start your {plan} plan {days}. Cancel anytime.",
+      "seven_days": "7-day FREE trial",
+      "processing": "Processing payment...",
+      "do_not_refresh": "This may take a few moments. Please do not refresh the browser or click back until you have received confirmation.",
+      "with_tax": "(including <span data-testid=\"premium-payment__widget-tax\">{vat}</span> VAT)",
+      "billing_message_trial": "First payment of <span data-testid=\"premium-payment__widget-total-price\">{price}</span>{withTax} due on {date}. Cancel prior to the free trial ending without charge. Your subscription will renew {billingPeriod} starting {nextDate}.",
+      "billing_message": "First payment today of <span data-testid=\"premium-payment__widget-total-price\">{price}</span>{withTax}. Your subscription will renew {billingPeriod} starting {nextDate}. Cancel anytime.",
+      "upgrading_plan": "First payment today of {price} (calculated as {calculatedAs} minus remaining {plan} {remainingPrice}{tax}). Your subscription will renew {billingPeriod} starting {nextDate}. Cancel anytime.",
+      "pay": "Pay",
+      "pay_after_trial": "Start free trial - Pay after 7 days",
+      "pay_upgrading_plan": "Upgrade to {plan} and pay",
+      "annually": "annually",
+      "monthly": "monthly",
+      "payment_issue": "There was an issue with your payment. Please check your details or try again with a different payment method.",
+      "reason": "Reason",
+      "return_to_payment": "Return to payment",
+      "payment_failed": "Payment failed",
+      "success": "Success"
+    },
+    "country": {
+      "chose_country": "Choose country",
+      "change_country": "Change country",
+      "change_country_desc": "Select a country from the dropdown menu. The country selected should match the registered location of your payment method.",
+      "apply": "Apply",
+      "country": "Country"
+    },
+    "billing_period": {
+      "annual": "annually",
+      "monthly": "monthly",
+      "biennial": "every other year"
+    }
+  }
+}

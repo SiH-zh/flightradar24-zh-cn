@@ -1,0 +1,1070 @@
+{
+  "contributor": {
+    "title": "Become a Flightradar24 contributor",
+    "description": "Improve the flight tracking in your area and make it available to millions of aviation enthusiasts.",
+    "grid": {
+      "no_commitment": "No commitment. Cancel anytime.",
+      "upgrade_not_available": "Upgrade not available",
+      "continue_with": "Continue with",
+      "upgrade": "Upgrade",
+      "upgrade_to": "Upgrade to",
+      "upgrade_to_annual": "Upgrade to annual",
+      "subscription_plans": "Subscription plans",
+      "choose_your_plan": "Become a Flightradar24 contributor",
+      "choose_your_plan_desc": "Improve the flight tracking in your area and make it available to millions of aviation enthusiasts. Join 50,000+ contributors and share data with the world’s largest ADS-B network. As a member of our Contributor community, you’ll be able to use and provide feedback on 60+ premium features.",
+      "plans_names": {
+        "free_users": {
+          "title": "Free users",
+          "description": "Limited number of features"
+        },
+        "contributor": {
+          "title": "Contributors",
+          "description": "60+ premium features"
+        }
+      },
+      "compare_plans": "Compare Plans",
+      "see_additional_features": "See {additionalFeatures} additional features",
+      "collapse": "Collapse",
+      "see_all_features": "See all features | Compare plans",
+      "commercial_and_personal_use": "Commercial & personal use",
+      "commercial_and_personal_use_hint": "This plan (Business) is the only plan that allows for using Flightradar24 in a commercial setting.",
+      "personal_use": "Personal use",
+      "personal_use_hint": "Commercial use of Flightradar24 using anything but the Business plan is prohibited. Please see the Flightradar24's Terms of service for more information.",
+      "year": "year",
+      "month": "month",
+      "save": "Save",
+      "compared_to": "compared to",
+      "by_switching_to": "by switching to",
+      "free": "Free",
+      "limited_features": "Limited number of features."
+    },
+    "download_mobile": "Download the Flightradar24 app to have the best mobile experience.",
+    "leave_feedback": {
+      "title": "How to leave feedback",
+      "desc": "If you are logged in with an active Contributor plan, you will see a feedback icon on the right-hand side of the main map. Click the icon to open a feedback form, where you can submit your comments and suggestions."
+    },
+    "faq_title": "FAQ",
+    "faq": [
+      {
+        "question": "I was a feeder and now I am a contributor. Why?",
+        "answer": "We’ve made some changes behind the scenes in how we say thank you to those who send us data and contribute to making Flightradar24 the world class flight tracking service that it is today. For now though, it’s just a change in name and you’ll retain access to the same features as a contributor."
+      },
+      {
+        "question": "How do I activate my Contributor plan?",
+        "answer": {
+          "text": "If you have a Free account, it will automatically get upgraded after the data starts arriving from your receiver. If you don't have an account yet, sign up for a free account {account_link_text}, using the same email that is registered with your receiver.",
+          "params": {
+            "account_link_text": {
+              "text": "here",
+              "attrs": {
+                "href": "https://www.flightradar24.com/premium/signup"
+              }
+            }
+          }
+        }
+      },
+      {
+        "question": "Is API access included in the Contributor plan?",
+        "answer": {
+          "text": "No, API access is not included in the Contributor plan. If you wish to access any API products, you can subscribe using your same account login via the {api_subscriptions_page}.",
+          "params": {
+            "api_subscriptions_page": {
+              "text": "API subscriptions page",
+              "attrs": {
+                "href": "https://fr24api.flightradar24.com/subscriptions-and-credits"
+              }
+            }
+          }
+        }
+      },
+      {
+        "question": "What's the difference between the Business and Contributor plan",
+        "answer": "The Contributor plan is the new name for the plan we solely offer to our contributors. You’ll retain the same access to all the latest features as per your previous plan."
+      },
+      {
+        "question": "I'm sharing data but my plan is still Free",
+        "answer": "Please check your receiver’s status on the receiver stats page in your Flightradar24 account. The status should show “Online” and the graphs should display data. Try logging out and back into your account. If the receiver is functioning correctly but the status remains unchanged after re-logging in, please contact our support team and we will assist you."
+      },
+      {
+        "question": "I had a Silver/Gold plan before but have now started sharing data - how do I cancel the paid plan?\n",
+        "answer": "Please cancel the paid subscription directly through the platform where it was originally purchased (our website, the App Store, or Google Play). If you prefer, you can also contact our support team and we’ll be happy to assist you."
+      },
+      {
+        "question": "What happens to my Contributor plan if I stop sharing data?",
+        "answer": "If for some reason your receiver stops sending data, you’ll receive the usual emails as per your notification settings. If the data feed is not restored within 7 days, your account will be downgraded to Free. If you start successfully sending data again, you will be reupgraded back to a Contributor plan."
+      }
+    ],
+    "footer": {
+      "notice": "Flightradar24 reserves the right to change what’s included in the Contributor plan without advance notice."
+    },
+    "become_contributor_ways": {
+      "title": "There are 3 ways to share data with Flightradar24:"
+    },
+    "feedback": {
+      "title": "Leave feedback",
+      "form": {
+        "message_placeholder": "Feedback",
+        "success": {
+          "title": "Feedback sent",
+          "desc": "Your feedback is important to us. Thank you for sharing."
+        },
+        "errors": {
+          "title": "Something went wrong",
+          "desc": "Please try again later.",
+          "please_enter_your_feedback": "Please enter your feedback."
+        },
+        "characters_remaining": "{characters} characters remaining"
+      }
+    }
+  },
+  "coverage": {
+    "activate": {
+      "meta": {
+        "title": "Activate new receiver - Pi24 Raspberry Pi receiver",
+        "description": "Activate your Pi24 (Raspberry Pi) ADS-B receiver and connect it to your Flightradar24 account to share flight tracking data."
+      },
+      "title": "Activate new receiver",
+      "signed_out": {
+        "text": "Please {login} to activate your receiver. If you don't already have a FR24 account you can {register}",
+        "login": "login",
+        "register": "register one here."
+      },
+      "intro": {
+        "online": "Pi24 (Raspberry Pi-based) receivers online in the same network as your web browser.",
+        "click_activate": "Click \"Activate\" on the receiver you want to connect to your Flightradar24 account."
+      },
+      "devices": {
+        "mac_address": "Mac address",
+        "local_ip": "Local IP",
+        "last_seen": "Last seen",
+        "status": "Status",
+        "online": "Online",
+        "offline": "Offline",
+        "activate": "Activate",
+        "activated": "Activated"
+      },
+      "form": {
+        "mark_position": "Please mark exact position of the receiver",
+        "latitude": "Latitude",
+        "longitude": "Longitude",
+        "altitude": "Altitude",
+        "meters": "(meters)",
+        "feed_type": "Feed type",
+        "feed_type_placeholder": "Please select an option",
+        "feed_type_adsb": "Activate as Mode-S/ADS-B",
+        "feed_type_uat": "Activate as UAT only for Canada, US and Mexico",
+        "zoom_in": "Please zoom in to set exact receiver location",
+        "verify": "Verify application",
+        "register": "Activate receiver",
+        "everything_ok": "Everything is OK!",
+        "request_failed": "Something went wrong. Please try again.",
+        "errors": {
+          "required": "This field is required.",
+          "latitude": "Latitude must be between -90 and 90.",
+          "longitude": "Longitude must be between -180 and 180.",
+          "altitude": "Altitude must be between -500 and 10000.",
+          "feed_type": "Please select a feed type."
+        }
+      },
+      "instructions": {
+        "not_in_list": "If your receiver is not in the list above please follow the instructions {here}",
+        "here": "here.",
+        "title": "Instructions",
+        "ssh": "SSH into your Raspberry Pi and execute this command:",
+        "details": "You will be asked to enter your email address, antenna position and other details.",
+        "welcome": "Welcome as a contributor to Flightradar24!"
+      }
+    },
+    "statistics": {
+      "meta": {
+        "title": "ADS-B data statistics - Real-time flight tracker | Flightradar24",
+        "description": "Our top radar and users data with Flightradar24 ADS-B receivers, Raspberry Pi home-built receivers, Windows, Linux and MacOS based data sharing software."
+      },
+      "title": "ADS-B data statistics",
+      "intro": "Statistics on this page include data shared via FR24 {adsb} receivers, Radarcapes, Raspberry Pi home-built receivers, Linux and MacOS based FR24 data sharing software. Data is displayed for activity over the past 30 days, updated at 12 hour intervals. As we continue to develop this page, additional statistics will be added.",
+      "adsb": "ADS-B",
+      "username": {
+        "text": "{question} Set your username {here}",
+        "question": "Are you shown as Anonymous below?",
+        "here": "here."
+      },
+      "tips": {
+        "title": "How can you improve your ranking?",
+        "antenna": "Install the {strong}",
+        "antenna_strong": "antenna as high as possible.",
+        "cable": "Try keeping {strong}",
+        "cable_strong": "cable length short.",
+        "online": "Use devices for data sharing which can be kept {strong} e.g Raspberry Pi or an old computer.",
+        "online_strong": "online 24/7",
+        "blog": "Read more on the blog"
+      },
+      "tabs": {
+        "label": "Ranking",
+        "top_radars": "Top radars",
+        "top_users": "Top users"
+      },
+      "search": "Search by Radar or Username",
+      "table": {
+        "rank": "Rank",
+        "radar": "Radar",
+        "username": "Username",
+        "radar_count": "No. of radars",
+        "country": "Country",
+        "score": "Score",
+        "uptime": "Uptime",
+        "max_range": "Max range",
+        "avg_range": "Avg range",
+        "worldwide": "Worldwide"
+      },
+      "help": {
+        "rank": "Current rank ( compared with yesterday )",
+        "username": "If you are a sharer, you can choose your username in your account preferences",
+        "score": "Score = SUM( (2 x Uptime (min) + 2 x Max range + Avg range) of day 1, (2 x Uptime (min) + 2 x Max range + Avg range) of day 2, ... (2 x Uptime (min) + 2 x Max range + Avg range) of day 30) )/10",
+        "uptime": "Total uptime of radar in the last 30 days, hours",
+        "max_range": "Maximum range of radar in the last 30 days, nmi",
+        "avg_range": "Average range of radar in the last 30 days, nmi",
+        "users": {
+          "uptime": "Total uptime of all users radars in the last 30 days, hours",
+          "max_range": "Maximum range of all users radars in the last 30 days, nmi",
+          "avg_range": "Average range of all users radars in the last 30 days, nmi"
+        }
+      },
+      "row": {
+        "anonymous": "Anonymous",
+        "yesterday_rank": "Yesterday's rank: {rank}",
+        "radar_stats": "{radar} stats"
+      },
+      "empty": {
+        "text": "Sorry, we don't have any radars in specified country.",
+        "link": "Be the first one!"
+      },
+      "error": "Something went wrong. Please try again.",
+      "unranked": "-",
+      "load_more": "Load more radars",
+      "load_earlier": "Load previous radars",
+      "loading": "Loading"
+    },
+    "build": {
+      "meta": {
+        "title": "Build your own ADS-B receiver - Pi24 client for flight tracking",
+        "description": "Find out how to build your own ADS-B receiver with Flightradar24 and you can help us increase the flight tracking coverage in your area."
+      },
+      "title": "Build your own ADS-B receiver",
+      "intro": {
+        "parts": "To get started, you will need to order a few parts that are available all over the world, but vendors and availability may vary by country.",
+        "client": "Your receiver will run Flightradar24's Pi24 client to track flights within 200-400 miles and will automatically share data with Flightradar24. You can track flights directly off your Pi24 device or via Flightradar24.com",
+        "contributor": "As a valued data contributor you’ll also get to shape the future of Flightradar24 through our invitation-only {plan} that allows you to use and provide feedback on {features}.",
+        "plan": "Contributor plan",
+        "features": "60+ premium features"
+      },
+      "video_title": "How to build and set up a Flightradar24 ADS-B receiver",
+      "download": {
+        "title": "Build your own",
+        "text": "Share data with us and provide feedback.",
+        "button": "Download Pi24"
+      },
+      "equipment": {
+        "title": "What to get",
+        "required": "Required",
+        "optional": "Optional",
+        "raspberry_pi": {
+          "title": "Raspberry Pi",
+          "text": "Pi24 supports Raspberry Pi model 3b+ or newer."
+        },
+        "power_supply": {
+          "title": "Power supply for RPI",
+          "text": "A power supply of 5.1V and 3A is recommended."
+        },
+        "sd_card": {
+          "title": "8 GB MicroSD card",
+          "text": "8GB is the minimum requirement. You can use a larger as well."
+        },
+        "dongle": {
+          "title": "ADS-B USB dongle with antenna",
+          "text": "Buy any RTL2832/R820T2 based dongle that is available to you locally."
+        },
+        "card_reader": {
+          "title": "MicroSD Card Reader"
+        },
+        "casing": {
+          "title": "Casing for Raspberry Pi"
+        },
+        "ethernet_cable": {
+          "title": "Ethernet cable",
+          "text": "RJ45 network cable (Cat 5/6/7)."
+        }
+      },
+      "install": {
+        "title": "Installation instructions",
+        "flash": {
+          "title": "Install Pi24 on your microSD card",
+          "download": "{image} ({md5})",
+          "image": "Download Pi24 Image",
+          "md5": "MD5",
+          "etcher": "Download {etcher} and install it.",
+          "etcher_link": "Etcher",
+          "open": "Open Etcher",
+          "select_file": "Click on “flash from file”, navigate to your download directory where you downloaded the Pi24 image, and select it.",
+          "select_target": "Click on “select target”, choose your SD card, and click “select”.",
+          "write": "Click “flash\", wait for the process to complete, and then eject the SD card."
+        },
+        "setup": {
+          "title": "Setting up your Pi24",
+          "optional": "(Optional)",
+          "wifi": "If you want to configure Wi-Fi directly on the Pi, plug the SD card back into your computer and navigate to it. There you will find a file named “wpa_supplicant.conf”, open it and enter {country} (two-letter country code), your router name in {ssid} and the password in {psk}, within the quotes. Save the changes to the file and eject the SD card.",
+          "country": "Country",
+          "ssid": "ssid",
+          "psk": "psk",
+          "sharing_key": "If you already have a sharing key, you will find a file called fr24key.txt (for UAT the file is fr24key-uat.txt), enter your sharing key there (just the key in plain text, nothing else), save, and eject the SD card. If you do this step, you will automatically get your previous radar ID back and you don’t need to follow the activation procedure below in this case.",
+          "insert_card": "Insert the SD card into the slot at the bottom of your Raspberry Pi.",
+          "plug_dongle": "Plug in your ADS-B dongle with the antenna cable.",
+          "plug_cables": "Next, plug in all the other cables (Ethernet, Power) into your Pi24.",
+          "activate": "On your computer, or LAN connected smartphone/tablet, click on the {link} and our system will automatically detect your Pi24 and ask you to register it.",
+          "activate_link": "following link",
+          "done": "That is all you have to do, once your receiver is active you will receive an email from us with instructions on how you can access your free Flightradar24 Contributor subscription"
+        },
+        "advanced": {
+          "title": "Advanced users",
+          "ssh": "Please note the default credentials for SSH access to Raspberry Pi",
+          "username": "Username: pi",
+          "password": "Password: raspberry",
+          "raspi_config": "You can load the Raspberry Pi configuration menu by typing 'raspi-config'. Here you are able to set up your Rpi according to your needs.",
+          "os": "Pi24 image is based on Raspberry Pi OS Lite."
+        }
+      },
+      "mlat": {
+        "title": "Important!",
+        "disable": "If you are sharing to other networks alongside Flightradar24, please disable MLAT.",
+        "change": "When the installation is complete, please make the change in either the Raspberry Pi’s Web UI or edit the fr24feed.ini config file."
+      },
+      "faq": {
+        "title": "FAQ",
+        "contributor": {
+          "question": "How do I access the Contributor plan?",
+          "answer": "After you install the receiver, we will activate it on our network. At this point you will receive an email with info on how to access the {plan} that allows you to use and provide feedback on {features}."
+        },
+        "feeds": {
+          "question": "Can I have more than one feeds under the same email address?",
+          "answer": "Yes, up to 3! If you have more locations, you can either register them under another email address and then contact {email} to merge it to your primary email address or ask support to provide you additional sharing key(s) under the same email address."
+        },
+        "images": {
+          "question": "Can I use images other than Pi24 like the stock Raspberry Pi OS etc?",
+          "answer": "Yes, you can use other images but for those you would need to download and install FR24 data sharing application. Refer to {link} section for details.",
+          "link": "Share your data"
+        },
+        "not_listed": {
+          "question": "Why am I not seeing my receiver on \"Activate Raspberry Pi\" page?",
+          "answer": "If you have installed any other image than Pi24 then your receiver won't show up on this page. You would be required to download and install FR24 data sharing application. For details refer to {link} section.",
+          "link": "Raspberry Pi"
+        },
+        "radar": {
+          "question": "Can I see just the data my receiver is sharing on the Flightradar24 map?",
+          "answer": "Yes, enter your radar ID in the Radar filter to view just the aircraft you're tracking on the live Flightradar24 map."
+        }
+      }
+    },
+    "share": {
+      "meta": {
+        "title": "Share your ADS-B data - Real-time flight tracker | Flightradar24",
+        "description": "Share your ADS-B data with Flightradar24 and you can help us increase the flight tracking coverage. You’ll also receive our invitation-only Contributor plan."
+      },
+      "title": "Share your ADS-B data",
+      "intro": {
+        "network": "Flightradar24 operates the world's largest network of {adsb}/{mode_s} receivers. This network, together with government air traffic control and other data sources, is how Flightradar24 is able to track aircraft around the globe.",
+        "coverage": "You can help us increase the flight tracking coverage in your area by uploading data from your ADS-B receiver.",
+        "contributor": "By sharing {adsb} data with Flightradar24, you’ll help making real-time flight information available to millions of aviation enthusiasts around the world. As a thank you, you’ll receive our invitation-only {plan} with access to 60+ premium features and the opportunity to share your feedback.",
+        "adsb": "ADS-B",
+        "mode_s": "Mode S",
+        "plan": "Flightradar24 Contributor plan"
+      },
+      "manual": {
+        "title": "PDF manual for data sharing software",
+        "text": "You can download the Flightradar24 manual here.",
+        "button": "Download manual"
+      },
+      "tabs": {
+        "title": "Flightradar24 data sharing software is available for:",
+        "pi": "Raspberry Pi",
+        "linux": "Linux",
+        "uat": "UAT"
+      },
+      "pi": {
+        "title": "If you are already running a Raspberry Pi with DVB-T stick:",
+        "ssh": "SSH into your Raspberry Pi and execute this command:",
+        "asked": "You will be asked to enter your email address, antenna position and other details.",
+        "binaries": "For manual installation, refer to the installation manual linked above. You can still download the binaries directly for armhf ({armhf_deb}, {armhf_tgz}) and arm64 ({arm64_deb}, {arm64_tgz}). See also {changelog} and {object_files}.",
+        "deb": "deb",
+        "tgz": "tgz",
+        "changelog": "changelog",
+        "object_files": "object files",
+        "mlat": {
+          "title": "Important!",
+          "disable": "If you are sharing to other networks alongside Flightradar24, please disable MLAT.",
+          "change": "When the installation is complete, please make the change in either the Raspberry Pi’s Web UI or edit the fr24feed.ini config file."
+        },
+        "build": {
+          "title": "Do you want to build your own receiver?",
+          "text": "You can find step by step instructions on how to build your own receiver here",
+          "button": "Build your own Pi24 receiver"
+        }
+      },
+      "linux": {
+        "title": "Download the latest software for Linux:",
+        "command": "To install FR24FEED, execute the following command in your Linux Terminal",
+        "asked": "You will be asked to enter your email address, antenna position, and other details.",
+        "manual": "For manual installation, refer to the installation manual linked above.",
+        "x86_tgz": "Linux archive i386",
+        "x86_deb": "Linux Debian package i386",
+        "x86_64_tgz": "Linux archive amd64/x86_64",
+        "x86_64_deb": "Linux Debian package amd64/x86_64",
+        "arm": "Linux archive ARM",
+        "download": "Download",
+        "download_version": "Download version {version}",
+        "release_date": "Release date: {date}",
+        "see_pi": "Please see Raspberry Pi tab"
+      },
+      "uat": {
+        "both": {
+          "title": "Share ADS-B & UAT",
+          "text": "If you are already feeding ADS-B 1090 MHz on the same Pi then make sure you upgrade to the dual-band version 1.0.46-0 or later and then run the signup command for UAT",
+          "dongle": "(requires a second DVB-T dongle)",
+          "manual": "Refer to the installation manual linked above (Appendix A) if you need help with setup questions. You need a separate sharing key for UAT.",
+          "warning": "DO NOT USE YOUR ADS-B SHARING KEY."
+        },
+        "only": {
+          "title": "Share UAT only",
+          "text": "If you want to share only UAT data with FR24 or want to install it on a Pi that is already sharing UAT data with another site then execute the following command:",
+          "asked": "You will be asked to enter your email address, antenna position, and other details."
+        }
+      },
+      "faq": {
+        "title": "FAQ",
+        "contributor": {
+          "question": "How do I activate my Contributor plan?",
+          "answer": "If you have a Free account, it will automatically get upgraded after the data starts arriving from your receiver. If you don't have an account yet, sign up for a free account {link}, using the same email that is registered with your receiver.",
+          "link": "here"
+        },
+        "settings": {
+          "question": "How can I view my software settings?",
+          "local": "If you are running FR24 data sharing application on the same computer on which you want to check then type the following in your browser {url}.",
+          "remote": "If you want to access it from a different computer on the same network, let's suppose FR24 data sharing application is running on a Raspberry Pi and you want to check settings from your PC/Mac then {url}."
+        },
+        "sharing_key": {
+          "question": "Can I use one sharing key with more than one feed?",
+          "answer": "No, one sharing key can only be used with one feed. If you want to add more feeds, please contact {email}."
+        },
+        "radar": {
+          "question": "Can I see just the data my receiver is sharing on the Flightradar24 map?",
+          "answer": "Yes, enter your radar ID in the Radar filter to view just the aircraft you're tracking on the live Flightradar24 map."
+        }
+      }
+    },
+    "apply": {
+      "meta": {
+        "title": "Apply for a free ADS-B receiver - Real-time flight tracker | Flightradar24",
+        "description": "Are you interested in helping us increase ADS-B and MLAT coverage in your area? Find out how you can apply for a free ADS-B receiver with Flightradar24.",
+        "mobile_title": "Apply for a receiver"
+      },
+      "language_select": "Language",
+      "step1": {
+        "title": "Apply for a free ADS-B receiver",
+        "intro": {
+          "coverage": "Are you interested in helping us increase {adsb} and {mlat} coverage in your area? Each week Flightradar24 sends out 30-50 complete ADS-B receiver sets (including receiver, antenna, and cables - no external computer needed) free of charge to suitable hosts around the world. By sharing ADS-B data you will help with the flight tracking in your area and make it available to millions of aviation enthusiasts around the world.",
+          "adsb": "ADS-B",
+          "mlat": "MLAT",
+          "contributor": "As a valued data contributor you’ll also get to shape the future of Flightradar24 through our invitation-only {plan} that allows you to use and provide feedback on {features}.",
+          "plan": "Contributor plan",
+          "features": "60+ premium features"
+        },
+        "documentation": {
+          "text": "Please find details about our Flightradar24 receiver. Here you will learn about the content of the receiver kit and what to consider when wanting to host our receiver.",
+          "button": "Download documentation (English)"
+        },
+        "success_title": "Host a free FR24 receiver",
+        "success": "Thank you for completing the form. A Flightradar24 representative will go through it shortly. If you are chosen to host equipment, we will let you know via email. We keep all applications on file, so even if your application is not accepted right away, there's a chance that this might happen at a later date.",
+        "recently_submitted": "You recently submitted an application to host a Flightradar24 ADS-B receiver. An email with further instructions has been sent to the email address you provided. If you wish to submit an application for a separate location, you may do so two minutes after the submission of the previous application."
+      },
+      "faq": {
+        "title": "FAQ",
+        "firewall": {
+          "question": "We are an airport and behind a firewall. What changes do we need to allow in our system for receiver to be able to upload data?",
+          "answer": "If you are behind a firewall, you need to allow the receiver to connect to Flightradar24 servers on UDP port 443 (default) or UDP 8099 (backup)."
+        },
+        "priority": {
+          "question": "Are any locations given priority?",
+          "answer": "We prioritize all civilian airport installations as well as {link}.",
+          "link": "additional select locations"
+        },
+        "interference": {
+          "question": "Does the Flightradar24 antenna cause interference?",
+          "answer": "No, it's only used to receive the signal. It doesn't transmit."
+        },
+        "contributor": {
+          "question": "How do I access the Contributor plan?",
+          "answer": "After you install the receiver, we will activate it on our network. At this point you will receive an email with info on how to access the {plan} allowing you to use and provide feedback on {features}."
+        },
+        "delay": {
+          "question": "What if I am not able to install the equipment within the promised one week after arrival?",
+          "answer": "Please {link} of the delay.",
+          "link": "inform us"
+        },
+        "locations": {
+          "question": "I have more than one location, can I apply for all of them?",
+          "answer": "Yes, you are welcome to apply for all locations."
+        }
+      },
+      "aside": {
+        "about": {
+          "title": "About the FR24 Box Receiver",
+          "text": "This high-quality receiver is built on the proven technology of the Mode-S Beast. But we've added a Beaglebone computer and GPS antenna making this the most advanced and best performing Mode-S receiver available to the public.",
+          "compact": "Compact – measuring just 100x60x30mm",
+          "ethernet": "Connects directly to your router/modem by Ethernet cable",
+          "no_pc": "Does {not} need a PC to run",
+          "not": "NOT"
+        },
+        "shipment": {
+          "title": "The shipment includes everything you need:",
+          "receiver": "FR24 ADS-B Receiver",
+          "gps": "GPS antenna with 5m/10m cable (weatherproof)",
+          "power": "DC power supply (110V-230V AC input)",
+          "ethernet": "5 m Ethernet cable",
+          "antenna": "42 cm long external Mode-S antenna with mounting clamps (4 dBi gain, weatherproof)",
+          "connector": "SMA male Mode-S antenna connector",
+          "coax": "5,10 or 15m LMR300 7.6mm diameter low-loss coax cable with N-type and SMA male connectors"
+        },
+        "video": {
+          "title": "Tutorial for Flightradar24 receiver installation",
+          "frame_title": "Tutorial for receiver hosts: how to install and set up your Flightradar24 receiver and antennas!"
+        },
+        "most_wanted": {
+          "title": "Most wanted receiver location",
+          "text": "With more than 50,000 ADS-B receivers connected to Flightradar24, we maintain the largest receiver network in the world. But we’re always looking for additional receiver hosts in areas that either lack coverage or need additional coverage. Take a look at our list of most wanted airport locations. Do you live or work near one of these airports?",
+          "button": "View our most wanted locations"
+        },
+        "requirements": {
+          "title": "Requirements for hosting",
+          "reception": "{lead} – i.e. the antenna will be placed outside on a roof, mast or similar and have a 360 degree unobstructed view of the sky",
+          "reception_lead": "I am able to offer excellent reception conditions",
+          "install": "{lead} and receiver online within one week from receiving the equipment",
+          "install_lead": "I am able to get the antenna to its intended locations",
+          "online": "{lead} sending data to Flightradar24 servers via an uninterrupted internet connection",
+          "online_lead": "I am able to keep the receiver online 24/7",
+          "return": "If for some reason hosting a receiver doesn't work out – I am OK with sending the equipment back upon request (at Flightradar24's expense)",
+          "exceptions": "Exceptions to these requirements can be made to applications from unique locations."
+        }
+      },
+      "form1": {
+        "personal_information": "Personal information",
+        "name": "Full name",
+        "email": "E-Mail address",
+        "email_confirmation": "Confirm Email",
+        "city": "City",
+        "country": "Select country",
+        "country_label": "Country",
+        "location": {
+          "title": "Location",
+          "help": "To help us identify where you would host the ADS-B equipment, {mark}. On the map, zoom in to find your location and click to place the marker. You can then drag the marker to your exact location. Please be as precise as possible when marking your location.",
+          "mobile_help": "To help us identify where you would host the ADS-B equipment, {mark}. On the map, pinch to zoom and use two fingers to move the map to the exact location where you'd like to place the equipment. Please be as precise as possible when marking your location.",
+          "mark": "please mark your location on the map below",
+          "autofill_tip": "Please place/drag marker on map to mark your location. This field will be automatically filled.",
+          "your_location": "Your location",
+          "zoom_in": "Zoom in further to place the marker on your location."
+        },
+        "latitude": "Latitude",
+        "longitude": "Longitude",
+        "optional_questions": "Optional questions",
+        "uat": {
+          "question": "Would you be interested in tracking {link} traffic as well?",
+          "help": "With more than 200,000 general aviation aircraft in the United States, adding {link} coverage will help us track a much larger share of non-commercial air traffic.",
+          "link": "UAT"
+        },
+        "experience": {
+          "question": "Do you have previous experiences with antennas and receivers?",
+          "comment": "Please tell us a bit about your experience with antennas and/or receivers"
+        },
+        "airport": {
+          "question": "Will the equipment be installed at an airport?",
+          "name": "Enter airport name"
+        },
+        "equipment": {
+          "question": "Do you already own ADS-B equipment?",
+          "comment": "Please tell us more about the ADS-B equipment you have"
+        },
+        "ham": {
+          "question": "Are you an amateur radio operator (HAM)?",
+          "callsign": "Enter callsign"
+        },
+        "yes": "Yes",
+        "no": "No",
+        "agree": "I have read all the requirements and confirm that I am able to meet them.",
+        "submit": "Send application",
+        "invalid_link": "The link you followed is not valid. You can apply for a free ADS-B receiver with the form below."
+      },
+      "form2": {
+        "title": "Free ADS-B equipment offer - second step",
+        "intro": {
+          "purpose": "The ADS-B equipment that we are sending out is expensive and in limited supply. To ensure that it's put to good use, we'd like to know a bit more about you and the location where you intend to install the equipment.",
+          "process": "To help us with that, please complete the form below and upload the requested photos. A Flightradar24 representative will go through your answers. If you are chosen to host equipment, we will let you know via email. We keep all applications on file, so even if your application is not accepted right away, there's a chance that this might happen at a later date.",
+          "contact": "If you have any questions, please contact {email}"
+        },
+        "required_note": "Fields marked with {asterisk} (asterisk) are required.",
+        "on_this_page": "On this page",
+        "yes": "Yes",
+        "no": "No",
+        "experience": {
+          "title": "Relevant Experience",
+          "has_equipment": "Do you currently have a Mode-S receiver?",
+          "equipment": "Make and model of your Mode-S receiver",
+          "has_radio_licence": "Are you a licensed radio operator?",
+          "callsign": "Callsign",
+          "antennas": "Have you fitted external antennas in the past?",
+          "has_previous_receiver": "Have you previously had a Mode-S receiver?",
+          "previous_receiver": "Enter make and model of your equipment you previously had",
+          "has_forums": "Are you a member of an aviation or virtual radar forum?",
+          "forums": "Provide forums names",
+          "english_level": "What's your written English proficiency level?",
+          "select_level": "Select level",
+          "levels": {
+            "basic": "Basic",
+            "intermediate": "Intermediate",
+            "fluent": "Fluent"
+          },
+          "upload_speed": "What's your Internet upload speed (in Mbps)? Please use {link}",
+          "upload_speed_link": "www.speedtest.net",
+          "upload_speed_placeholder": "Enter upload speed (in Mbps)",
+          "notes": "Is there anything else you would like us to know about your suitability as host of Flightradar24 ADS-B equipment?",
+          "notes_placeholder": "Aviation experience, receiver knowledge, technical expertise, etc."
+        },
+        "location": {
+          "title": "Receiver/Antenna Location",
+          "antenna": "The Mode-S antenna must be installed outside, clear of all obstacles such as trees, buildings and high ground, all of which can block data from aircraft. Some locations may not allow an external antenna so please check this first. Installations on apartment balconies or inside roof spaces are not suitable. The antenna is 55 cm long and can either be clamped to a pole or bolted to a chimney or similar.",
+          "read_more": "Read more about installing the antenna.",
+          "receiver": "The receiver needs to be placed inside a building or weather proof cabinet no further than 10 meters from the antenna, connected directly to a free RJ45 port on your router/modem, and connected to the Internet 24x7. No external computer is needed, but the receiver must be connected to a power supply.",
+          "has_obstacles": "Any nearby obstacles like building(s), tree(s) or high ground? {link}",
+          "obstacles_link": "Please see this PDF for more information.",
+          "obstacles": "Please indicate direction of obstacles from receiver location and include estimate of distance and height.",
+          "ethernet": "Can you connect the receiver to your router/modem using an Ethernet cable?",
+          "coax_length": "Coaxial cable length required? The coax will run from antenna to receiver. Allow for bends.",
+          "select_length": "Select length",
+          "meters": "{count} Meters / {feet} Feet"
+        },
+        "address": {
+          "installation_title": "Installation Address",
+          "installation_help": "Please complete the form below using the address for the intended installation",
+          "delivery_title": "Delivery Address",
+          "same_as_installation": "Is delivery address the same as installation address?",
+          "name": "Full name",
+          "company": "Company name",
+          "address_line_1": "Address line 1",
+          "address_line_2": "Address line 2",
+          "up_to_45": "Up to 45 characters",
+          "city": "City",
+          "province": "County, province, or state",
+          "post_code": "Zip or postal code",
+          "country": "Country",
+          "dialing_code": "Country dialing code",
+          "select_country": "Select country",
+          "select_code": "Select code",
+          "mobile": "Mobile phone number",
+          "phone": "Phone number",
+          "optional": "{label} (optional)"
+        },
+        "photos": {
+          "title": "Upload Photos",
+          "intro": "To be able to evaluate your location, we need you to provide a couple of photos. If you are not able to take photos from the intended antenna position, photos from ground level will suffice.",
+          "formats": "Please note that only JPEG, PNG and GIF files are accepted (max 20 MB per file).",
+          "upload_starts": "File upload starts when selecting a file",
+          "antenna_position": "Photo of where you will install the antenna - please mark where the antenna will be positioned",
+          "direction": "Photo looking due {direction} from where the antenna will be located",
+          "north": "NORTH",
+          "east": "EAST",
+          "south": "SOUTH",
+          "west": "WEST",
+          "already_uploaded": "File {file} already uploaded",
+          "successfully_uploaded": "File {file} successfully uploaded",
+          "uploading": "Uploading {file}",
+          "delete": "Click to delete",
+          "delete_confirm": "Are you sure you want to delete this file?",
+          "choose_file": "Choose file",
+          "no_file_chosen": "No file chosen"
+        },
+        "submit": "Send application",
+        "error": "Your application was not saved due to an unexpected error. Please try again later. If the problem persists, please contact {email} and send us screenshots, device and browser details you use.",
+        "reload": "Reload",
+        "already_submitted": "There is already an application submitted with that information."
+      },
+      "errors": {
+        "required": "Value is required and can't be empty",
+        "name_too_short": "The input is less than 2 characters long",
+        "too_long_50": "The input is more than 50 characters long",
+        "too_long_1000": "The input is more than 1000 characters long",
+        "too_long_250": "The input is more than 250 characters long",
+        "too_long_10": "The input is more than 10 characters long",
+        "too_long_2000": "The input is more than 2000 characters long",
+        "email": "The input is not a valid email address",
+        "email_mismatch": "E-Mail mismatch",
+        "not_found": "The input was not found in the haystack",
+        "latitude": "The input is not between '-90' and '90', inclusively",
+        "longitude": "The input is not between '-180' and '180', inclusively",
+        "characters": "The input contains characters that are not supported",
+        "agree": "You have to confirm you read above requirements",
+        "captcha": "We could not verify that you are not a robot. Please try again.",
+        "too_long_100": "The input is more than 100 characters long",
+        "too_long_45": "The input is more than 45 characters long",
+        "latin": "Please use only basic latin characters",
+        "phone": "Please enter a valid phone number",
+        "upload_mbps": "The input is not a number between '0' and '10000', inclusively",
+        "photos_missing": "Please upload all five photos before you send the form",
+        "link_invalid": "The link you followed is not valid.",
+        "not_editable": "Your application can no longer be changed.",
+        "photo_exists": "File already uploaded",
+        "photo_missing": "File not found",
+        "upload_failed": "Could not transfer your file. Please try again later",
+        "delete_failed": "Can not delete file. Please try again later",
+        "file_type": "Selected file is not a valid JPEG, PNG or GIF file",
+        "file_too_small": "Minimum expected size for file is 10 kB",
+        "file_too_large": "Exceeded allowed file size (20 MB)",
+        "photo_dimensions": "The photo can be at most 1920 pixels wide and high",
+        "session_expired": "Your session has expired. Please reload the page and try again.",
+        "submit_failed": "We could not send the form. Please try again later."
+      },
+      "confirm": {
+        "title": "Please confirm your interest",
+        "details_title": "Confirm your interest",
+        "subtitle": "and validate details we received from you",
+        "provided": "Details you provided",
+        "delivery": {
+          "title": "Delivery details",
+          "name": "Full name",
+          "company": "Company",
+          "email": "E-Mail",
+          "phone": "Phone",
+          "mobile": "Mobile",
+          "address": "Address",
+          "city": "City",
+          "province": "Province",
+          "post_code": "ZIP/Post code:",
+          "country": "Country"
+        },
+        "equipment": {
+          "title": "Equipment details",
+          "coax": "Coaxial cable length",
+          "meters": "{length} Meters / {feet} Feet"
+        },
+        "installation": {
+          "title": "Installation details",
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "marker": "Location marked by you"
+        },
+        "notes": {
+          "changes": "Please select {option} option if you are going to be away from the address you have entered or if there is no one else who is able to collect the package for you within the next two months. Please provide details so that we may adjust the shipping dates in accordance with your presence at the location.",
+          "changes_option": "[I want to provide changes]",
+          "decline": "Please select {option} if you have changed your mind and no longer wish to host the the equipment. Please feel free to enter details.",
+          "decline_option": "[I'm not interested anymore]",
+          "support": "Please contact us on {email} if you have any questions",
+          "support_subject": "Hosting Flightradar24 ADS-B Equipment - Details confirmation [Ref #{id}]"
+        },
+        "choices": {
+          "accept": "Everything is correct",
+          "changes": "I want to provide changes",
+          "decline": "I'm not interested anymore"
+        },
+        "changes": {
+          "title": "Tell us about changes",
+          "changes_label": "Please enter details you would like to change in data we received from you",
+          "decline_label": "Please tell us, why you are not interested anymore?",
+          "required": "(required)",
+          "optional": "(optional)"
+        },
+        "terms": {
+          "title": "Terms of use",
+          "intro": "Please read and sign the terms of use:",
+          "reception": "I am able to offer excellent reception conditions – i.e. the antenna will be placed outside on a roof, mast or similar and have a 360 degree unobstructed view of the sky",
+          "online_within_week": "I am able to get the antenna to its intended location and receiver online within one week from receiving the equipment",
+          "online_always": "I am able to keep the receiver online 24/7 sending data to Flightradar24 servers via an uninterrupted internet connection",
+          "send_back": "If for some reason hosting a receiver doesn’t work out – I am OK with sending the equipment back upon request (at Flightradar24’s expense)",
+          "return_on_request": "Flightradar24 can at any time ask for return of the equipment. I am OK with sending the equipment back at Flightradar24’s expense.",
+          "agree": "I have read the above requirements and confirm that I am able to meet them"
+        },
+        "submit": "Send confirmation",
+        "messages": {
+          "not_found": "Sorry, but internal error occurred and we are unable to check your request. Please try again later or contact our {support}.",
+          "already_answered": "It seems You already submitted your confirmation. Having questions? Please contact our {support}.",
+          "support": "support",
+          "accepted": "Thank you! Your confirmation has been successfully sent.",
+          "changes_sent": "Thank you! Your confirmation has been successfully sent. We will contact you as soon as possible.",
+          "declined": "Thank you! Your message has been successfully sent. Should you change your mind, you are welcome to apply again.",
+          "error": "An unexpected error occurred. Please try again later."
+        }
+      }
+    }
+  },
+  "feed_stats": {
+    "meta": {
+      "title": "{radar} Statistics"
+    },
+    "breadcrumb": "Feed stats",
+    "breadcrumb_account": "Account",
+    "breadcrumb_data_sharing": "Data sharing",
+    "title": "{radar} Statistics",
+    "help_label": "About {topic}",
+    "private": {
+      "title": "This feed is private",
+      "body": "This user has not opted in to data feed statistics sharing."
+    },
+    "radars": {
+      "anonymous": "User's radars",
+      "owner": "{owner}'s radars"
+    },
+    "rows": {
+      "status": "Status",
+      "local_ip": "Local IP",
+      "mac_address": "MAC address",
+      "first_seen": "First seen online",
+      "uptime": "Uptime",
+      "uptime_note": "(as % of available time)",
+      "coordinates": "Coordinates",
+      "software_version": "Software Version",
+      "software_version_unknown": "N/A",
+      "offline_email": "Offline Email",
+      "sharing_key": "Sharing key",
+      "documentation": "Documentation",
+      "empty": "-"
+    },
+    "summary": {
+      "uptime": "Uptime: {value}",
+      "software": "Software: {value}",
+      "first_seen": "First seen online: {value}",
+      "expand": "Show radar details",
+      "collapse": "Hide radar details"
+    },
+    "coordinates": {
+      "show": "Show coordinates",
+      "hide": "Hide coordinates",
+      "edit": "Click here to edit/update your coordinates",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "altitude": "Altitude",
+      "altitude_unit": "(in feet)",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "offline_email": {
+      "label": "Offline Email",
+      "tooltip": "Automatic notification via email when we detect your feed is offline",
+      "hours": {
+        "1": "1 hour",
+        "6": "6 hours",
+        "24": "24 hours",
+        "48": "48 hours"
+      }
+    },
+    "sharing": {
+      "label": "Stats Sharing",
+      "tooltip": "Share your feed statistics with other users"
+    },
+    "settings": {
+      "error": "An error has occurred, please try again."
+    },
+    "documentation": {
+      "text": "Please find details about our Flightradar24 Feeder Stats page.",
+      "download": "Download documentation",
+      "download_short": "Download"
+    },
+    "statistics": {
+      "title": "Statistics",
+      "picker": "Statistics for",
+      "counters": {
+        "aircraft_seen": "Aircraft seen",
+        "positions_reported": "Positions reported",
+        "maximum_distance": "Maximum distance",
+        "hits_reported": "Hits reported"
+      },
+      "distance": "{distance} nm",
+      "uptime": "{percent} %",
+      "unavailable": "Data currently unavailable. Please try again later.",
+      "no_data": "No recent data for this radar",
+      "last_7_days": "Last 7 days",
+      "weekdays": {
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun"
+      },
+      "availability": {
+        "title": "Daily availability",
+        "series": "Availability",
+        "utc": "UTC"
+      },
+      "histogram": {
+        "title": "Histogram",
+        "series": "Contacts",
+        "y_title": "Contacts",
+        "tooltip": "Contacts: {y}"
+      },
+      "weekly": {
+        "title": "Aircraft seen",
+        "series": "Aircraft",
+        "y_title": "Aircraft",
+        "tooltip": "Aircraft: {y}",
+        "help": "Number of ICAO 24-bit addresses (Mode-S \"hex codes\") seen by receiver.",
+        "help_more": "Read more here:",
+        "help_link": "Aviation transponder interrogation modes"
+      },
+      "polar": {
+        "title": "Polar plot",
+        "range": "Range [nm]",
+        "tooltip": "Positions reported ({distance}): {hits}",
+        "range_tooltip": "Range {y}nm",
+        "key_label": "Positions",
+        "key_low": "Few",
+        "key_high": "Many",
+        "bands": {
+          "0": "0–50nm",
+          "1": "50–100nm",
+          "2": "100–200nm",
+          "3": ">200nm"
+        }
+      },
+      "positions": {
+        "title": "Hits and positions reported",
+        "hits": "Hits",
+        "positions": "Positions",
+        "x_title": "UTC",
+        "y_title": "Contacts",
+        "help_positions_label": "Positions reported:",
+        "help_positions": "Number of aircraft positions reported to receiver.",
+        "help_hits_label": "Hits reported:",
+        "help_hits": "Number of updates from aircraft to receiver - regardless of update content."
+      }
+    },
+    "ranking": {
+      "title": "Ranking",
+      "view_full": "View full ranking",
+      "global": "Global",
+      "country": "Country",
+      "columns": {
+        "rank": "Rank",
+        "username": "Username",
+        "score": "Score",
+        "uptime": "Uptime",
+        "max_range": "Max Range",
+        "max_range_short": "Max",
+        "avg_range": "Avg Range",
+        "avg_range_short": "Avg"
+      }
+    }
+  },
+  "internal_features": {
+    "title": "Internal features",
+    "description": "Note that page might reload when you change some of these settings",
+    "remove_settings": "Remove internal features settings",
+    "debug": {
+      "title": "Debug",
+      "logger": "Logger",
+      "logger_level": "Log level",
+      "logger_performance": "Performance analytics logger",
+      "repo": "Show repo name"
+    },
+    "grpc": {
+      "title": "gRPC",
+      "simulate_aireon": "Simulate Aireon",
+      "simulate_aireon_description": "Simulated for data source AIREON.",
+      "feed_refresh_interval": "Feed refresh interval",
+      "staging": "Staging"
+    },
+    "airport_history": {
+      "title": "Airport History",
+      "enabled": "Enable Airport History"
+    },
+    "render": {
+      "title": "Rendering",
+      "show": "Show",
+      "hide": "Hide",
+      "aircraft_animation_hints": "Show aircraft animation hints",
+      "aircraft_animation_hints_include_labels": "Include labels",
+      "playback_render_server": "Playback server render",
+      "webgl_custom_color": "Use aircraft custom color",
+      "webgl_custom_color_value": "Aircraft color",
+      "overlay_effect_snow": "Overlay effect: snow"
+    },
+    "hints": {
+      "title": "Hints",
+      "filters_highlight": "Filters highlight",
+      "search_route": "Search route",
+      "onboarding_settings": "Onboarding settings",
+      "airport_history": "Airport history",
+      "airport_history_search": "Airport history search shortcut"
+    },
+    "announcements": {
+      "title": "Announcements",
+      "reset": "Reset"
+    },
+    "modals": {
+      "title": "Modals",
+      "involuntary_churn": "Involuntary churn",
+      "involuntary_churn_not_available": "Available only for signed in user.",
+      "upgrade": "Upgrade modal",
+      "new_features": "New features"
+    },
+    "views": {
+      "title": "Views",
+      "drag_info": "Draggable info panels",
+      "multi_info": "Multiple info panels"
+    },
+    "localized_prices": {
+      "title": "Localized prices & new payment",
+      "enabled": "Enable localized prices"
+    },
+    "three_d_map_models": {
+      "title": "3D map models selector",
+      "enabled": "Enable 3D map models selector",
+      "select_model": "Select Model",
+      "select_airline": "Select Airline",
+      "latest_models": "Latest Infinite flight Models",
+      "all_models": "All Model File Names from AWS "
+    },
+    "unresponsive_stream": {
+      "title": "Unresponsive FollowFlight stream",
+      "enabled": "Simulate unresponsive stream"
+    },
+    "airportv2": {
+      "title": "New airports design",
+      "set_airport_weather": "Set airport weather",
+      "airport_weather": "Airport weather",
+      "airport_wind_speed": "Wind speed (kts)",
+      "airport_wind_direction": "Wind direction"
+    }
+  },
+  "base_components": {
+    "translated_message": "Text with {value}",
+    "name": "friend",
+    "faqs": [
+      {
+        "question": {
+          "text": "Hello, {name}?",
+          "params": {
+            "name": {
+              "text": "base_components.name"
+            }
+          }
+        },
+        "answer": {
+          "text": "Hello to you, {name}. These are translations with parameters!",
+          "params": {
+            "name": {
+              "text": "universe",
+              "attrs": {
+                "href": "https://www.flightradar24.com"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

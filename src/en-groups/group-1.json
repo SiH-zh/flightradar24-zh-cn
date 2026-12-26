@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "title": "Flightradar24: Live Flight Tracker",
+    "coordinates": {
+      "title": "Real-Time Flight Tracker Map"
+    },
+    "aircraftCallsignId": {
+      "title": "Real-Time Flight {callsign} Tracker Map"
+    }
+  },
+  "features_names": {
+    "map_view": "Map View",
+    "aircraft": "Aircraft",
+    "airport": "Airport",
+    "multiselect": "Multiselect",
+    "aircraft_list_view": "List View",
+    "airport_list_view": "Airport View",
+    "fleet_list_view": "Fleet View",
+    "playback": "Playback",
+    "multiselect_playback": "Multiselect Playback",
+    "airport_history": "Airport History"
+  },
+  "new_airport_features": {
+    "general": {
+      "title": "Discover the new airport panel",
+      "description": "Access more information and data with expanded sections and added customization. Includes detailed disruption statistics, daily movement, runway usage by takeoffs and landings, and expanded airport and runway details."
+    },
+    "airport_disruption": {
+      "title": "Detailed airport disruption stats",
+      "description": "We’ve expanded our airport disruption statistics to include the number of delayed and canceled flights. You can now filter results by total, arrivals, and departures, as well as view disruptions for yesterday, today, and tomorrow."
+    },
+    "movements_per_day": {
+      "title": "Airport Statistics: Movements per day",
+      "description": "See the total number of landings and takeoffs broken down by day for the last 7 days.  Movements per day are available with a Gold or Business plan."
+    },
+    "runway_usage": {
+      "title": "Airport Statistics: Runway usage",
+      "description": "See the last 7 days of total takeoffs and landings by runway for your chosen airport. Runway usage is available with a Gold or Business plan."
+    },
+    "airport_runway_details": {
+      "title": "Airport & runway details",
+      "description": "Access additional information about an airport and its runways including runway number, length and surface type. Airport & Runway details are available with a Silver, Gold or Business plan."
+    },
+    "airport_pins": {
+      "title": "Many ways to access airport information",
+      "description": "View the airport panel for your chosen airport by clicking on the blue airport icons on the map or by searching directly in the search bar. Choose from thousands of airports globally."
+    }
+  },
+  "new_airport_promo": {
+    "new_features": "New features",
+    "premium_feature": "Premium Feature",
+    "cta_button": "View airport panel",
+    "disclaimer": "Free trial can only be used once. No payment now. Cancel anytime."
+  },
+  "items_of": "{loaded} of {total}",
+  "shortcuts": {
+    "title": "Keyboard Shortcuts",
+    "description": "Use these keys to navigate the site using the keyboard.",
+    "keyboard_navigation": "Keyboard Navigation",
+    "keyboard_shortcuts": "Keyboard Shortcuts",
+    "description_enter_search": "key to enter search",
+    "description_see_all_shortcuts": "key to see all keyboard shortcuts",
+    "operations": {
+      "tab": "Next focusable element",
+      "enter": "Select",
+      "arrows": "Previous/next item",
+      "zoom_in": "Zoom in",
+      "zoom_out": "Zoom out",
+      "hide": "Hide top bar",
+      "full_screen": "Full screen",
+      "map_controls": "Hide/show map controls",
+      "atc_boundaries": "Show ATC boundary name",
+      "search": "Search",
+      "location": "Go to current location",
+      "settings": "Settings menu",
+      "weather": "Weather menu",
+      "filters": "Filters",
+      "widgets": "Widgets menu",
+      "playback": "Global Playback",
+      "views": "Views menu",
+      "help": "Show shortcuts list"
+    },
+    "keys": {
+      "tab": "Tab",
+      "enter": "Enter",
+      "shift": "Shift",
+      "ctrl": "Ctrl",
+      "cmd": "⌘"
+    }
+  },
+  "global": {
+    "faq": "FAQ",
+    "close": "Close",
+    "live": "Live",
+    "on": "On",
+    "off": "Off",
+    "unlock": "Unlock",
+    "more": "More",
+    "read_more": "Read more",
+    "less": "Less",
+    "read_less": "Read less",
+    "not_available": "N/A",
+    "not_available_text": "Not available",
+    "or": "or",
+    "on_preposition": "on",
+    "no_callsign": "N/A",
+    "blocked": "N/A",
+    "utc": "UTC",
+    "loading": "Loading...",
+    "loading_more": "Loading more...",
+    "no_results": "No results found",
+    "reload": "Reload",
+    "show_all": "Show all",
+    "distance": "{distance} away",
+    "new": "new",
+    "watch_now": "Watch now",
+    "only": "only",
+    "remove_ads": "Remove ads",
+    "network_error": "An error occurred. Please try again.",
+    "create": "Create",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "unsaved_changes": "Unsaved changes",
+    "open_menu": "Open menu",
+    "back_to_top": "Back to top",
+    "show_on_map": "Show on map",
+    "captcha_issue": "Oops! We encountered an issue with reCAPTCHA.",
+    "refresh_page": "Please refresh the page and try again.",
+    "today": "Today",
+    "now": "Now",
+    "ads_help_keep_fr24_free": "Ads help keep Flightradar24 free",
+    "submit": "Submit",
+    "learn_more": "Learn more",
+    "skip_to_main_content": "Skip to main content",
+    "breadcrumb": "Breadcrumb",
+    "download_fr24_app": "Download Flightradar24 app",
+    "previous_slide": "Previous slide",
+    "next_slide": "Next slide",
+    "go_to_slide": "Go to slide {number}"
+  },
+  "playback_component": {
+    "timeline": "Playback timeline",
+    "select_date": "Select date",
+    "speed": "Speed",
+    "zoom_timeline": "Zoom timeline"
+  },
+  "date_time": {
+    "second": "{count} second | {count} seconds",
+    "minute": "{count} minute | {count} minutes",
+    "hour": "{count} hour | {count} hours",
+    "day": "{count} day | {count} days",
+    "month": "{count} month | {count} months",
+    "year": "{count} year | {count} years"
+  },
+  "date_time_short": {
+    "second": "{count} sec | {count} secs",
+    "minute": "{count} min | {count} mins",
+    "hour": "{count} hr | {count} hrs",
+    "day": "{count} day | {count} days",
+    "month": "{count} mo | {count} mos",
+    "year": "{count} yr | {count} yrs"
+  },
+  "date_time_minimal": {
+    "second": "{count} s",
+    "minute": "{count} m",
+    "hour": "{count} h",
+    "day": "{count} d",
+    "month": "{count} mo",
+    "year": "{count} y"
+  },
+  "date_time_ago": "{time} ago",
+  "date_time_in": "in {time}",
+  "date_periods": {
+    "yesterday": "yesterday",
+    "today": "today",
+    "tomorrow": "tomorrow"
+  },
+  "date_time_picker": {
+    "date": "Date",
+    "time": "Time",
+    "previous_day": "Previous day",
+    "next_day": "Next day",
+    "choose_date": "Choose date",
+    "previous_month": "Previous month",
+    "next_month": "Next month",
+    "previous_time": "Earlier time",
+    "next_time": "Later time",
+    "choose_time": "Choose time",
+    "date_selected": "{date} selected",
+    "time_selected": "{time} selected",
+    "showing_month": "Showing {month}",
+    "date_unavailable": "{date} is outside the available range"
+  },
+  "units": {
+    "kt": "kts",
+    "kmh": "km/h",
+    "mph": "mph",
+    "fpm": "fpm",
+    "ms": "m/s",
+    "m": "m",
+    "ft": "ft",
+    "km": "km",
+    "miles": "mi",
+    "nm": "NM",
+    "mach": "Ma",
+    "bs": "Beard-seconds",
+    "c": "°C",
+    "f": "°F",
+    "bar": "bar",
+    "hpa": "hPa",
+    "pa": "Pa",
+    "psi": "psi"
+  },
+  "header": {
+    "upgrade": "Upgrade",
+    "add_coverage": "Add coverage",
+    "logo_title": "Flightradar24 - Flight Tracker"
+  },
+  "navigation": {
+    "footer": "Footer",
+    "close_sidebar": "Close sidebar",
+    "flight_tracker_map": "Flight tracker map",
+    "subscription_plans": "Subscription plans",
+    "flight_tracker_apps": "Flight tracker apps",
+    "subscribe_newsletter": "Subscribe to newsletter",
+    "check_out_blog": "Check out blog",
+    "listen_to_podcast": "Listen to podcast",
+    "add_coverage": "Add coverage",
+    "overview": "Overview",
+    "apply_for_free_receiver": "Apply for free receiver",
+    "build_your_own_receiver": "Build your own receiver",
+    "most_wanted_locations": "Most wanted locations",
+    "share_your_data": "Share your data",
+    "data_sharer_statistics": "Data sharer statistics",
+    "commercial_services": "Flight data & API",
+    "data_for_business": "Data for business",
+    "myfr24_flight_logbook": "MyFR24 – flight logbook",
+    "aviation_data": "Aviation data",
+    "airports": "Airports",
+    "airlines": "Airlines",
+    "aircraft": "Aircraft",
+    "flights": "Flights",
+    "callsigns": "Call signs",
+    "pinned_flights": "Pinned flights",
+    "statistics": "Flight tracking statistics",
+    "search": "Search",
+    "media_center": "Press & media center",
+    "follow_us": "Follow us",
+    "about": "About",
+    "apps": "Apps",
+    "contact_us": "Contact us",
+    "how_it_works": "How it works",
+    "ads_b": "ADS-B",
+    "mlat": "MLAT",
+    "uat": "UAT",
+    "ads_c": "ADS-C",
+    "enriching_data": "Enriching data",
+    "glossary": "Glossary",
+    "faq": "FAQ",
+    "careers": "Careers",
+    "privacy_policy": "Privacy policy",
+    "privacy_policy_flight_tracking": "Privacy policy flight tracking",
+    "terms_of_service": "Terms of service",
+    "manage_consent": "Manage consent",
+    "your_privacy_choices": "Your Privacy Choices",
+    "email_alerts": "Email alerts",
+    "jetphotos": "JetPhotos – aviation photos",
+    "skycards": "Skycards - aviation game",
+    "api24": "API",
+    "live_feeds": "Live feeds",
+    "historic_feeds": "Historic feeds",
+    "app_integration": "App integration",
+    "watch_videos": "Watch videos",
+    "forum": "Forum",
+    "disruption_map": "Airport disruption map",
+    "disruptions": "Disruptions",
+    "gps_jamming_map": "GPS jamming map",
+    "download_flightradar24": "Download Flightradar24 flight tracker",
+    "download_ios": "Download on the App Store",
+    "download_android": "Get it on Google Play"
+  },
+  "glossary": {
+    "search_label": "Search",
+    "search_placeholder": "Search for a term",
+    "clear_search": "Clear search",
+    "jump_to_letter": "Jump to letter",
+    "no_results_title": "No results found",
+    "no_results_description": "We couldn't find a matching glossary article. Adjust your search and try again."
+  },
+  "newsletter": {
+    "email_placeholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "subscribing": "Subscribing…",
+    "success": "Thank you for subscribing!",
+    "error_generic": "Something went wrong. Please try again.",
+    "error_timeout": "Request timed out. Please try again."
+  },
+  "pre_footer_cta": {
+    "qr_code_label": "QR code linking to the Flightradar24 app download",
+    "also_available_on_app_store": "Also available on the App Store",
+    "also_available_on_google_play": "Also available on Google Play"
+  },
+  "map_controls": {
+    "view": "View",
+    "controls": {
+      "zoom_in": "Zoom in",
+      "zoom_out": "Zoom out",
+      "hide": "Hide top bar",
+      "full_screen": "Full screen",
+      "show_controls": "Show additional map controls",
+      "hide_controls": "Hide additional map controls"
+    },
+    "map_views": {
+      "title": "Map Views",
+      "map": {
+        "title": "Map (default)",
+        "short_title": "Map"
+      },
+      "multi_select": {
+        "title": "Multi-select",
+        "short_title": "Multi"
+      },
+      "radar": {
+        "title": "Radar",
+        "short_title": "Radar"
+      }
+    },
+    "list_views": {
+      "title": "List Views",
+      "aircrafts": {
+        "title": "List",
+        "short_title": "List"
+      },
+      "airport": {
+        "title": "Airport",
+        "short_title": "Airport",
+        "placeholder": "Search for airport",
+        "recent_airports": "Recently Selected Airports",
+        "nearest_airports": "{n} nearest airports",
+        "improve_location": "Improve accuracy",
+        "location_disabled": "You have previously disabled location permissions. To improve location accuracy, please enable location permissions in your browser settings."
+      },
+      "fleet": {
+        "title": "Fleet",
+        "short_title": "Fleet",
+        "placeholder": "Search for airline",
+        "recent_airlines": "Recently Selected Airlines",
+        "custom_fleets": "Custom Fleets",
+        "custom_fleets_error": "Error loading custom fleets.",
+        "custom_fleets_reload": "Reload",
+        "custom_fleets_create": "Create custom fleet",
+        "custom_fleets_none": "You have no custom fleets."
+      }
+    },
+    "lock_features": {
+      "upgrade": "Your current subscription is managed with the {store}. Please log into the Flightradar24 app on your {os} device to upgrade your subscription.",
+      "upgrade_to_business": "Your current subscription is managed with the {store}. Registration for the Business Plan is currently only offered on web. Please register a new account on the website to open a Business Plan. You can use the Business Plan on {os}."
+    },
+    "weather": "Weather"
+  },
+  "list_views": {
+    "aircraft": {
+      "header_title": "Aircraft on map",
+      "filter_placeholder": "Filter",
+      "filter_placeholder_focus": "Flight, type, reg, call sign..."
+    }
+  },
+  "badges": {
+    "aircraft_call_sign": "Call sign",
+    "aircraft_eta": "Current estimated time of arrival",
+    "aircraft_flight_number": "Flight number",
+    "aircraft_icao_type": "Aircraft IATA/ICAO type code",
+    "aircraft_type": "Aircraft type code",
+    "aircraft_registraion": "Aircraft registration",
+    "airline_iata_icao": "Airline IATA/ICAO code",
+    "airline_iata": "Airline IATA code",
+    "airline_icao": "Airline ICAO code",
+    "airport_iata_icao": "Airport IATA/ICAO code",
+    "airport_iata": "Airport IATA code",
+    "airport_icao": "Airport ICAO code",
+    "airport_time_zone": "Airport's current time zone",
+    "airport_runway": "Runway",
+    "squawk_general_emergency": "Squawk 7700: general emergency",
+    "squawk_radio_failure": "Squawk 7600: radio failure"
+  },
+  "search": {
+    "button": "Search",
+    "shortcuts_to_find": "Shortcuts to find",
+    "no_matches_default": "No matches found. Try checking the spelling, type a new search or try a search shortcut.",
+    "no_matches_route": "No flights were found for that route. Please try another route.",
+    "placeholder": {
+      "desktop": "Find flights, airports and more",
+      "desktop_focus": "",
+      "mobile": "",
+      "mobile_focus": "Flight number, airport, route or reg."
+    },
+    "tip_visit_blog": "You can visit our {link} for a complete guide to using search.",
+    "tip_visit_blog_link": "blog",
+    "history": {
+      "title": "Search history",
+      "clear": "Clear history",
+      "more": "More search history"
+    },
+    "airports_by_country": {
+      "title": "Airports by country",
+      "title_country_selected": "Airports in {country}",
+      "country_name": "Country name",
+      "airport_name_or_iata_code": "Airport name or IATA code",
+      "no_country_found": "No country found. It could be that the country you are looking for has no airports in our database.",
+      "no_airport_found": "No airport found with that name. Check the spelling or try searching for another airport."
+    },
+    "flights_by_route": {
+      "title": "Flight by route",
+      "airport_name_or_iata_code": "Search by airport name, IATA or ICAO code.",
+      "from": "From",
+      "to": "To",
+      "departure_airport": "Departure airport",
+      "arrival_airport": "Arrival airport",
+      "tip": "Tip! Next time, write {route} directly in the search bar to make a route search.",
+      "tip_route": "LHR-JFK"
+    },
+    "flights_by_airline": {
+      "title": "LIVE flight by airline",
+      "title_airline_selected": "{airline} flights",
+      "airline_name": "Airline name or ICAO code",
+      "flight_number": "Flight number, airport, or reg.",
+      "no_airlines_found": "No airline found with that name. Check the spelling or try searching for another airline.",
+      "no_flights_found": "No live flights."
+    },
+    "airport_flight_by_history": {
+      "title": "Airport flight history"
+    },
+    "nearby_flights": {
+      "title": "Nearby",
+      "location_not_accurate": "Distances will {not} be accurate and will be estimated based on your current IP address. To see precise distances, please allow location access in your browser settings.",
+      "location_not_accurate_not": "NOT",
+      "no_nearby_found": "No nearby flights or airports to display."
+    }
+  },
+  "schedule": {
+    "title": "Recent or scheduled flights",
+    "actions": {
+      "add_bookmark": "Add {flight} flight to bookmarks",
+      "remove_bookmark": "Remove {flight} flight from bookmarks"
+    }
+  },
+  "operator": {
+    "title": "Airlines",
+    "actions": {
+      "show_flights": "LIVE {operator} flights",
+      "show_fleet": "Show fleet",
+      "airline_info": "More"
+    }
+  },
+  "live": {
+    "title": "Live flights",
+    "results": {
+      "found_n": "no flight found  | 1 flight found  | {n} flights found"
+    },
+    "details": {
+      "no_callsign": "N/A",
+      "scheduled_departure": "Scheduled departure",
+      "actual_departure": "Actual departure",
+      "scheduled_arrival": "Scheduled arrival",
+      "status": "Status",
+      "airline": "Airline",
+      "callsign": "Call sign",
+      "flight": "Flight",
+      "equipment": "Equipment",
+      "aircraft": "Aircraft",
+      "flight_time": "Flight time",
+      "flight_number_short": "Flight nr."
+    },
+    "actions": {
+      "show_on_map": "Show on map",
+      "aircraft_info": "Aircraft info",
+      "aircraft_info_code": "Aircraft info - {code}",
+      "flight_info": "Flight info",
+      "flight_info_code": "Flight info - {code}",
+      "playback": "Playback",
+      "share": "Share",
+      "download_csv_kml": "Download CSV/KML",
+      "bookmark": {
+        "add": {
+          "flight": "Bookmark flight - {code}",
+          "aircraft": "Bookmark aircraft - {code}"
+        },
+        "remove": "Remove bookmark - {code}"
+      },
+      "add_flight_bookmark": "Add {flight} flight to bookmarks",
+      "remove_flight_bookmark": "Remove {flight} flight from bookmarks",
+      "add_aircraft_bookmark": "Add {aircraft} aircraft to bookmarks",
+      "remove_aircraft_bookmark": "Remove {aircraft} aircraft from bookmarks"
+    },
+    "status": {
+      "scheduled": "Scheduled",
+      "actual": "Actual",
+      "estimated": "Estimated",
+      "unknown": "Unknown",
+      "canceled": "Canceled",
+      "delayed": "Delayed",
+      "departed": "Departed",
+      "diverted": "Diverted",
+      "diverted_to": "Diverted to {airport}",
+      "estimated_arrival": "Estimated arrival {time}",
+      "estimated_departure": "Estimated departure {time}",
+      "landed": "Landed",
+      "landed_time": "Landed {time}",
+      "departed_time": "Departed {time}"
+    }
+  },
+  "month_short": {
+    "jan": "Jan",
+    "feb": "Feb",
+    "mar": "Mar",
+    "apr": "Apr",
+    "may": "May",
+    "jun": "Jun",
+    "jul": "Jul",
+    "aug": "Aug",
+    "sep": "Sept",
+    "oct": "Oct",
+    "nov": "Nov",
+    "dec": "Dec"
+  },
+  "month": {
+    "jan": "January",
+    "feb": "February",
+    "mar": "March",
+    "apr": "April",
+    "may": "May",
+    "jun": "June",
+    "jul": "July",
+    "aug": "August",
+    "sep": "September",
+    "oct": "October",
+    "nov": "November",
+    "dec": "December"
+  },
+  "day": {
+    "sun": "Sunday",
+    "mon": "Monday",
+    "tue": "Tuesday",
+    "wed": "Wednesday",
+    "thu": "Thursday",
+    "fri": "Friday",
+    "sat": "Saturday"
+  },
+  "on_board_settings_tooltip_text": "Your settings have been reset to default. Please adjust the settings according to your preferences.",
+  "oceanic_tracks": {
+    "track": "Track",
+    "direction": "Direction",
+    "from": "From",
+    "until": "Until",
+    "points": "Points"
+  },
+  "receiver_status": {
+    "online": "Online",
+    "no_data": "Online – no data",
+    "offline": "Offline"
+  },
+  "receiver_status_help": {
+    "online": "Receiver is online and sending data.",
+    "no_data": "No data received within the last 5 mins.",
+    "offline": "Receiver is offline or can’t connect to Flightradar24."
+  },
+  "web_gl": {
+    "title": "Issue with your browser",
+    "desc": "Unfortunately, your current browser does not support WebGL2 which is essential for the functioning of Flightradar24. Please change to a supported browser and try again. WebGL2 is supported by most major browsers including {chrome}, {firefox}, {safari}, {edge} and {opera}.",
+    "read_more": "Read more about WebGL2 below or use our apps",
+    "note_external_link": "Note this is an external link",
+    "see_what_browsers_are_supported": "See what browsers are supported by WebGL2",
+    "check_if_your_browsers_supports_webgl": "Check if your browser supports WebGL2",
+    "get_webgl_report": "Get WebGL2 report for your browser"
+  },
+  "announcements": {
+    "radar_view_retiring": {
+      "title": "RadarView is retiring soon",
+      "description": "We'd like to inform you that RadarView will be discontinued in the near future as we prioritize improving other core Flightradar24 features. We understand this may come as disappointing news, but this decision allows us to better support and enhance the overall tracking experience for our users.",
+      "close": "Got it"
+    }
+  },
+  "side_menu": {
+    "feature_cards": {
+      "unlock_features": {
+        "title": "Unlock 60+ premium features",
+        "description": "Join over 1 million subscribers and enjoy longer flight history, 3D view, aviation weather and much more."
+      },
+      "offer_api": {
+        "title": "Did you know that we offer an API?",
+        "description": "Lorem ipsum dolor sit amet. Et amet voluptatem aut recusandae esseea."
+      },
+      "apply_for_free_receiver": {
+        "title": "Apply for free receiver",
+        "description": "Improve the coverage in your area. Airport installations are extra helpful."
+      },
+      "different_data_services": {
+        "title": "…and other valuable data services",
+        "description": "Lorem ipsum dolor sit amet. Et amet voluptatem aut recusandae esseea."
+      }
+    },
+    "upgrade_now": "Upgrade now to go ad free"
+  },
+  "sidebar": {
+    "feature_cards": {
+      "unlock_features": {
+        "title": "Unlock 60+ premium features",
+        "description": "Join over 1 million subscribers and enjoy longer flight history, 3D view, aviation weather and much more."
+      },
+      "apply_for_free_receiver": {
+        "title": "Apply to host a free ADS-B receiver",
+        "description": "Improve the coverage in your area. Airport installations are extra helpful."
+      },
+      "offer_api": {
+        "title": "B2B: Explore our flight data API",
+        "description": "Live and past flights–worldwide. Build with the Flightradar24 API."
+      },
+      "different_data_services": {
+        "title": "B2B: Explore our custom flight data",
+        "description": "Tailored feeds and full archives. Powering business and insights."
+      },
+      "watch_on_youtube": {
+        "title": "Watch Flightradar24 on YouTube",
+        "description": "Explore live streams & flight events. Subscribe to Flightradar24’s channel."
+      },
+      "sign_up_for_newsletter": {
+        "title": "Sign up for our aviation newsletter",
+        "description": "Get top aviation stories & more. Delivered weekly to your inbox."
+      },
+      "listen_to_avtalk_podcast": {
+        "title": "Listen to our AvTalk podcast",
+        "description": "Your weekly fix for all things aviation. News, insight & expert interviews."
+      },
+      "explore_live_gps_jamming_map": {
+        "title": "Explore our live GPS jamming map",
+        "description": "Track global disruptions in real time. Fresh data & trends updated daily."
+      },
+      "learn_about_gps_jamming_types": {
+        "title": "Learn about GPS jamming types",
+        "description": "From spoofing to interference zones. See how jamming affects aviation."
+      },
+      "discover_how_it_works": {
+        "title": "Discover how Flightradar24 works",
+        "description": "Learn how flight data is collected. From ADS-B to satellite tracking tech."
+      },
+      "explore_longest_flights": {
+        "title": "Explore the world’s longest flights",
+        "description": "Ultra-long routes topping the list. Flight times, aircraft and distance."
+      },
+      "discover_top_flight_tracking_hotspots": {
+        "title": "Discover top flight tracking hotspots",
+        "description": "Top areas by flight tracking activity. Learn why they draw much interest."
+      },
+      "all_about_flightradar24_filters": {
+        "title": "All about Flightradar24 filters",
+        "description": "Sort flights by type, airline & more. Learn how to use the filters tool."
+      },
+      "build_your_own_receiver": {
+        "title": "Build your own ADS-B receiver",
+        "description": "Improve the coverage in your area. Easy-to-follow instructions."
+      }
+    },
+    "upgrade_now": "Upgrade now to go ad free",
+    "close_button_tooltip": "Upgrade to remove sidebar",
+    "ad_blocker": {
+      "title": "It looks like you're using an ad blocker",
+      "description": "Ads help keep Flightradar24 free and allow us to send out more ADS-B receivers.",
+      "list_title": "What you can do to help",
+      "disable_your_ad_blocker": "Disable your ad blocker",
+      "whitelist_flightradar24": "Whitelist Flightradar24",
+      "upgrade_to_remove_ads": "Upgrade to remove ads"
+    }
+  },
+  "map_page": {
+    "click_on_map_show": "Map controls hidden. Click on the map or press the U key to show.",
+    "click_on_map_show_info": "Clicking on the map once will hide the navigation buttons and panels. Click again to show them. You can also press the U key to show/hide the map controls.",
+    "click_on_map_hide": "Map controls visible. Click on the map or press the U key to hide.",
+    "filters_highlight_tooltip": "Use this toggle to see only the filtered flights on the map, or to see the filtered flights highlighted with other aircraft dimmed",
+    "errors": {
+      "loading_feed": "Error loading aircraft. Trying to recover...",
+      "extra_fields_list_view": "You have included too many fields in your List view selection. For performance reasons, please select fewer List options or map labels to continue.",
+      "extra_fields": "Aircraft data cannot be loaded, because there are too many fields requested. Please try disabling the aircraft labels in the settings."
+    },
+    "open_in_app": "Open in app",
+    "center_user_location": "Center user location",
+    "panel": {
+      "widgets": "Widgets",
+      "widgets_not_available_multiselect": "Widgets are not available in multi-select view.",
+      "widgets_not_available_listview": "Widgets are not available in the list view.",
+      "widgets_not_available_airportview": "Widgets are not available in the airport view.",
+      "widgets_not_available_fleetview": "Widgets are not available in the fleet view.",
+      "playback": "Playback",
+      "playback_not_available_listview": "Playback is not available in the list view.",
+      "playback_not_available_airportview": "Playback is not available in the airport view.",
+      "playback_not_available_fleetview": "Playback is not available in the fleet view.",
+      "filters": "Filters",
+      "filters_not_available_airportview": "Filters are not available in the airport view.",
+      "filters_not_available_fleetview": "Filters are not available in the fleet view.",
+      "weather": "Weather",
+      "weather_not_available": "Historic weather is not available in playback.",
+      "bookmarks": "Bookmarks",
+      "settings": "Settings"
+    },
+    "custom_fleets": {
+      "error_unable_to_add_aircraft": "Unable to add aircraft to fleet. Please try again.",
+      "success_add": "Aircraft {code} added to fleet",
+      "error_unable_to_create_fleet": "Unable to add new fleet. Please try again.",
+      "success_create": "{fleet} was successfully created."
+    },
+    "playback": {
+      "playback": "Playback",
+      "date": "Date",
+      "time_utc": "Time (UTC)",
+      "start": "Start playback",
+      "unlock": "Unlock",
+      "upgrade_to_see_more_than": "Upgrade to see more than",
+      "days_of_history": "{days} days of Playback history",
+      "zoom_timeline_help": "Adjust the length of time visible on the timeline. Zoom in to show less time, zoom out to show more.",
+      "speed_help": "Adjust the speed in playback from 1x up to 300x speed.",
+      "move_backward": "Move {duration} backward",
+      "move_forward": "Move {duration} forward",
+      "date_picker_upgrade_text": "To get more than {days} days of Playback history, please upgrade to a {plans} subscription.",
+      "date_picker_upgrade_playback": "{value} playback",
+      "playback_not_supported_mobile": "Playback not supported",
+      "playback_not_supported_mobile_description": "Playback is not supported on mobile browsers. Please download the app or use a tablet or desktop with a screen width of at least 1024px to access this feature.",
+      "playback_not_supported_screen": "Playback not supported",
+      "playback_not_supported_screen_description": "Playback is not supported on screens smaller than 1024px wide. Please use a larger screen to access this feature."
+    },
+    "campaign_banner": {
+      "black_friday_2026": {
+        "lockup": "Black Week",
+        "discount": "73% off",
+        "text": "Gold annual, your first year",
+        "cta": "Claim offer",
+        "close": "Close"
+      }
+    }
+  },
+  "listView": {
+    "bit24": "24-bit",
+    "registration": "Registration",
+    "type": "Type",
+    "callsign": "Call sign",
+    "flight": "Flight",
+    "route": "Route",
+    "altitude": "Altitude",
+    "speed": "Speed",
+    "heading": "Heading",
+    "squawk": "Squawk",
+    "scheduled": "Scheduled",
+    "from": "From",
+    "airline": "Airline",
+    "aircraft": "Aircraft",
+    "distance": "Distance",
+    "status": "Status",
+    "to": "To",
+    "std": "STD",
+    "atd": "ATD",
+    "sta": "STA",
+    "eta": "ETA",
+    "std_tooltip": "Scheduled Time of Departure",
+    "atd_tooltip": "Actual Time of Departure",
+    "sta_tooltip": "Scheduled Time of Arrival",
+    "eta_tooltip": "Estimated Time of Arrival",
+    "columns": "Columns",
+    "showHide": "Show/Hide",
+    "fleetVisibility": "Fleet visibility",
+    "arrivals": "Arrivals",
+    "departures": "Departures",
+    "arrivals_departures": "Arrivals/Departures",
+    "changeAirportButton": "Change airport",
+    "view": "View",
+    "showAirportFlightsOnly": "Show airport flights only",
+    "flightInfoPanel": "Flight info panel",
+    "shuffle": "Shuffle",
+    "shuffleSpeed": "Shuffle speed",
+    "settings": "Settings",
+    "from_to": "From/To",
+    "show_selected_fleet_only": "Show selected fleet only",
+    "show_live_flights_only": "Show current flights only",
+    "radius_circles": "Radius circles",
+    "enable_radius_circles": "Enable radius circles",
+    "radius_circle_color": "Radius circle color",
+    "fleet": "Fleet",
+    "fleet_none": "None"
+  },
+  "3d_view": {
+    "something_went_wrong": "Something went wrong with the 3D view. Please try again later.",
+    "sessions": {
+      "title": "Session remaining | Sessions remaining"
+    },
+    "settings": {
+      "title": "3D view settings",
+      "shadow_title": "SHADOWS",
+      "shadow_tooltip": "See the aircraft's shadow projected on the ground during low altitude flight.",
+      "labels_title": "LABELS & TRAILS",
+      "labels_tooltip": "Aircraft trails will be automatically shown when labels are turned on.",
+      "airports_title": "AIRPORTS",
+      "airports_tooltip": "See the nearby airports",
+      "quality_title": "QUALITY",
+      "quality_tooltip": "Adjust the quality of the satellite and terrain imagery. We suggest users with limited bandwidth or graphics use low quality for best performance.",
+      "quality": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      },
+      "alt_labels": {
+        "flight": "Flight",
+        "flight_alt": "Flight & altitude"
+      }
+    },
+    "go_to_aircraft": "Go to aircraft",
+    "vertical_speed": "VERTICAL SPEED",
+    "ground_speed": "GROUND SPEED",
+    "altitude": "BAROMETRIC ALT.",
+    "aircraft": "AIRCRAFT",
+    "active": "Active",
+    "away": "{distance} away",
+    "credits": {
+      "infinite_flight": "Aircraft models by Infinite Flight",
+      "view_find_panoramas": "Terrain data by viewfinderpanoramas.org, Jonathan de Ferranti",
+      "bing_maps": "© Bing Maps",
+      "open_street_map": "© OpenStreetMap contributors"
+    },
+    "promo": {
+      "title": "Updated 3D view",
+      "message": "Follow an ultra-realistic 3D model including the airline livery over high-resolution Earth imagery.",
+      "access": "Access 3D view",
+      "launch": "Launch 3D view"
+    }
+  }
+}

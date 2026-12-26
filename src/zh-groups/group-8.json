@@ -1,0 +1,1070 @@
+{
+  "contributor": {
+    "title": "成为 Flightradar24 数据贡献者",
+    "description": "提升您所在区域的航班追踪覆盖效果，并向数百万航空爱好者开放实时数据。",
+    "grid": {
+      "no_commitment": "无需长期承诺，随时可取消。",
+      "upgrade_not_available": "暂不支持升级",
+      "continue_with": "继续使用",
+      "upgrade": "升级",
+      "upgrade_to": "升级至",
+      "upgrade_to_annual": "升级为按年订阅",
+      "subscription_plans": "订阅方案",
+      "choose_your_plan": "成为 Flightradar24 数据贡献者",
+      "choose_your_plan_desc": "提升您所在区域的航班追踪覆盖效果，并向数百万航空爱好者开放实时数据。加入 50,000 多名数据贡献者行列，与全球最大的 ADS-B 网络共享数据。作为 Contributor 社区成员，您将可以使用 60 多项高级功能并提供反馈。",
+      "plans_names": {
+        "free_users": {
+          "title": "免费用户",
+          "description": "可使用有限数量的功能"
+        },
+        "contributor": {
+          "title": "数据贡献者",
+          "description": "60 多项高级功能"
+        }
+      },
+      "compare_plans": "对比方案",
+      "see_additional_features": "查看另外 {additionalFeatures} 项功能",
+      "collapse": "收起",
+      "see_all_features": "查看全部功能 | 对比方案",
+      "commercial_and_personal_use": "商业与个人使用",
+      "commercial_and_personal_use_hint": "该方案（Business）是唯一允许在商业场景中使用 Flightradar24 的订阅方案。",
+      "personal_use": "个人使用",
+      "personal_use_hint": "除 Business 方案外，禁止将 Flightradar24 用于商业用途。详情请参阅 Flightradar24 服务条款。",
+      "year": "年",
+      "month": "月",
+      "save": "节省",
+      "compared_to": "相比",
+      "by_switching_to": "切换至",
+      "free": "免费",
+      "limited_features": "可使用有限数量的功能。"
+    },
+    "download_mobile": "下载 Flightradar24 应用，获得更佳的移动端体验。",
+    "leave_feedback": {
+      "title": "如何提交反馈",
+      "desc": "如果您使用有效的 Contributor 方案登录，主地图右侧会显示一个反馈图标。点击该图标即可打开反馈表单，提交您的意见和建议。"
+    },
+    "faq_title": "常见问题",
+    "faq": [
+      {
+        "question": "我之前是 Feeder，现在变成了 Contributor，这是为什么？",
+        "answer": "我们调整了对数据贡献者的致谢方式，感谢大家为 Flightradar24 成为如今世界一流的航班追踪服务所做出的贡献。目前这只是名称上的调整，您作为数据贡献者仍保留原有全部功能权限。"
+      },
+      {
+        "question": "如何激活我的 Contributor 方案？",
+        "answer": {
+          "text": "如果您已有免费账户，接收机开始回传数据后，账户将自动升级。如果您还没有账户，请{account_link_text}注册免费账户，并确保使用与接收机绑定的同一邮箱。",
+          "params": {
+            "account_link_text": {
+              "text": "在此处",
+              "attrs": {
+                "href": "https://www.flightradar24.com/premium/signup"
+              }
+            }
+          }
+        }
+      },
+      {
+        "question": "Contributor 方案是否包含 API 访问权限？",
+        "answer": {
+          "text": "不包含，Contributor 方案不含 API 访问权限。如需使用任何 API 产品，可使用同一账户登录并通过 {api_subscriptions_page} 进行订阅。",
+          "params": {
+            "api_subscriptions_page": {
+              "text": "API 订阅页面",
+              "attrs": {
+                "href": "https://fr24api.flightradar24.com/subscriptions-and-credits"
+              }
+            }
+          }
+        }
+      },
+      {
+        "question": "Business 方案与 Contributor 方案有什么区别？",
+        "answer": "Contributor 方案是我们专门提供给数据贡献者的方案新名称。您将与原方案一样，继续享有全部最新功能的访问权限。"
+      },
+      {
+        "question": "我正在共享数据，但我的方案仍显示为免费",
+        "answer": "请在 Flightradar24 账户的接收机统计页面检查您的接收机状态，确认状态显示为“在线”且图表有数据。请尝试退出登录后重新登录账户。如果接收机工作正常但重新登录后状态仍未更新，请联系我们的支持团队，我们将协助处理。"
+      },
+      {
+        "question": "我之前订购了 Silver/Gold 方案，现在开始共享数据了，如何取消付费方案？\n",
+        "answer": "请直接通过最初购买订阅的平台（我们的官网、App Store 或 Google Play）取消付费订阅。如有需要，也可以联系我们的支持团队，我们很乐意为您提供协助。"
+      },
+      {
+        "question": "如果我停止共享数据，我的 Contributor 方案会怎样？",
+        "answer": "如果您的接收机因某种原因停止发送数据，您会按通知设置收到常规提醒邮件。如果 7 天内未恢复数据回传，您的账户将降级为免费方案。当您重新成功发送数据后，账户将自动恢复升级为 Contributor 方案。"
+      }
+    ],
+    "footer": {
+      "notice": "Flightradar24 保留在不事先通知的情况下调整 Contributor 方案包含内容的权利。"
+    },
+    "become_contributor_ways": {
+      "title": "向 Flightradar24 共享数据有以下 3 种方式："
+    },
+    "feedback": {
+      "title": "提交反馈",
+      "form": {
+        "message_placeholder": "反馈内容",
+        "success": {
+          "title": "反馈已发送",
+          "desc": "您的反馈对我们非常重要，感谢您的分享。"
+        },
+        "errors": {
+          "title": "出错了",
+          "desc": "请稍后重试。",
+          "please_enter_your_feedback": "请输入您的反馈内容。"
+        },
+        "characters_remaining": "还可以输入 {characters} 个字符"
+      }
+    }
+  },
+  "coverage": {
+    "activate": {
+      "meta": {
+        "title": "激活新接收机 - Pi24 Raspberry Pi 接收机",
+        "description": "激活您的 Pi24（Raspberry Pi）ADS-B 接收机并将其关联至您的 Flightradar24 账户，以共享航班追踪数据。"
+      },
+      "title": "激活新接收机",
+      "signed_out": {
+        "text": "请先{login}以激活您的接收机。如果您还没有 FR24 账户，可以{register}",
+        "login": "登录",
+        "register": "在此注册一个新账户。"
+      },
+      "intro": {
+        "online": "以下为与您的浏览器处于同一局域网内的在线 Pi24（基于 Raspberry Pi）接收机。",
+        "click_activate": "在您想要关联到 Flightradar24 账户的接收机上点击“激活”。"
+      },
+      "devices": {
+        "mac_address": "MAC 地址",
+        "local_ip": "局域网 IP",
+        "last_seen": "最后在线",
+        "status": "状态",
+        "online": "在线",
+        "offline": "离线",
+        "activate": "激活",
+        "activated": "已激活"
+      },
+      "form": {
+        "mark_position": "请在地图上标出接收机的精确位置",
+        "latitude": "纬度",
+        "longitude": "经度",
+        "altitude": "海拔高度",
+        "meters": "（米）",
+        "feed_type": "数据类型",
+        "feed_type_placeholder": "请选择一项",
+        "feed_type_adsb": "激活为 Mode-S/ADS-B",
+        "feed_type_uat": "激活为 UAT（仅限加拿大、美国和墨西哥）",
+        "zoom_in": "请放大地图以设置接收机的精确位置",
+        "verify": "验证申请信息",
+        "register": "激活接收机",
+        "everything_ok": "一切正常！",
+        "request_failed": "出错了，请重试。",
+        "errors": {
+          "required": "此字段为必填项。",
+          "latitude": "纬度必须在 -90 到 90 之间。",
+          "longitude": "经度必须在 -180 到 180 之间。",
+          "altitude": "海拔高度必须在 -500 到 10000 之间。",
+          "feed_type": "请选择数据类型。"
+        }
+      },
+      "instructions": {
+        "not_in_list": "如果您的接收机未出现在上方列表中，请按{here}的说明操作",
+        "here": "此处",
+        "title": "操作说明",
+        "ssh": "通过 SSH 登录到您的 Raspberry Pi，并执行以下命令：",
+        "details": "系统将提示您输入电子邮箱、天线位置及其他详细信息。",
+        "welcome": "欢迎成为 Flightradar24 数据贡献者！"
+      }
+    },
+    "statistics": {
+      "meta": {
+        "title": "ADS-B 数据统计 - 实时航班追踪 | Flightradar24",
+        "description": "查看使用 Flightradar24 ADS-B 接收机、自建 Raspberry Pi 接收机以及 Windows、Linux 和 macOS 数据共享软件的热门雷达与用户数据。"
+      },
+      "title": "ADS-B 数据统计",
+      "intro": "本页面统计信息包含通过 FR24 {adsb} 接收机、Radarcapes、自建 Raspberry Pi 接收机以及基于 Linux 和 macOS 的 FR24 数据共享软件共享的数据。页面展示过去 30 天的活跃数据，每 12 小时更新一次。随着页面持续完善，后续将增加更多统计维度。",
+      "adsb": "ADS-B",
+      "username": {
+        "text": "{question} {here}设置您的用户名",
+        "question": "您在下方显示为“匿名”吗？",
+        "here": "点此"
+      },
+      "tips": {
+        "title": "如何提升您的排名？",
+        "antenna": "尽量将{strong}",
+        "antenna_strong": "天线安装在更高的位置。",
+        "cable": "尽量{strong}",
+        "cable_strong": "缩短馈线长度。",
+        "online": "使用可保持{strong}的设备进行数据共享，例如 Raspberry Pi 或闲置旧电脑。",
+        "online_strong": "全天候 24/7 在线",
+        "blog": "前往博客了解更多"
+      },
+      "tabs": {
+        "label": "排行榜",
+        "top_radars": "热门雷达",
+        "top_users": "热门用户"
+      },
+      "search": "按雷达编号或用户名搜索",
+      "table": {
+        "rank": "排名",
+        "radar": "雷达",
+        "username": "用户名",
+        "radar_count": "雷达数量",
+        "country": "国家/地区",
+        "score": "得分",
+        "uptime": "运行时长",
+        "max_range": "最大接收距离",
+        "avg_range": "平均接收距离",
+        "worldwide": "全球"
+      },
+      "help": {
+        "rank": "当前排名（与昨日对比）",
+        "username": "如果您是数据贡献者，可在账户偏好设置中自定义用户名",
+        "score": "得分 = SUM((第 1 天 (2 × 运行时长(分钟) + 2 × 最大接收距离 + 平均接收距离) + 第 2 天 ... + 第 30 天)) / 10",
+        "uptime": "雷达过去 30 天的总运行时长，单位：小时",
+        "max_range": "雷达过去 30 天的最大接收距离，单位：海里 (NM)",
+        "avg_range": "雷达过去 30 天的平均接收距离，单位：海里 (NM)",
+        "users": {
+          "uptime": "该用户所有雷达过去 30 天的总运行时长，单位：小时",
+          "max_range": "该用户所有雷达过去 30 天的最大接收距离，单位：海里 (NM)",
+          "avg_range": "该用户所有雷达过去 30 天的平均接收距离，单位：海里 (NM)"
+        }
+      },
+      "row": {
+        "anonymous": "匿名",
+        "yesterday_rank": "昨日排名：{rank}",
+        "radar_stats": "{radar} 统计"
+      },
+      "empty": {
+        "text": "抱歉，该国家/地区目前暂无任何雷达。",
+        "link": "成为第一个贡献者！"
+      },
+      "error": "出错了，请重试。",
+      "unranked": "-",
+      "load_more": "加载更多雷达",
+      "load_earlier": "加载上一页雷达",
+      "loading": "加载中"
+    },
+    "build": {
+      "meta": {
+        "title": "自建 ADS-B 接收机 - 用于航班追踪的 Pi24 客户端",
+        "description": "了解如何使用 Flightradar24 自建 ADS-B 接收机，协助我们提升您所在区域的航班追踪信号覆盖。"
+      },
+      "title": "自建 ADS-B 接收机",
+      "intro": {
+        "parts": "开始之前，您需要购买一些常见配件；这些配件在全球各地均有销售，但不同国家/地区的供应商与库存可能有所不同。",
+        "client": "您的接收机将运行 Flightradar24 的 Pi24 客户端，可追踪 200–400 英里范围内的航班并自动向 Flightradar24 共享数据。您可以直接从 Pi24 设备或通过 Flightradar24.com 查看航班追踪数据。",
+        "contributor": "作为重要的数据贡献者，您还将受邀加入我们的{plan}，使用{features}并提供反馈，共同塑造 Flightradar24 的未来。",
+        "plan": "Contributor 方案",
+        "features": "60 多项高级功能"
+      },
+      "video_title": "如何搭建并配置 Flightradar24 ADS-B 接收机",
+      "download": {
+        "title": "自建接收机",
+        "text": "与我们共享数据并提供反馈。",
+        "button": "下载 Pi24"
+      },
+      "equipment": {
+        "title": "所需配件清单",
+        "required": "必需",
+        "optional": "可选",
+        "raspberry_pi": {
+          "title": "Raspberry Pi",
+          "text": "Pi24 支持 Raspberry Pi 3B+ 及更新型号。"
+        },
+        "power_supply": {
+          "title": "Raspberry Pi 电源",
+          "text": "建议使用 5.1V 3A 电源适配器。"
+        },
+        "sd_card": {
+          "title": "8 GB MicroSD 卡",
+          "text": "最低要求为 8GB，您也可以使用更大容量的存储卡。"
+        },
+        "dongle": {
+          "title": "带天线的 ADS-B USB 接收棒",
+          "text": "购买任意当地可获取的基于 RTL2832/R820T2 芯片的接收棒即可。"
+        },
+        "card_reader": {
+          "title": "MicroSD 读卡器"
+        },
+        "casing": {
+          "title": "Raspberry Pi 外壳"
+        },
+        "ethernet_cable": {
+          "title": "网线",
+          "text": "RJ45 网线（Cat 5/6/7）。"
+        }
+      },
+      "install": {
+        "title": "安装说明",
+        "flash": {
+          "title": "将 Pi24 镜像写入 MicroSD 卡",
+          "download": "{image}（{md5}）",
+          "image": "下载 Pi24 镜像",
+          "md5": "MD5",
+          "etcher": "下载并安装 {etcher}。",
+          "etcher_link": "Etcher",
+          "open": "打开 Etcher",
+          "select_file": "点击“flash from file”（从文件烧录），选择您下载目录中的 Pi24 镜像文件。",
+          "select_target": "点击“select target”（选择目标），选择您的 SD 卡，然后点击“select”。",
+          "write": "点击“flash”开始烧录，等待完成后弹出 SD 卡。"
+        },
+        "setup": {
+          "title": "配置 Pi24",
+          "optional": "（可选）",
+          "wifi": "如需直接在 Raspberry Pi 上配置 Wi-Fi，请将 SD 卡重新插入电脑并打开其目录，找到名为“wpa_supplicant.conf”的文件，在引号内填入 {country}（两位国家/地区代码）、路由器名称 {ssid} 和密码 {psk}。保存文件更改后弹出 SD 卡。",
+          "country": "country",
+          "ssid": "ssid",
+          "psk": "psk",
+          "sharing_key": "如果您已有共享密钥（Sharing key），请打开名为 fr24key.txt 的文件（UAT 对应文件为 fr24key-uat.txt），仅以纯文本形式填入您的共享密钥，保存并弹出 SD 卡。完成此步骤后，系统将自动恢复您此前的雷达 ID，无需再执行下方的激活流程。",
+          "insert_card": "将 SD 卡插入 Raspberry Pi 底部的卡槽。",
+          "plug_dongle": "插上已连接天线馈线的 ADS-B USB 接收棒。",
+          "plug_cables": "接着将其余线缆（网线、电源线）接入您的 Pi24。",
+          "activate": "在电脑或接入同一局域网的手机/平板上点击{link}，系统将自动检测您的 Pi24 并提示完成注册。",
+          "activate_link": "以下链接",
+          "done": "以上步骤全部完成。接收机激活后，您将收到一封邮件，内含如何开通免费 Flightradar24 Contributor 订阅的说明。"
+        },
+        "advanced": {
+          "title": "进阶用户说明",
+          "ssh": "请注意 Raspberry Pi 的默认 SSH 登录凭据",
+          "username": "用户名：pi",
+          "password": "密码：raspberry",
+          "raspi_config": "输入 'raspi-config' 可打开 Raspberry Pi 配置菜单，按需调整系统设置。",
+          "os": "Pi24 镜像基于 Raspberry Pi OS Lite 构建。"
+        }
+      },
+      "mlat": {
+        "title": "重要提示！",
+        "disable": "如果您同时向 Flightradar24 和其他网络共享数据，请关闭 MLAT。",
+        "change": "安装完成后，请在 Raspberry Pi 的 Web 管理界面中修改设置，或直接编辑 fr24feed.ini 配置文件。"
+      },
+      "faq": {
+        "title": "常见问题",
+        "contributor": {
+          "question": "如何获取 Contributor 方案？",
+          "answer": "安装接收机后，我们会将其激活并接入网络。随后您将收到一封邮件，指导您使用{plan}并体验{features}且提交反馈。"
+        },
+        "feeds": {
+          "question": "同一个邮箱下可以绑定多个数据源吗？",
+          "answer": "可以，最多 3 个！如果您有更多部署点位，可以先使用其他邮箱注册，再联系 {email} 合并至主邮箱，或请支持团队在同一邮箱下为您分配额外的共享密钥。"
+        },
+        "images": {
+          "question": "除了 Pi24，我可以使用原版 Raspberry Pi OS 等其他系统镜像吗？",
+          "answer": "可以，使用其他镜像时只需自行下载并安装 FR24 数据共享程序。详情请参阅{link}章节。",
+          "link": "共享您的数据"
+        },
+        "not_listed": {
+          "question": "为什么“激活 Raspberry Pi”页面没有显示我的接收机？",
+          "answer": "如果您安装的不是 Pi24 镜像，接收机不会显示在该页面。此时您需要下载并安装 FR24 数据共享程序。详情请参阅{link}章节。",
+          "link": "Raspberry Pi"
+        },
+        "radar": {
+          "question": "我能在 Flightradar24 地图上只查看自己接收机共享的数据吗？",
+          "answer": "可以，在实时地图的雷达筛选器（Radar）中输入您的雷达 ID，即可只查看您自己追踪到的飞机。"
+        }
+      }
+    },
+    "share": {
+      "meta": {
+        "title": "共享您的 ADS-B 数据 - 实时航班追踪 | Flightradar24",
+        "description": "向 Flightradar24 共享您的 ADS-B 数据，协助我们扩大航班追踪覆盖范围，同时您还可获邀加入 Contributor 方案。"
+      },
+      "title": "共享您的 ADS-B 数据",
+      "intro": {
+        "network": "Flightradar24 运营着全球最大的 {adsb}/{mode_s} 接收机网络。正是依托该网络，并结合各地空管部门及其他数据源，Flightradar24 才能实现全球航班追踪。",
+        "coverage": "通过上传您的 ADS-B 接收机数据，您可以帮助我们增强您所在区域的航班追踪信号覆盖。",
+        "contributor": "通过向 Flightradar24 共享 {adsb} 数据，您将助力数百万全球航空爱好者获取实时航班信息。作为感谢，您将获邀加入我们的 {plan}，畅享 60 多项高级功能并提交反馈。",
+        "adsb": "ADS-B",
+        "mode_s": "Mode S",
+        "plan": "Flightradar24 Contributor 方案"
+      },
+      "manual": {
+        "title": "数据共享软件 PDF 手册",
+        "text": "您可以在此下载 Flightradar24 安装与使用手册。",
+        "button": "下载手册"
+      },
+      "tabs": {
+        "title": "Flightradar24 数据共享软件支持以下平台：",
+        "pi": "Raspberry Pi",
+        "linux": "Linux",
+        "uat": "UAT"
+      },
+      "pi": {
+        "title": "如果您已在 Raspberry Pi 上运行 DVB-T 接收棒：",
+        "ssh": "通过 SSH 登录到您的 Raspberry Pi，并执行以下命令：",
+        "asked": "系统将提示您输入电子邮箱、天线位置及其他详细信息。",
+        "binaries": "如需手动安装，请参阅上方链接的安装手册。您仍可直接下载适用于 armhf（{armhf_deb}、{armhf_tgz}）和 arm64（{arm64_deb}、{arm64_tgz}）的二进制包。另请查看 {changelog} 与 {object_files}。",
+        "deb": "deb",
+        "tgz": "tgz",
+        "changelog": "更新日志",
+        "object_files": "目标文件",
+        "mlat": {
+          "title": "重要提示！",
+          "disable": "如果您同时向 Flightradar24 和其他网络共享数据，请关闭 MLAT。",
+          "change": "安装完成后，请在 Raspberry Pi 的 Web 管理界面中修改设置，或直接编辑 fr24feed.ini 配置文件。"
+        },
+        "build": {
+          "title": "想要自建接收机吗？",
+          "text": "您可以点击下方查看分步自建接收机教程",
+          "button": "自建 Pi24 接收机"
+        }
+      },
+      "linux": {
+        "title": "下载适用于 Linux 的最新软件：",
+        "command": "如需安装 FR24FEED，请在 Linux 终端中执行以下命令",
+        "asked": "系统将提示您输入电子邮箱、天线位置及其他详细信息。",
+        "manual": "如需手动安装，请参阅上方链接的安装手册。",
+        "x86_tgz": "Linux 压缩包 i386",
+        "x86_deb": "Linux Debian 安装包 i386",
+        "x86_64_tgz": "Linux 压缩包 amd64/x86_64",
+        "x86_64_deb": "Linux Debian 安装包 amd64/x86_64",
+        "arm": "Linux 压缩包 ARM",
+        "download": "下载",
+        "download_version": "下载 {version} 版本",
+        "release_date": "发布日期：{date}",
+        "see_pi": "请查看 Raspberry Pi 选项卡"
+      },
+      "uat": {
+        "both": {
+          "title": "同时共享 ADS-B 与 UAT",
+          "text": "如果您已在同一台 Raspberry Pi 上回传 1090 MHz ADS-B 数据，请确保已升级至双频版本 1.0.46-0 或更高版本，然后再运行 UAT 注册命令",
+          "dongle": "（需要第二个 DVB-T 接收棒）",
+          "manual": "如在配置过程中需要帮助，请参阅上方链接的安装手册（附录 A）。UAT 需要单独的共享密钥。",
+          "warning": "请勿使用您的 ADS-B 共享密钥。"
+        },
+        "only": {
+          "title": "仅共享 UAT",
+          "text": "如果您只想向 FR24 共享 UAT 数据，或希望在已向其他站点共享 UAT 数据的 Raspberry Pi 上安装，请执行以下命令：",
+          "asked": "系统将提示您输入电子邮箱、天线位置及其他详细信息。"
+        }
+      },
+      "faq": {
+        "title": "常见问题",
+        "contributor": {
+          "question": "如何激活我的 Contributor 方案？",
+          "answer": "如果您已有免费账户，接收机开始回传数据后，账户将自动升级。如果您还没有账户，请{link}注册免费账户，并确保使用与接收机绑定的同一邮箱。",
+          "link": "在此处"
+        },
+        "settings": {
+          "question": "如何查看软件设置？",
+          "local": "如果您在运行 FR24 数据共享程序的同一台电脑上查看，请在浏览器中输入 {url}。",
+          "remote": "如需从同一局域网内的另一台电脑访问（例如软件运行在 Raspberry Pi 上，而您希望通过 PC/Mac 查看设置），请访问 {url}。"
+        },
+        "sharing_key": {
+          "question": "一个共享密钥可以用于多个数据源吗？",
+          "answer": "不可以，每个共享密钥仅限用于一个数据源。如需添加更多数据源，请联系 {email}。"
+        },
+        "radar": {
+          "question": "我能在 Flightradar24 地图上只查看自己接收机共享的数据吗？",
+          "answer": "可以，在实时地图的雷达筛选器（Radar）中输入您的雷达 ID，即可只查看您自己追踪到的飞机。"
+        }
+      }
+    },
+    "apply": {
+      "meta": {
+        "title": "申请免费 ADS-B 接收机 - 实时航班追踪 | Flightradar24",
+        "description": "想帮助我们提升所在区域的 ADS-B 和 MLAT 信号覆盖吗？了解如何向 Flightradar24 申请免费 ADS-B 接收机。",
+        "mobile_title": "申请接收机"
+      },
+      "language_select": "语言",
+      "step1": {
+        "title": "申请免费 ADS-B 接收机",
+        "intro": {
+          "coverage": "您是否愿意帮助我们提升所在区域的 {adsb} 与 {mlat} 信号覆盖？Flightradar24 每周都会向全球各地合适的托管者免费寄出 30–50 套完整的 ADS-B 接收机设备（含接收机、天线和线缆，无需外接电脑）。通过共享 ADS-B 数据，您将协助提升本地航班追踪效果，并向全球数百万航空爱好者开放数据。",
+          "adsb": "ADS-B",
+          "mlat": "MLAT",
+          "contributor": "作为重要的数据贡献者，您还将受邀加入我们的{plan}，使用{features}并提供反馈，共同塑造 Flightradar24 的未来。",
+          "plan": "Contributor 方案",
+          "features": "60 多项高级功能"
+        },
+        "documentation": {
+          "text": "请查阅 Flightradar24 接收机说明文档，了解套装清单以及托管接收机前的注意事项。",
+          "button": "下载说明文档（英文）"
+        },
+        "success_title": "免费托管 FR24 接收机",
+        "success": "感谢填写表单，Flightradar24 代表将尽快审核您的申请。如入选托管设备，我们将通过电子邮件通知您。我们会保留所有申请记录，即使暂时未获通过，未来仍有可能联系您。",
+        "recently_submitted": "您近期已提交过 Flightradar24 ADS-B 接收机托管申请，包含后续说明的邮件已发送至您填写的邮箱。如需为其他地点提交申请，请在上一份申请提交两分钟后操作。"
+      },
+      "faq": {
+        "title": "常见问题",
+        "firewall": {
+          "question": "我们位于机场且处于防火墙之后，需要在系统中开放哪些权限才能让接收机上传数据？",
+          "answer": "如处于防火墙后，需允许接收机通过 UDP 端口 443（默认）或 UDP 8099（备用）连接到 Flightradar24 服务器。"
+        },
+        "priority": {
+          "question": "哪些地点会被优先考虑？",
+          "answer": "我们优先考虑所有民用机场部署点位以及{link}。",
+          "link": "其他指定优选位置"
+        },
+        "interference": {
+          "question": "Flightradar24 天线会产生信号干扰吗？",
+          "answer": "不会，天线仅用于接收信号，不会发射信号。"
+        },
+        "contributor": {
+          "question": "如何获取 Contributor 方案？",
+          "answer": "安装接收机后，我们会将其激活并接入网络。随后您将收到一封邮件，指导您使用{plan}并体验{features}且提交反馈。"
+        },
+        "delay": {
+          "question": "如果设备到货后无法在承诺的一周内完成安装怎么办？",
+          "answer": "请及时{link}有关延迟情况。",
+          "link": "告知我们"
+        },
+        "locations": {
+          "question": "我有多个可用点位，可以全部申请吗？",
+          "answer": "可以，欢迎您为所有点位提交申请。"
+        }
+      },
+      "aside": {
+        "about": {
+          "title": "关于 FR24 盒式接收机",
+          "text": "这款高性能接收机基于成熟的 Mode-S Beast 技术打造，并集成了 BeagleBone 计算机与 GPS 天线，是目前面向公众的最先进、性能最出色的 Mode-S 接收机之一。",
+          "compact": "小巧紧凑——尺寸仅 100×60×30mm",
+          "ethernet": "通过网线直连您的路由器或光猫",
+          "no_pc": "{not}需要外接电脑即可独立运行",
+          "not": "无需"
+        },
+        "shipment": {
+          "title": "套装内含全部所需配件：",
+          "receiver": "FR24 ADS-B 接收机",
+          "gps": "带 5 米/10 米馈线的 GPS 天线（防水防风雨）",
+          "power": "直流电源适配器（支持 110V–230V 交流输入）",
+          "ethernet": "5 米网线",
+          "antenna": "42 厘米室外 Mode-S 天线及安装抱箍（4 dBi 增益，防水防风雨）",
+          "connector": "SMA 公头 Mode-S 天线接头",
+          "coax": "5 米、10 米或 15 米 LMR300 低损耗同轴电缆（直径 7.6mm，配 N 型及 SMA 公头接头）"
+        },
+        "video": {
+          "title": "Flightradar24 接收机安装教程",
+          "frame_title": "接收机托管者教程：如何安装并配置 Flightradar24 接收机及天线！"
+        },
+        "most_wanted": {
+          "title": "急需覆盖区域",
+          "text": "Flightradar24 已接入超过 50,000 台 ADS-B 接收机，拥有全球最大的接收机网络。但我们仍在缺乏覆盖或需要加密覆盖的区域持续寻找新的托管者。请查看我们的急需覆盖机场列表——您是否居住或工作在这些机场附近？",
+          "button": "查看急需覆盖区域"
+        },
+        "requirements": {
+          "title": "托管要求",
+          "reception": "{lead}——即天线安装于屋顶、桅杆等室外开阔位置，拥有 360° 无遮挡天空视野",
+          "reception_lead": "我能够提供优异的信号接收条件",
+          "install": "{lead}，并在收到设备后一周内上线运行",
+          "install_lead": "我能够将天线安装至预定位置",
+          "online": "{lead}，通过稳定不间断的网络向 Flightradar24 服务器发送数据",
+          "online_lead": "我能够保持接收机 24/7 全天候在线",
+          "return": "如因故无法继续托管，我同意在收到要求后寄回设备（运费由 Flightradar24 承担）",
+          "exceptions": "对于地理位置尤为独特的申请，上述要求可酌情放宽。"
+        }
+      },
+      "form1": {
+        "personal_information": "个人信息",
+        "name": "姓名",
+        "email": "电子邮箱",
+        "email_confirmation": "确认电子邮箱",
+        "city": "城市",
+        "country": "选择国家/地区",
+        "country_label": "国家/地区",
+        "location": {
+          "title": "安装位置",
+          "help": "为帮助我们确认您计划托管 ADS-B 设备的位置，{mark}。请在地图上放大找到您的位置并点击放置标记，随后可拖动标记微调至精确点位。请尽量标注准确。",
+          "mobile_help": "为帮助我们确认您计划托管 ADS-B 设备的位置，{mark}。请在地图上双指缩放并拖动地图至设备的精确安装位置。请尽量标注准确。",
+          "mark": "请在下方地图上标出您的位置",
+          "autofill_tip": "请在地图上放置/拖动标记以标注位置，此字段将自动填充。",
+          "your_location": "您的位置",
+          "zoom_in": "请进一步放大地图以在准确位置放置标记。"
+        },
+        "latitude": "纬度",
+        "longitude": "经度",
+        "optional_questions": "选填问题",
+        "uat": {
+          "question": "您是否有兴趣同时追踪 {link} 航空器动态？",
+          "help": "美国有超过 200,000 架通用航空飞机，增加 {link} 信号覆盖将帮助我们追踪更大比例的非商业航空交通。",
+          "link": "UAT"
+        },
+        "experience": {
+          "question": "您以往有安装天线或使用接收机的经验吗？",
+          "comment": "请简要介绍您在天线和/或接收机方面的经验"
+        },
+        "airport": {
+          "question": "设备是否将安装在机场？",
+          "name": "输入机场名称"
+        },
+        "equipment": {
+          "question": "您目前是否已有 ADS-B 设备？",
+          "comment": "请详细介绍您现有的 ADS-B 设备"
+        },
+        "ham": {
+          "question": "您是业余无线电操作员（HAM）吗？",
+          "callsign": "输入呼号"
+        },
+        "yes": "是",
+        "no": "否",
+        "agree": "我已阅读全部要求，并确认能够满足上述条件。",
+        "submit": "提交申请",
+        "invalid_link": "您访问的链接无效。可通过下方表单申请免费 ADS-B 接收机。"
+      },
+      "form2": {
+        "title": "免费 ADS-B 设备申请——第二步",
+        "intro": {
+          "purpose": "我们寄出的 ADS-B 设备价值较高且数量有限。为确保设备发挥最大效用，我们想进一步了解您及拟安装点位的情况。",
+          "process": "请填写下方表单并上传所需照片。Flightradar24 代表将审核您提交的信息。如入选托管设备，我们将通过邮件通知您。我们会保留所有申请记录，即使暂时未获通过，未来仍有可能联系您。",
+          "contact": "如有任何疑问，请联系 {email}"
+        },
+        "required_note": "标有 {asterisk}（星号）的字段为必填项。",
+        "on_this_page": "本页内容",
+        "yes": "是",
+        "no": "否",
+        "experience": {
+          "title": "相关经验",
+          "has_equipment": "您目前是否拥有 Mode-S 接收机？",
+          "equipment": "Mode-S 接收机的品牌和型号",
+          "has_radio_licence": "您是否是持证无线电操作员？",
+          "callsign": "呼号",
+          "antennas": "您过去是否安装过室外天线？",
+          "has_previous_receiver": "您以前是否拥有过 Mode-S 接收机？",
+          "previous_receiver": "输入此前设备的品牌和型号",
+          "has_forums": "您是否是航空或虚拟雷达论坛成员？",
+          "forums": "请填写论坛名称",
+          "english_level": "您的英文书面水平如何？",
+          "select_level": "选择水平",
+          "levels": {
+            "basic": "基础",
+            "intermediate": "中等",
+            "fluent": "流利"
+          },
+          "upload_speed": "您的网络上传速率是多少（Mbps）？请使用 {link} 测速",
+          "upload_speed_link": "www.speedtest.net",
+          "upload_speed_placeholder": "输入上传速率（Mbps）",
+          "notes": "关于您作为 Flightradar24 ADS-B 设备托管者的优势，是否还有其他希望告知我们的信息？",
+          "notes_placeholder": "航空经历、接收机知识、技术专长等。"
+        },
+        "location": {
+          "title": "接收机/天线位置",
+          "antenna": "Mode-S 天线必须安装在室外，远离树木、建筑物和高地等一切可能遮挡航空器信号的障碍物。部分场所可能不允许安装室外天线，请提前确认。不建议安装在公寓阳台或阁楼室内。天线长度约 55 厘米，可固定在抱杆上或通过螺栓安装于烟囱等位置。",
+          "read_more": "了解天线安装的更多细节。",
+          "receiver": "接收机须置于室内或防水机箱中，距天线不超过 10 米，通过网线直连路由器或光猫的空闲 RJ45 端口，并保持 24/7 联网。无需外接电脑，但接收机须接通电源。",
+          "has_obstacles": "附近是否有建筑物、树木或高地等障碍物？{link}",
+          "obstacles_link": "详情请参阅此 PDF 文档。",
+          "obstacles": "请说明障碍物相对接收机的方位，并估算其距离与高度。",
+          "ethernet": "能否使用网线将接收机连接到路由器或光猫？",
+          "coax_length": "所需的同轴电缆长度（天线至接收机，请预留弯折余量）？",
+          "select_length": "选择长度",
+          "meters": "{count} 米 / {feet} 英尺"
+        },
+        "address": {
+          "installation_title": "安装地址",
+          "installation_help": "请填写设备计划安装的详细地址",
+          "delivery_title": "收货地址",
+          "same_as_installation": "收货地址是否与安装地址相同？",
+          "name": "姓名",
+          "company": "公司名称",
+          "address_line_1": "地址第一行",
+          "address_line_2": "地址第二行",
+          "up_to_45": "最多 45 个字符",
+          "city": "城市",
+          "province": "省/州/县",
+          "post_code": "邮政编码",
+          "country": "国家/地区",
+          "dialing_code": "国际区号",
+          "select_country": "选择国家/地区",
+          "select_code": "选择区号",
+          "mobile": "手机号码",
+          "phone": "联系电话",
+          "optional": "{label}（选填）"
+        },
+        "photos": {
+          "title": "上传照片",
+          "intro": "为了评估您的安装点位，请提供几张现场照片。如果无法从拟安装天线的位置拍摄，地面仰拍照片亦可。",
+          "formats": "请注意仅支持 JPEG、PNG 和 GIF 格式文件（单个文件最大 20 MB）。",
+          "upload_starts": "选择文件后将自动开始上传",
+          "antenna_position": "天线拟安装位置照片——请在图中标出具体安装点",
+          "direction": "从天线安装点朝正{direction}方向拍摄的照片",
+          "north": "北",
+          "east": "东",
+          "south": "南",
+          "west": "西",
+          "already_uploaded": "文件 {file} 已上传",
+          "successfully_uploaded": "文件 {file} 上传成功",
+          "uploading": "正在上传 {file}",
+          "delete": "点击删除",
+          "delete_confirm": "确定要删除此文件吗？",
+          "choose_file": "选择文件",
+          "no_file_chosen": "未选择文件"
+        },
+        "submit": "提交申请",
+        "error": "因意外错误，您的申请未能保存，请稍后重试。如问题持续存在，请联系 {email} 并附上截图以及您的设备和浏览器信息。",
+        "reload": "重新加载",
+        "already_submitted": "该信息已提交过申请。"
+      },
+      "errors": {
+        "required": "此项为必填项，不能为空",
+        "name_too_short": "输入内容少于 2 个字符",
+        "too_long_50": "输入内容超过 50 个字符",
+        "too_long_1000": "输入内容超过 1000 个字符",
+        "too_long_250": "输入内容超过 250 个字符",
+        "too_long_10": "输入内容超过 10 个字符",
+        "too_long_2000": "输入内容超过 2000 个字符",
+        "email": "输入的电子邮箱格式无效",
+        "email_mismatch": "两次输入的电子邮箱不一致",
+        "not_found": "未找到匹配的内容",
+        "latitude": "输入值必须在 '-90' 至 '90' 之间（含边界值）",
+        "longitude": "输入值必须在 '-180' 至 '180' 之间（含边界值）",
+        "characters": "输入包含不支持的字符",
+        "agree": "您必须确认已阅读上述要求",
+        "captcha": "未能完成人机验证，请重试。",
+        "too_long_100": "输入内容超过 100 个字符",
+        "too_long_45": "输入内容超过 45 个字符",
+        "latin": "请仅使用基本拉丁字符（英文字母、数字和常见符号）",
+        "phone": "请输入有效的电话号码",
+        "upload_mbps": "输入值必须为 '0' 至 '10000' 之间的数字（含边界值）",
+        "photos_missing": "提交表单前请上传全部五张照片",
+        "link_invalid": "您访问的链接无效。",
+        "not_editable": "您的申请已无法修改。",
+        "photo_exists": "文件已上传",
+        "photo_missing": "未找到文件",
+        "upload_failed": "文件传输失败，请稍后重试",
+        "delete_failed": "无法删除文件，请稍后重试",
+        "file_type": "所选文件不是有效的 JPEG、PNG 或 GIF 文件",
+        "file_too_small": "文件大小不得小于 10 kB",
+        "file_too_large": "超出允许的文件大小上限（20 MB）",
+        "photo_dimensions": "照片宽高均不得超过 1920 像素",
+        "session_expired": "会话已过期，请刷新页面后重试。",
+        "submit_failed": "未能提交表单，请稍后重试。"
+      },
+      "confirm": {
+        "title": "请确认您的托管意向",
+        "details_title": "确认您的意向",
+        "subtitle": "并核对我们收到的信息",
+        "provided": "您提供的信息",
+        "delivery": {
+          "title": "收货信息",
+          "name": "姓名",
+          "company": "公司",
+          "email": "电子邮箱",
+          "phone": "电话",
+          "mobile": "手机",
+          "address": "地址",
+          "city": "城市",
+          "province": "省/州",
+          "post_code": "邮编：",
+          "country": "国家/地区"
+        },
+        "equipment": {
+          "title": "设备信息",
+          "coax": "同轴电缆长度",
+          "meters": "{length} 米 / {feet} 英尺"
+        },
+        "installation": {
+          "title": "安装信息",
+          "latitude": "纬度",
+          "longitude": "经度",
+          "marker": "您标注的位置"
+        },
+        "notes": {
+          "changes": "如果您未来两个月内不在所填地址，或无人可代收包裹，请选择{option}选项并说明详情，以便我们根据您的时间调整发货日期。",
+          "changes_option": "【我需要修改信息】",
+          "decline": "如果您改变了主意、不再希望托管该设备，请选择{option}，并可自由补充原因。",
+          "decline_option": "【我不再有意向】",
+          "support": "如有任何疑问，请联系 {email}",
+          "support_subject": "Hosting Flightradar24 ADS-B Equipment - Details confirmation [Ref #{id}]"
+        },
+        "choices": {
+          "accept": "信息全部正确",
+          "changes": "我需要修改信息",
+          "decline": "我不再有意向"
+        },
+        "changes": {
+          "title": "请说明需要修改的内容",
+          "changes_label": "请输入您希望更改的信息详情",
+          "decline_label": "请告诉我们您不再有意向的原因",
+          "required": "（必填）",
+          "optional": "（选填）"
+        },
+        "terms": {
+          "title": "使用条款",
+          "intro": "请阅读并签署使用条款：",
+          "reception": "我能够提供优异的信号接收条件——即天线安装于屋顶、桅杆等室外开阔位置，拥有 360° 无遮挡天空视野",
+          "online_within_week": "我能够在收到设备后一周内将天线安装至预定位置并让接收机上线运行",
+          "online_always": "我能够保持接收机 24/7 全天候在线，通过稳定不间断的网络向 Flightradar24 服务器发送数据",
+          "send_back": "如因故无法继续托管，我同意在收到要求后寄回设备（运费由 Flightradar24 承担）",
+          "return_on_request": "Flightradar24 可随时要求退回设备，我同意寄回设备，运费由 Flightradar24 承担。",
+          "agree": "我已阅读上述要求，并确认能够满足这些条件"
+        },
+        "submit": "提交确认",
+        "messages": {
+          "not_found": "抱歉，发生内部错误，暂时无法查询您的请求。请稍后重试或联系我们的{support}。",
+          "already_answered": "您似乎已提交过确认信息。如有疑问，请联系我们的{support}。",
+          "support": "支持团队",
+          "accepted": "感谢！您的确认已成功提交。",
+          "changes_sent": "感谢！您的确认已成功提交，我们将尽快与您联系。",
+          "declined": "感谢！您的消息已成功发送。若日后改变主意，欢迎随时重新申请。",
+          "error": "发生意外错误，请稍后重试。"
+        }
+      }
+    }
+  },
+  "feed_stats": {
+    "meta": {
+      "title": "{radar} 统计信息"
+    },
+    "breadcrumb": "数据回传统计",
+    "breadcrumb_account": "账户",
+    "breadcrumb_data_sharing": "数据共享",
+    "title": "{radar} 统计信息",
+    "help_label": "关于 {topic}",
+    "private": {
+      "title": "此数据源已设为私密",
+      "body": "该用户尚未开启数据回传统计共享。"
+    },
+    "radars": {
+      "anonymous": "用户的雷达",
+      "owner": "{owner} 的雷达"
+    },
+    "rows": {
+      "status": "状态",
+      "local_ip": "局域网 IP",
+      "mac_address": "MAC 地址",
+      "first_seen": "首次上线时间",
+      "uptime": "在线率",
+      "uptime_note": "（占可用时间的百分比）",
+      "coordinates": "坐标",
+      "software_version": "软件版本",
+      "software_version_unknown": "无",
+      "offline_email": "离线邮件提醒",
+      "sharing_key": "共享密钥",
+      "documentation": "说明文档",
+      "empty": "-"
+    },
+    "summary": {
+      "uptime": "在线率：{value}",
+      "software": "软件：{value}",
+      "first_seen": "首次上线：{value}",
+      "expand": "展开雷达详情",
+      "collapse": "收起雷达详情"
+    },
+    "coordinates": {
+      "show": "显示坐标",
+      "hide": "隐藏坐标",
+      "edit": "点击此处编辑/更新您的坐标",
+      "latitude": "纬度",
+      "longitude": "经度",
+      "altitude": "海拔高度",
+      "altitude_unit": "（单位：英尺）",
+      "save": "保存",
+      "cancel": "取消"
+    },
+    "offline_email": {
+      "label": "离线邮件提醒",
+      "tooltip": "检测到您的数据源离线时自动发送邮件通知",
+      "hours": {
+        "1": "1 小时",
+        "6": "6 小时",
+        "24": "24 小时",
+        "48": "48 小时"
+      }
+    },
+    "sharing": {
+      "label": "统计信息公开",
+      "tooltip": "与其他用户共享您的数据回传统计信息"
+    },
+    "settings": {
+      "error": "发生错误，请重试。"
+    },
+    "documentation": {
+      "text": "了解 Flightradar24 数据贡献者统计页面的更多详情。",
+      "download": "下载说明文档",
+      "download_short": "下载"
+    },
+    "statistics": {
+      "title": "统计数据",
+      "picker": "统计对象",
+      "counters": {
+        "aircraft_seen": "捕获飞机数",
+        "positions_reported": "位置报文数",
+        "maximum_distance": "最大接收距离",
+        "hits_reported": "接收命中数"
+      },
+      "distance": "{distance} 海里",
+      "uptime": "{percent} %",
+      "unavailable": "数据暂不可用，请稍后重试。",
+      "no_data": "该雷达近期暂无数据",
+      "last_7_days": "过去 7 天",
+      "weekdays": {
+        "mon": "周一",
+        "tue": "周二",
+        "wed": "周三",
+        "thu": "周四",
+        "fri": "周五",
+        "sat": "周六",
+        "sun": "周日"
+      },
+      "availability": {
+        "title": "每日可用性",
+        "series": "可用性",
+        "utc": "UTC"
+      },
+      "histogram": {
+        "title": "分布直方图",
+        "series": "接收次数",
+        "y_title": "接收次数",
+        "tooltip": "接收次数：{y}"
+      },
+      "weekly": {
+        "title": "捕获飞机数",
+        "series": "飞机数",
+        "y_title": "飞机数",
+        "tooltip": "飞机数：{y}",
+        "help": "接收机捕获到的 ICAO 24 位地址（Mode-S “hex 编码”）数量。",
+        "help_more": "了解更多：",
+        "help_link": "航空应答机询问模式"
+      },
+      "polar": {
+        "title": "极坐标覆盖图",
+        "range": "接收范围 [海里 (NM)]",
+        "tooltip": "位置报文数（{distance}）：{hits}",
+        "range_tooltip": "距离 {y} 海里",
+        "key_label": "位置报文数",
+        "key_low": "少",
+        "key_high": "多",
+        "bands": {
+          "0": "0–50 NM",
+          "1": "50–100 NM",
+          "2": "100–200 NM",
+          "3": ">200 NM"
+        }
+      },
+      "positions": {
+        "title": "命中数与位置报文数",
+        "hits": "命中数",
+        "positions": "位置报文数",
+        "x_title": "UTC",
+        "y_title": "接收次数",
+        "help_positions_label": "位置报文数：",
+        "help_positions": "向接收机上报的航空器位置数量。",
+        "help_hits_label": "接收命中数：",
+        "help_hits": "接收机收到航空器的更新总次数（不论更新内容如何）。"
+      }
+    },
+    "ranking": {
+      "title": "排行榜",
+      "view_full": "查看完整榜单",
+      "global": "全球",
+      "country": "国家/地区",
+      "columns": {
+        "rank": "排名",
+        "username": "用户名",
+        "score": "得分",
+        "uptime": "运行时长",
+        "max_range": "最大接收距离",
+        "max_range_short": "最大",
+        "avg_range": "平均接收距离",
+        "avg_range_short": "平均"
+      }
+    }
+  },
+  "internal_features": {
+    "title": "内部功能",
+    "description": "注意：更改部分设置后页面可能会重新加载",
+    "remove_settings": "清除内部功能设置",
+    "debug": {
+      "title": "调试",
+      "logger": "日志记录器",
+      "logger_level": "日志级别",
+      "logger_performance": "性能分析日志",
+      "repo": "显示仓库名称"
+    },
+    "grpc": {
+      "title": "gRPC",
+      "simulate_aireon": "模拟 Aireon",
+      "simulate_aireon_description": "针对数据源 AIREON 进行模拟。",
+      "feed_refresh_interval": "数据刷新间隔",
+      "staging": "预发布环境"
+    },
+    "airport_history": {
+      "title": "机场历史记录",
+      "enabled": "启用机场历史记录"
+    },
+    "render": {
+      "title": "渲染",
+      "show": "显示",
+      "hide": "隐藏",
+      "aircraft_animation_hints": "显示飞机动画提示",
+      "aircraft_animation_hints_include_labels": "包含标签",
+      "playback_render_server": "回放服务端渲染",
+      "webgl_custom_color": "使用飞机自定义颜色",
+      "webgl_custom_color_value": "飞机颜色",
+      "overlay_effect_snow": "叠加特效：降雪"
+    },
+    "hints": {
+      "title": "引导提示",
+      "filters_highlight": "筛选器高亮",
+      "search_route": "航线搜索",
+      "onboarding_settings": "新手引导设置",
+      "airport_history": "机场历史记录",
+      "airport_history_search": "机场历史记录搜索快捷方式"
+    },
+    "announcements": {
+      "title": "公告",
+      "reset": "重置"
+    },
+    "modals": {
+      "title": "弹窗",
+      "involuntary_churn": "非自愿流失",
+      "involuntary_churn_not_available": "仅限已登录用户使用。",
+      "upgrade": "升级弹窗",
+      "new_features": "新功能"
+    },
+    "views": {
+      "title": "视图",
+      "drag_info": "可拖拽信息面板",
+      "multi_info": "多信息面板"
+    },
+    "localized_prices": {
+      "title": "本地化定价与新支付",
+      "enabled": "启用本地化定价"
+    },
+    "three_d_map_models": {
+      "title": "3D 地图模型选择器",
+      "enabled": "启用 3D 地图模型选择器",
+      "select_model": "选择模型",
+      "select_airline": "选择航空公司",
+      "latest_models": "最新 Infinite Flight 模型",
+      "all_models": "来自 AWS 的全部模型文件名 "
+    },
+    "unresponsive_stream": {
+      "title": "FollowFlight 无响应数据流",
+      "enabled": "模拟无响应数据流"
+    },
+    "airportv2": {
+      "title": "新版机场设计",
+      "set_airport_weather": "设置机场天气",
+      "airport_weather": "机场天气",
+      "airport_wind_speed": "风速（节）",
+      "airport_wind_direction": "风向"
+    }
+  },
+  "base_components": {
+    "translated_message": "带有 {value} 的文本",
+    "name": "朋友",
+    "faqs": [
+      {
+        "question": {
+          "text": "你好，{name}？",
+          "params": {
+            "name": {
+              "text": "base_components.name"
+            }
+          }
+        },
+        "answer": {
+          "text": "你好，{name}。这些是带参数的翻译！",
+          "params": {
+            "name": {
+              "text": "宇宙",
+              "attrs": {
+                "href": "https://www.flightradar24.com"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

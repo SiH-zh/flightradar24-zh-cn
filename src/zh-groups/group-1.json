@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "title": "Flightradar24：全球实时航班追踪",
+    "coordinates": {
+      "title": "实时航班追踪地图"
+    },
+    "aircraftCallsignId": {
+      "title": "航班 {callsign} 实时追踪地图"
+    }
+  },
+  "features_names": {
+    "map_view": "地图视图",
+    "aircraft": "飞机",
+    "airport": "机场",
+    "multiselect": "多选",
+    "aircraft_list_view": "列表视图",
+    "airport_list_view": "机场视图",
+    "fleet_list_view": "机队视图",
+    "playback": "回放",
+    "multiselect_playback": "多选回放",
+    "airport_history": "机场历史"
+  },
+  "new_airport_features": {
+    "general": {
+      "title": "探索全新机场面板",
+      "description": "通过扩展分区与新增自定义选项，获取更丰富的信息与数据。包含详细延误异常统计、每日起降架次、按起飞与降落划分的跑道使用情况，以及更全面的机场与跑道详情。"
+    },
+    "airport_disruption": {
+      "title": "机场详细延误异常统计",
+      "description": "我们已扩展机场延误异常统计，新增延误与已取消航班数量。您现在可以按全部、进港和出港筛选结果，并查看昨天、今天和明天的延误异常情况。"
+    },
+    "movements_per_day": {
+      "title": "机场统计：每日起降架次",
+      "description": "查看过去 7 天按日统计的起降架次总数。每日起降架次统计适用于 Gold 或 Business 订阅方案。"
+    },
+    "runway_usage": {
+      "title": "机场统计：跑道使用情况",
+      "description": "查看所选机场过去 7 天各跑道的起飞与降落架次总数。跑道使用情况适用于 Gold 或 Business 订阅方案。"
+    },
+    "airport_runway_details": {
+      "title": "机场与跑道详情",
+      "description": "获取更多机场与跑道信息，包括跑道编号、长度和道面类型。机场与跑道详情适用于 Silver、Gold 或 Business 订阅方案。"
+    },
+    "airport_pins": {
+      "title": "多种方式获取机场信息",
+      "description": "点击地图上的蓝色机场图标，或直接在搜索栏中搜索，即可打开所选机场的面板。涵盖全球数千座机场。"
+    }
+  },
+  "new_airport_promo": {
+    "new_features": "新功能",
+    "premium_feature": "高级功能",
+    "cta_button": "查看机场面板",
+    "disclaimer": "免费试用仅限使用一次，当前无需付款，可随时取消。"
+  },
+  "items_of": "第 {loaded} 项，共 {total} 项",
+  "shortcuts": {
+    "title": "键盘快捷键",
+    "description": "使用以下按键通过键盘快捷操作本网站。",
+    "keyboard_navigation": "键盘导航",
+    "keyboard_shortcuts": "键盘快捷键",
+    "description_enter_search": "键进入搜索",
+    "description_see_all_shortcuts": "键查看全部键盘快捷键",
+    "operations": {
+      "tab": "下一个可聚焦元素",
+      "enter": "选择",
+      "arrows": "上一项/下一项",
+      "zoom_in": "放大",
+      "zoom_out": "缩小",
+      "hide": "隐藏顶部栏",
+      "full_screen": "全屏",
+      "map_controls": "隐藏/显示地图控件",
+      "atc_boundaries": "显示空管边界 (ATC) 名称",
+      "search": "搜索",
+      "location": "前往当前位置",
+      "settings": "设置菜单",
+      "weather": "天气菜单",
+      "filters": "筛选器",
+      "widgets": "小组件菜单",
+      "playback": "全局回放",
+      "views": "视图菜单",
+      "help": "显示快捷键列表"
+    },
+    "keys": {
+      "tab": "Tab",
+      "enter": "Enter",
+      "shift": "Shift",
+      "ctrl": "Ctrl",
+      "cmd": "⌘"
+    }
+  },
+  "global": {
+    "faq": "常见问题",
+    "close": "关闭",
+    "live": "实时",
+    "on": "开",
+    "off": "关",
+    "unlock": "解锁",
+    "more": "更多",
+    "read_more": "展开阅读",
+    "less": "收起",
+    "read_less": "收起",
+    "not_available": "N/A",
+    "not_available_text": "暂无数据",
+    "or": "或",
+    "on_preposition": "于",
+    "no_callsign": "N/A",
+    "blocked": "N/A",
+    "utc": "UTC",
+    "loading": "加载中...",
+    "loading_more": "加载更多...",
+    "no_results": "未找到结果",
+    "reload": "重新加载",
+    "show_all": "显示全部",
+    "distance": "距离 {distance}",
+    "new": "新",
+    "watch_now": "立即观看",
+    "only": "仅",
+    "remove_ads": "去广告",
+    "network_error": "发生错误，请重试。",
+    "create": "创建",
+    "cancel": "取消",
+    "confirm": "确认",
+    "unsaved_changes": "有未保存的更改",
+    "open_menu": "打开菜单",
+    "back_to_top": "返回顶部",
+    "show_on_map": "在地图上显示",
+    "captcha_issue": "糟糕！reCAPTCHA 验证出现问题。",
+    "refresh_page": "请刷新页面后重试。",
+    "today": "今天",
+    "now": "现在",
+    "ads_help_keep_fr24_free": "广告有助于 Flightradar24 保持免费",
+    "submit": "提交",
+    "learn_more": "了解更多",
+    "skip_to_main_content": "跳转到主要内容",
+    "breadcrumb": "面包屑导航",
+    "download_fr24_app": "下载 Flightradar24 应用",
+    "previous_slide": "上一张",
+    "next_slide": "下一张",
+    "go_to_slide": "转到第 {number} 张"
+  },
+  "playback_component": {
+    "timeline": "回放时间轴",
+    "select_date": "选择日期",
+    "speed": "倍速",
+    "zoom_timeline": "缩放时间轴"
+  },
+  "date_time": {
+    "second": "{count} 秒 | {count} 秒",
+    "minute": "{count} 分钟 | {count} 分钟",
+    "hour": "{count} 小时 | {count} 小时",
+    "day": "{count} 天 | {count} 天",
+    "month": "{count} 个月 | {count} 个月",
+    "year": "{count} 年 | {count} 年"
+  },
+  "date_time_short": {
+    "second": "{count} 秒 | {count} 秒",
+    "minute": "{count} 分 | {count} 分",
+    "hour": "{count} 小时 | {count} 小时",
+    "day": "{count} 天 | {count} 天",
+    "month": "{count} 个月 | {count} 个月",
+    "year": "{count} 年 | {count} 年"
+  },
+  "date_time_minimal": {
+    "second": "{count} 秒",
+    "minute": "{count} 分",
+    "hour": "{count} 时",
+    "day": "{count} 天",
+    "month": "{count} 月",
+    "year": "{count} 年"
+  },
+  "date_time_ago": "{time}前",
+  "date_time_in": "{time}后",
+  "date_periods": {
+    "yesterday": "昨天",
+    "today": "今天",
+    "tomorrow": "明天"
+  },
+  "date_time_picker": {
+    "date": "日期",
+    "time": "时间",
+    "previous_day": "前一天",
+    "next_day": "后一天",
+    "choose_date": "选择日期",
+    "previous_month": "上个月",
+    "next_month": "下个月",
+    "previous_time": "更早时间",
+    "next_time": "更晚时间",
+    "choose_time": "选择时间",
+    "date_selected": "已选择 {date}",
+    "time_selected": "已选择 {time}",
+    "showing_month": "当前显示 {month}",
+    "date_unavailable": "{date} 超出可用范围"
+  },
+  "units": {
+    "kt": "kts",
+    "kmh": "km/h",
+    "mph": "mph",
+    "fpm": "fpm",
+    "ms": "m/s",
+    "m": "m",
+    "ft": "ft",
+    "km": "km",
+    "miles": "mi",
+    "nm": "NM",
+    "mach": "Ma",
+    "bs": "胡须秒",
+    "c": "°C",
+    "f": "°F",
+    "bar": "bar",
+    "hpa": "hPa",
+    "pa": "Pa",
+    "psi": "psi"
+  },
+  "header": {
+    "upgrade": "升级",
+    "add_coverage": "贡献信号覆盖",
+    "logo_title": "Flightradar24 - 实时航班追踪"
+  },
+  "navigation": {
+    "footer": "页脚",
+    "close_sidebar": "关闭侧边栏",
+    "flight_tracker_map": "航班追踪地图",
+    "subscription_plans": "订阅方案",
+    "flight_tracker_apps": "航班追踪应用",
+    "subscribe_newsletter": "订阅资讯简报",
+    "check_out_blog": "浏览博客",
+    "listen_to_podcast": "收听播客",
+    "add_coverage": "贡献信号覆盖",
+    "overview": "概览",
+    "apply_for_free_receiver": "申请免费接收机",
+    "build_your_own_receiver": "自建接收机",
+    "most_wanted_locations": "最急需部署地点",
+    "share_your_data": "共享您的数据",
+    "data_sharer_statistics": "数据共享者统计",
+    "commercial_services": "航班数据与 API",
+    "data_for_business": "企业数据服务",
+    "myfr24_flight_logbook": "MyFR24 – 飞行日志",
+    "aviation_data": "航空数据",
+    "airports": "机场",
+    "airlines": "航空公司",
+    "aircraft": "飞机",
+    "flights": "航班",
+    "callsigns": "呼号",
+    "pinned_flights": "置顶航班",
+    "statistics": "航班追踪统计",
+    "search": "搜索",
+    "media_center": "新闻与媒体中心",
+    "follow_us": "关注我们",
+    "about": "关于我们",
+    "apps": "应用",
+    "contact_us": "联系我们",
+    "how_it_works": "工作原理",
+    "ads_b": "ADS-B",
+    "mlat": "MLAT",
+    "uat": "UAT",
+    "ads_c": "ADS-C",
+    "enriching_data": "数据增强",
+    "glossary": "术语表",
+    "faq": "常见问题",
+    "careers": "加入我们",
+    "privacy_policy": "隐私政策",
+    "privacy_policy_flight_tracking": "航班追踪隐私政策",
+    "terms_of_service": "服务条款",
+    "manage_consent": "管理隐私偏好",
+    "your_privacy_choices": "您的隐私选择",
+    "email_alerts": "邮件提醒",
+    "jetphotos": "JetPhotos – 航空摄影",
+    "skycards": "Skycards - 航空卡牌游戏",
+    "api24": "API",
+    "live_feeds": "实时数据流",
+    "historic_feeds": "历史数据流",
+    "app_integration": "应用集成",
+    "watch_videos": "观看视频",
+    "forum": "论坛",
+    "disruption_map": "机场延误异常地图",
+    "disruptions": "延误异常",
+    "gps_jamming_map": "GPS 干扰地图",
+    "download_flightradar24": "下载 Flightradar24 航班追踪应用",
+    "download_ios": "在 App Store 下载",
+    "download_android": "在 Google Play 获取"
+  },
+  "glossary": {
+    "search_label": "搜索",
+    "search_placeholder": "搜索术语",
+    "clear_search": "清除搜索",
+    "jump_to_letter": "跳转至字母",
+    "no_results_title": "未找到结果",
+    "no_results_description": "未找到匹配的术语表词条，请调整搜索词后重试。"
+  },
+  "newsletter": {
+    "email_placeholder": "输入您的电子邮箱",
+    "subscribe": "订阅",
+    "subscribing": "订阅中…",
+    "success": "感谢您的订阅！",
+    "error_generic": "出现错误，请重试。",
+    "error_timeout": "请求超时，请重试。"
+  },
+  "pre_footer_cta": {
+    "qr_code_label": "前往下载 Flightradar24 应用的二维码",
+    "also_available_on_app_store": "也可在 App Store 获取",
+    "also_available_on_google_play": "也可在 Google Play 获取"
+  },
+  "map_controls": {
+    "view": "视图",
+    "controls": {
+      "zoom_in": "放大",
+      "zoom_out": "缩小",
+      "hide": "隐藏顶部栏",
+      "full_screen": "全屏",
+      "show_controls": "显示更多地图控件",
+      "hide_controls": "隐藏更多地图控件"
+    },
+    "map_views": {
+      "title": "地图视图",
+      "map": {
+        "title": "地图（默认）",
+        "short_title": "地图"
+      },
+      "multi_select": {
+        "title": "多选",
+        "short_title": "多选"
+      },
+      "radar": {
+        "title": "雷达",
+        "short_title": "雷达"
+      }
+    },
+    "list_views": {
+      "title": "列表视图",
+      "aircrafts": {
+        "title": "列表",
+        "short_title": "列表"
+      },
+      "airport": {
+        "title": "机场",
+        "short_title": "机场",
+        "placeholder": "搜索机场",
+        "recent_airports": "最近选择的机场",
+        "nearest_airports": "最近的 {n} 座机场",
+        "improve_location": "提高定位精度",
+        "location_disabled": "您此前已禁用定位权限。如需提高定位精度，请在浏览器设置中开启定位权限。"
+      },
+      "fleet": {
+        "title": "机队",
+        "short_title": "机队",
+        "placeholder": "搜索航空公司",
+        "recent_airlines": "最近选择的航空公司",
+        "custom_fleets": "自定义机队",
+        "custom_fleets_error": "加载自定义机队时出错。",
+        "custom_fleets_reload": "重新加载",
+        "custom_fleets_create": "创建自定义机队",
+        "custom_fleets_none": "您还没有自定义机队。"
+      }
+    },
+    "lock_features": {
+      "upgrade": "您当前的订阅通过 {store} 管理。请在您的 {os} 设备上登录 Flightradar24 应用以升级订阅。",
+      "upgrade_to_business": "您当前的订阅通过 {store} 管理。Business 订阅方案目前仅支持在网页端注册。请在网站注册新账户以开通 Business 方案，之后可在 {os} 上使用。"
+    },
+    "weather": "天气"
+  },
+  "list_views": {
+    "aircraft": {
+      "header_title": "地图上的飞机",
+      "filter_placeholder": "筛选",
+      "filter_placeholder_focus": "航班号、机型、注册号、呼号..."
+    }
+  },
+  "badges": {
+    "aircraft_call_sign": "呼号",
+    "aircraft_eta": "当前预计到达时间",
+    "aircraft_flight_number": "航班号",
+    "aircraft_icao_type": "飞机 IATA/ICAO 机型代码",
+    "aircraft_type": "机型代码",
+    "aircraft_registraion": "飞机注册号",
+    "airline_iata_icao": "航空公司 IATA/ICAO 代码",
+    "airline_iata": "航空公司 IATA 代码",
+    "airline_icao": "航空公司 ICAO 代码",
+    "airport_iata_icao": "机场 IATA/ICAO 代码",
+    "airport_iata": "机场 IATA 代码",
+    "airport_icao": "机场 ICAO 代码",
+    "airport_time_zone": "机场当前时区",
+    "airport_runway": "跑道",
+    "squawk_general_emergency": "应答机代码 7700：一般紧急情况",
+    "squawk_radio_failure": "应答机代码 7600：无线电通信故障"
+  },
+  "search": {
+    "button": "搜索",
+    "shortcuts_to_find": "快捷查找",
+    "no_matches_default": "未找到匹配项。请检查拼写、重新输入或尝试快捷查找。",
+    "no_matches_route": "未找到该航线的航班，请尝试其他航线。",
+    "placeholder": {
+      "desktop": "查找航班、机场及更多内容",
+      "desktop_focus": "",
+      "mobile": "",
+      "mobile_focus": "航班号、机场、航线或注册号"
+    },
+    "tip_visit_blog": "您可以访问我们的{link}，获取完整的搜索使用指南。",
+    "tip_visit_blog_link": "博客",
+    "history": {
+      "title": "搜索历史",
+      "clear": "清除历史",
+      "more": "更多搜索历史"
+    },
+    "airports_by_country": {
+      "title": "按国家/地区查找机场",
+      "title_country_selected": "{country}的机场",
+      "country_name": "国家/地区名称",
+      "airport_name_or_iata_code": "机场名称或 IATA 代码",
+      "no_country_found": "未找到该国家/地区，可能我们的数据库中暂无其机场信息。",
+      "no_airport_found": "未找到该名称的机场。请检查拼写或尝试搜索其他机场。"
+    },
+    "flights_by_route": {
+      "title": "按航线查找航班",
+      "airport_name_or_iata_code": "按机场名称、IATA 或 ICAO 代码搜索。",
+      "from": "出发",
+      "to": "到达",
+      "departure_airport": "出发机场",
+      "arrival_airport": "到达机场",
+      "tip": "提示：下次可直接将 {route} 输入搜索栏以搜索航线。",
+      "tip_route": "LHR-JFK"
+    },
+    "flights_by_airline": {
+      "title": "按航司查找实时航班",
+      "title_airline_selected": "{airline} 航班",
+      "airline_name": "航司名称或 ICAO 代码",
+      "flight_number": "航班号、机场或注册号",
+      "no_airlines_found": "未找到该名称的航空公司。请检查拼写或尝试搜索其他航司。",
+      "no_flights_found": "暂无实时航班。"
+    },
+    "airport_flight_by_history": {
+      "title": "机场航班历史"
+    },
+    "nearby_flights": {
+      "title": "附近",
+      "location_not_accurate": "距离将{not}准确，当前仅根据您的 IP 地址估算。如需查看精确距离，请在浏览器设置中允许位置访问权限。",
+      "location_not_accurate_not": "不",
+      "no_nearby_found": "附近暂无可显示的航班或机场。"
+    }
+  },
+  "schedule": {
+    "title": "近期或计划航班",
+    "actions": {
+      "add_bookmark": "将 {flight} 航班加入书签",
+      "remove_bookmark": "将 {flight} 航班从书签移除"
+    }
+  },
+  "operator": {
+    "title": "航空公司",
+    "actions": {
+      "show_flights": "{operator} 实时航班",
+      "show_fleet": "查看机队",
+      "airline_info": "更多"
+    }
+  },
+  "live": {
+    "title": "实时航班",
+    "results": {
+      "found_n": "未找到航班 | 找到 1 架航班 | 找到 {n} 架航班"
+    },
+    "details": {
+      "no_callsign": "N/A",
+      "scheduled_departure": "计划起飞",
+      "actual_departure": "实际起飞",
+      "scheduled_arrival": "计划到达",
+      "status": "状态",
+      "airline": "航空公司",
+      "callsign": "呼号",
+      "flight": "航班",
+      "equipment": "机型",
+      "aircraft": "飞机",
+      "flight_time": "飞行时间",
+      "flight_number_short": "航班号"
+    },
+    "actions": {
+      "show_on_map": "在地图上显示",
+      "aircraft_info": "飞机信息",
+      "aircraft_info_code": "飞机信息 - {code}",
+      "flight_info": "航班信息",
+      "flight_info_code": "航班信息 - {code}",
+      "playback": "回放",
+      "share": "分享",
+      "download_csv_kml": "下载 CSV/KML",
+      "bookmark": {
+        "add": {
+          "flight": "收藏航班 - {code}",
+          "aircraft": "收藏飞机 - {code}"
+        },
+        "remove": "取消收藏 - {code}"
+      },
+      "add_flight_bookmark": "将 {flight} 航班加入书签",
+      "remove_flight_bookmark": "将 {flight} 航班从书签移除",
+      "add_aircraft_bookmark": "将 {aircraft} 飞机加入书签",
+      "remove_aircraft_bookmark": "将 {aircraft} 飞机从书签移除"
+    },
+    "status": {
+      "scheduled": "计划",
+      "actual": "实际",
+      "estimated": "预计",
+      "unknown": "未知",
+      "canceled": "已取消",
+      "delayed": "延误",
+      "departed": "已起飞",
+      "diverted": "备降",
+      "diverted_to": "已备降 {airport}",
+      "estimated_arrival": "预计到达 {time}",
+      "estimated_departure": "预计起飞 {time}",
+      "landed": "已降落",
+      "landed_time": "已于 {time} 降落",
+      "departed_time": "已于 {time} 起飞"
+    }
+  },
+  "month_short": {
+    "jan": "1月",
+    "feb": "2月",
+    "mar": "3月",
+    "apr": "4月",
+    "may": "5月",
+    "jun": "6月",
+    "jul": "7月",
+    "aug": "8月",
+    "sep": "9月",
+    "oct": "10月",
+    "nov": "11月",
+    "dec": "12月"
+  },
+  "month": {
+    "jan": "一月",
+    "feb": "二月",
+    "mar": "三月",
+    "apr": "四月",
+    "may": "五月",
+    "jun": "六月",
+    "jul": "七月",
+    "aug": "八月",
+    "sep": "九月",
+    "oct": "十月",
+    "nov": "十一月",
+    "dec": "十二月"
+  },
+  "day": {
+    "sun": "星期日",
+    "mon": "星期一",
+    "tue": "星期二",
+    "wed": "星期三",
+    "thu": "星期四",
+    "fri": "星期五",
+    "sat": "星期六"
+  },
+  "on_board_settings_tooltip_text": "您的设置已重置为默认值，请根据个人偏好重新调整。",
+  "oceanic_tracks": {
+    "track": "航迹",
+    "direction": "方向",
+    "from": "起始",
+    "until": "截止",
+    "points": "航路点"
+  },
+  "receiver_status": {
+    "online": "在线",
+    "no_data": "在线 – 无数据",
+    "offline": "离线"
+  },
+  "receiver_status_help": {
+    "online": "接收机在线并正在发送数据。",
+    "no_data": "过去 5 分钟内未收到数据。",
+    "offline": "接收机离线或无法连接到 Flightradar24。"
+  },
+  "web_gl": {
+    "title": "浏览器兼容性问题",
+    "desc": "很抱歉，您当前的浏览器不支持 WebGL2，而 Flightradar24 的正常运行需要该功能。请更换为受支持的浏览器后重试。大多数主流浏览器均支持 WebGL2，包括 {chrome}、{firefox}、{safari}、{edge} 和 {opera}。",
+    "read_more": "请在下方了解更多关于 WebGL2 的信息，或使用我们的应用",
+    "note_external_link": "请注意这是一个外部链接",
+    "see_what_browsers_are_supported": "查看支持 WebGL2 的浏览器",
+    "check_if_your_browsers_supports_webgl": "检测您的浏览器是否支持 WebGL2",
+    "get_webgl_report": "获取您的浏览器 WebGL2 报告"
+  },
+  "announcements": {
+    "radar_view_retiring": {
+      "title": "雷达视图即将停用",
+      "description": "我们计划在近期停止提供雷达视图功能，以便集中资源改进 Flightradar24 的其他核心功能。我们理解这可能令人遗憾，但此决定将有助于我们为用户带来更优质的整体追踪体验。",
+      "close": "知道了"
+    }
+  },
+  "side_menu": {
+    "feature_cards": {
+      "unlock_features": {
+        "title": "解锁 60 多项高级功能",
+        "description": "加入超过 100 万订阅用户的行列，畅享更长航班历史、3D 视图、航空气象等更多功能。"
+      },
+      "offer_api": {
+        "title": "您知道我们提供 API 吗？",
+        "description": "Lorem ipsum dolor sit amet. Et amet voluptatem aut recusandae esseea."
+      },
+      "apply_for_free_receiver": {
+        "title": "申请免费接收机",
+        "description": "提升您所在区域的信号覆盖率，机场周边部署尤为有价值。"
+      },
+      "different_data_services": {
+        "title": "…以及其他高价值数据服务",
+        "description": "Lorem ipsum dolor sit amet. Et amet voluptatem aut recusandae esseea."
+      }
+    },
+    "upgrade_now": "立即升级以去除广告"
+  },
+  "sidebar": {
+    "feature_cards": {
+      "unlock_features": {
+        "title": "解锁 60 多项高级功能",
+        "description": "加入超过 100 万订阅用户的行列，畅享更长航班历史、3D 视图、航空气象等更多功能。"
+      },
+      "apply_for_free_receiver": {
+        "title": "申请免费托管 ADS-B 接收机",
+        "description": "提升您所在区域的信号覆盖率，机场周边部署尤为有价值。"
+      },
+      "offer_api": {
+        "title": "B2B：探索我们的航班数据 API",
+        "description": "覆盖全球实时与历史航班，基于 Flightradar24 API 构建应用。"
+      },
+      "different_data_services": {
+        "title": "B2B：探索定制航班数据",
+        "description": "定制数据流与完整历史归档，赋能业务与深度洞察。"
+      },
+      "watch_on_youtube": {
+        "title": "在 YouTube 观看 Flightradar24",
+        "description": "探索实时直播与飞行事件，订阅 Flightradar24 官方频道。"
+      },
+      "sign_up_for_newsletter": {
+        "title": "订阅我们的航空资讯简报",
+        "description": "每周为您推送精选航空故事与动态。"
+      },
+      "listen_to_avtalk_podcast": {
+        "title": "收听 AvTalk 播客",
+        "description": "每周航空专题：资讯、洞见与专家访谈。"
+      },
+      "explore_live_gps_jamming_map": {
+        "title": "探索实时 GPS 干扰地图",
+        "description": "实时追踪全球信号干扰，数据与趋势每日更新。"
+      },
+      "learn_about_gps_jamming_types": {
+        "title": "了解 GPS 干扰类型",
+        "description": "从欺骗信号到干扰区域，了解干扰如何影响航空运行。"
+      },
+      "discover_how_it_works": {
+        "title": "了解 Flightradar24 的工作原理",
+        "description": "了解从 ADS-B 到卫星追踪技术的航班数据采集方式。"
+      },
+      "explore_longest_flights": {
+        "title": "探索全球最长航线",
+        "description": "盘点超远程航线榜单，查看飞行时长、机型与航程。"
+      },
+      "discover_top_flight_tracking_hotspots": {
+        "title": "发现热门航班追踪区域",
+        "description": "聚焦追踪热度最高的空域，了解其备受关注的原因。"
+      },
+      "all_about_flightradar24_filters": {
+        "title": "玩转 Flightradar24 筛选器",
+        "description": "按机型、航司等条件筛选航班，掌握筛选工具使用技巧。"
+      },
+      "build_your_own_receiver": {
+        "title": "自建 ADS-B 接收机",
+        "description": "提升您所在区域的信号覆盖率，步骤清晰易上手。"
+      }
+    },
+    "upgrade_now": "立即升级以去除广告",
+    "close_button_tooltip": "升级以移除侧边栏",
+    "ad_blocker": {
+      "title": "检测到您正在使用广告拦截器",
+      "description": "广告有助于 Flightradar24 保持免费，并支持我们寄送更多 ADS-B 接收机。",
+      "list_title": "您可以这样支持我们",
+      "disable_your_ad_blocker": "禁用广告拦截器",
+      "whitelist_flightradar24": "将 Flightradar24 加入白名单",
+      "upgrade_to_remove_ads": "升级以去除广告"
+    }
+  },
+  "map_page": {
+    "click_on_map_show": "地图控件已隐藏。点击地图或按 U 键显示。",
+    "click_on_map_show_info": "单击地图一次可隐藏导航按钮与面板，再次点击即可重新显示。您也可以按 U 键切换显示/隐藏地图控件。",
+    "click_on_map_hide": "地图控件已显示。点击地图或按 U 键隐藏。",
+    "filters_highlight_tooltip": "使用此开关可在地图上仅显示符合筛选条件的航班，或高亮显示筛选航班并淡化其他飞机",
+    "errors": {
+      "loading_feed": "加载飞机数据出错，正在尝试恢复...",
+      "extra_fields_list_view": "您在列表视图中勾选了过多字段。出于性能考虑，请减少列表选项或地图标签后再继续。",
+      "extra_fields": "由于请求字段过多，无法加载飞机数据。请尝试在设置中关闭飞机标签。"
+    },
+    "open_in_app": "在应用中打开",
+    "center_user_location": "定位到当前位置",
+    "panel": {
+      "widgets": "小组件",
+      "widgets_not_available_multiselect": "多选视图下小组件不可用。",
+      "widgets_not_available_listview": "列表视图下小组件不可用。",
+      "widgets_not_available_airportview": "机场视图下小组件不可用。",
+      "widgets_not_available_fleetview": "机队视图下小组件不可用。",
+      "playback": "回放",
+      "playback_not_available_listview": "列表视图下回放不可用。",
+      "playback_not_available_airportview": "机场视图下回放不可用。",
+      "playback_not_available_fleetview": "机队视图下回放不可用。",
+      "filters": "筛选器",
+      "filters_not_available_airportview": "机场视图下筛选器不可用。",
+      "filters_not_available_fleetview": "机队视图下筛选器不可用。",
+      "weather": "天气",
+      "weather_not_available": "回放模式下历史天气不可用。",
+      "bookmarks": "书签",
+      "settings": "设置"
+    },
+    "custom_fleets": {
+      "error_unable_to_add_aircraft": "无法将飞机添加到机队，请重试。",
+      "success_add": "已将飞机 {code} 添加到机队",
+      "error_unable_to_create_fleet": "无法创建新机队，请重试。",
+      "success_create": "已成功创建 {fleet}。"
+    },
+    "playback": {
+      "playback": "回放",
+      "date": "日期",
+      "time_utc": "时间 (UTC)",
+      "start": "开始回放",
+      "unlock": "解锁",
+      "upgrade_to_see_more_than": "升级以查看更多历史，超出",
+      "days_of_history": "{days} 天回放历史",
+      "zoom_timeline_help": "调整时间轴上显示的时间跨度。放大以显示更短时间，缩小以显示更长时间。",
+      "speed_help": "将回放倍速调整为 1x 至 300x。",
+      "move_backward": "后退 {duration}",
+      "move_forward": "前进 {duration}",
+      "date_picker_upgrade_text": "如需查看超过 {days} 天的回放历史，请升级至 {plans} 订阅方案。",
+      "date_picker_upgrade_playback": "{value}回放",
+      "playback_not_supported_mobile": "不支持回放功能",
+      "playback_not_supported_mobile_description": "移动端浏览器不支持回放功能。请下载应用，或在屏幕宽度不小于 1024px 的平板或电脑上使用此功能。",
+      "playback_not_supported_screen": "不支持回放功能",
+      "playback_not_supported_screen_description": "宽度小于 1024px 的屏幕不支持回放功能，请使用更大屏幕访问此功能。"
+    },
+    "campaign_banner": {
+      "black_friday_2026": {
+        "lockup": "黑五特惠周",
+        "discount": "立减 73%",
+        "text": "Gold 年付方案，首年特惠",
+        "cta": "领取优惠",
+        "close": "关闭"
+      }
+    }
+  },
+  "listView": {
+    "bit24": "24位地址",
+    "registration": "注册号",
+    "type": "机型",
+    "callsign": "呼号",
+    "flight": "航班号",
+    "route": "航线",
+    "altitude": "高度",
+    "speed": "速度",
+    "heading": "航向",
+    "squawk": "应答机代码",
+    "scheduled": "计划",
+    "from": "出发",
+    "airline": "航空公司",
+    "aircraft": "飞机",
+    "distance": "距离",
+    "status": "状态",
+    "to": "到达",
+    "std": "计划起飞",
+    "atd": "实际起飞",
+    "sta": "计划到达",
+    "eta": "预计到达",
+    "std_tooltip": "计划起飞时间 (STD)",
+    "atd_tooltip": "实际起飞时间 (ATD)",
+    "sta_tooltip": "计划到达时间 (STA)",
+    "eta_tooltip": "预计到达时间 (ETA)",
+    "columns": "列",
+    "showHide": "显示/隐藏",
+    "fleetVisibility": "机队可见性",
+    "arrivals": "进港",
+    "departures": "出港",
+    "arrivals_departures": "进港/出港",
+    "changeAirportButton": "更换机场",
+    "view": "视图",
+    "showAirportFlightsOnly": "仅显示机场航班",
+    "flightInfoPanel": "航班信息面板",
+    "shuffle": "轮播",
+    "shuffleSpeed": "轮播速度",
+    "settings": "设置",
+    "from_to": "出发/到达",
+    "show_selected_fleet_only": "仅显示所选机队",
+    "show_live_flights_only": "仅显示当前航班",
+    "radius_circles": "半径圈",
+    "enable_radius_circles": "启用半径圈",
+    "radius_circle_color": "半径圈颜色",
+    "fleet": "机队",
+    "fleet_none": "无"
+  },
+  "3d_view": {
+    "something_went_wrong": "3D 视图出现问题，请稍后重试。",
+    "sessions": {
+      "title": "剩余会话 | 剩余会话"
+    },
+    "settings": {
+      "title": "3D 视图设置",
+      "shadow_title": "阴影",
+      "shadow_tooltip": "在低空飞行时查看飞机投射在地面的阴影。",
+      "labels_title": "标签与航迹",
+      "labels_tooltip": "开启标签时将自动显示飞机航迹。",
+      "airports_title": "机场",
+      "airports_tooltip": "显示附近的机场",
+      "quality_title": "画质",
+      "quality_tooltip": "调整卫星影像与地形的画质。带宽或显卡性能有限的用户建议使用低画质以获得最佳性能。",
+      "quality": {
+        "low": "低",
+        "medium": "中",
+        "high": "高"
+      },
+      "alt_labels": {
+        "flight": "航班",
+        "flight_alt": "航班与高度"
+      }
+    },
+    "go_to_aircraft": "前往飞机",
+    "vertical_speed": "垂直速率",
+    "ground_speed": "地速",
+    "altitude": "气压高度",
+    "aircraft": "飞机",
+    "active": "已启用",
+    "away": "距离 {distance}",
+    "credits": {
+      "infinite_flight": "飞机模型由 Infinite Flight 提供",
+      "view_find_panoramas": "地形数据由 viewfinderpanoramas.org, Jonathan de Ferranti 提供",
+      "bing_maps": "© Bing Maps",
+      "open_street_map": "© OpenStreetMap 贡献者"
+    },
+    "promo": {
+      "title": "全新升级 3D 视图",
+      "message": "在高分辨率地球影像之上，追踪带有航司涂装的超逼真 3D 飞机模型。",
+      "access": "访问 3D 视图",
+      "launch": "启动 3D 视图"
+    }
+  }
+}

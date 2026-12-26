@@ -1,0 +1,571 @@
+{
+  "data_flights": {
+    "playback": {
+      "flight_times": {
+        "scheduled_departure": "Scheduled departure",
+        "actual_departure": "Actual departure",
+        "scheduled_arrival": "Scheduled arrival",
+        "actual_arrival": "Actual arrival"
+      },
+      "live_flight": "Live flight",
+      "est_departure": "Est. departure",
+      "est_arrival": "Est. arrival",
+      "terminal": "Terminal",
+      "gate": "Gate",
+      "runway": "Runway",
+      "head": {
+        "title": "{airline} {flightNumber} flight history {date}",
+        "title_unknown_airline": "{flightNumber} flight history {date}",
+        "title_undated": "{airline} {flightNumber} flight history",
+        "title_undated_unknown_airline": "{flightNumber} flight history",
+        "description": "View {airline} {flightNumber} flight history, playback and route from {date}.",
+        "description_unknown_airline": "View {flightNumber} flight history, playback and route from {date}.",
+        "description_undated": "View {airline} {flightNumber} flight history, playback and route.",
+        "description_undated_unknown_airline": "View {flightNumber} flight history, playback and route."
+      },
+      "breadcrumb": "{flightNumber} flight tracker",
+      "page_title_unknown": "Flight tracker",
+      "page_description_unknown": "Replay this flight's route, and see its altitude, speed and more.",
+      "breadcrumb_unknown": "Flight tracker",
+      "photo_carousel": "Aircraft photos",
+      "photo_previous": "Previous photo",
+      "photo_next": "Next photo",
+      "photo_alt": "{aircraft} operating {airline} flight {flightNumber}",
+      "photo_alt_no_airline": "{aircraft} operating flight {flightNumber}",
+      "photo_alt_aircraft": "Photo of {aircraft}",
+      "photo_source": "Photo source",
+      "photo_position": "Photo {current} of {total}",
+      "map_label": "{flightNumber} route on the map",
+      "map_label_unknown": "Flight route on the map",
+      "locked_promo": {
+        "free": "To get more than 7 days of flight playback, please upgrade to a Silver (90 days), Gold (365 days) or Business (3 years) plan.",
+        "silver": "To get more than 90 days of flight playback, please upgrade to a Gold (365 days) or Business (3 years) plan.",
+        "gold": "To get more than 365 days of flight playback, please upgrade to a Business (3 years) plan.",
+        "max": "You have reached the maximum limit of flight playback."
+      },
+      "upsell_cta": "7-day free trial {'|'} Learn more",
+      "follow_on_map": "Follow on map",
+      "great_circle_route": "Great circle route",
+      "zoom_in": "Zoom in",
+      "zoom_out": "Zoom out",
+      "show_on_map": "Show on map",
+      "live_now": "This flight is currently live.",
+      "no_flight_found": "No flight found",
+      "play_label": "Play",
+      "pause_label": "Pause",
+      "slider_label": "{origin} to {destination} flight progress",
+      "on_ground": "On ground",
+      "diverted_to": "Diverted to {airport}",
+      "show_graph": "Show speed and altitude graph",
+      "hide_graph": "Hide speed and altitude graph",
+      "show_table": "Show tracklog table",
+      "hide_table": "Hide tracklog table",
+      "graph_label": "Graph",
+      "table_label": "Table",
+      "kml_label": "KML",
+      "csv_label": "CSV",
+      "download_kml": "Download KML",
+      "download_csv": "Download CSV",
+      "download_kml_locked": "KML download — available on a paid plan",
+      "download_csv_locked": "CSV download — available on a paid plan",
+      "download_kml_unavailable": "KML download — not available for this flight",
+      "download_csv_unavailable": "CSV download — not available for this flight",
+      "locked_metric": "{metric} — available on a higher plan",
+      "flightradar24": "Flightradar24",
+      "metrics": {
+        "time": "Time",
+        "date": "Date",
+        "barometric_altitude": "Barometric altitude",
+        "gps_altitude": "GPS altitude",
+        "ground_speed": "Ground speed",
+        "true_airspeed": "True airspeed",
+        "vertical_speed": "Vertical speed",
+        "indicated_airspeed": "Indicated airspeed",
+        "track": "Track",
+        "squawk": "Squawk",
+        "aircraft": "Aircraft"
+      },
+      "graph": {
+        "title": "Speed & altitude",
+        "barometric_altitude": "Barometric Altitude",
+        "barometric_altitude_short": "Barometric Alt.",
+        "ground_speed": "Ground Speed",
+        "reset_zoom": "Reset zoom"
+      },
+      "table": {
+        "title": "Tracklog",
+        "lat": "Lat",
+        "long": "Long",
+        "track": "Track",
+        "squawk": "Squawk"
+      }
+    },
+    "header": {
+      "description": "See all scheduled, live and past flights of {airline} {flightNumber}.",
+      "description_unknown_airline": "See all scheduled, live and past flights of {flightNumber}.",
+      "description_callsign": "See all past flights with the call sign {callsign}."
+    },
+    "about": {
+      "title": "About {flightNumber} from {origin} to {destination}",
+      "title_diverted": "About {flightNumber} from {origin} to {destination}, diverted to {divertedTo}",
+      "scheduled": {
+        "summary": "{flightNumber} from {origin} to {destination} is a flight operated by {airline} on {date} with a scheduled departure time of {scheduledDeparture}, and a scheduled arrival time of {scheduledArrival}.",
+        "summary_unknown_airline": "{flightNumber} from {origin} to {destination} is a flight on {date} with a scheduled departure time of {scheduledDeparture}, and a scheduled arrival time of {scheduledArrival}.",
+        "departed": "It departed {departureDelay} at {actualDeparture}.",
+        "summary_unscheduled": "{flightNumber} from {origin} to {destination} is a flight operated by {airline} on {date}.",
+        "summary_unscheduled_unknown_airline": "{flightNumber} from {origin} to {destination} is a flight on {date}.",
+        "departed_unscheduled": "It departed at {actualDeparture}.",
+        "summary_diverted": "{flightNumber} from {origin} to {destination} is a flight operated by {airline} on {date} that is diverting to {divertedTo}. It has a scheduled departure time of {scheduledDeparture}, and a scheduled arrival time of {scheduledArrival}.",
+        "summary_diverted_unknown_airline": "{flightNumber} from {origin} to {destination} is a flight on {date} that is diverting to {divertedTo}. It has a scheduled departure time of {scheduledDeparture}, and a scheduled arrival time of {scheduledArrival}.",
+        "summary_diverted_unscheduled": "{flightNumber} from {origin} to {destination} is a flight operated by {airline} on {date} that is diverting to {divertedTo}.",
+        "summary_diverted_unscheduled_unknown_airline": "{flightNumber} from {origin} to {destination} is a flight on {date} that is diverting to {divertedTo}."
+      },
+      "flown": {
+        "summary": "{flightNumber} from {origin} to {destination} was a flight flown by {airline} on {date} with a scheduled departure time of {scheduledDeparture}, and a scheduled arrival time of {scheduledArrival}.",
+        "summary_unknown_airline": "{flightNumber} from {origin} to {destination} was a flight on {date} with a scheduled departure time of {scheduledDeparture}, and a scheduled arrival time of {scheduledArrival}.",
+        "times": "It departed {departureDelay} at {actualDeparture}, and landed {arrivalDelay} at {actualArrival}.",
+        "times_unknown_departure": "It landed {arrivalDelay} at {actualArrival}.",
+        "summary_unscheduled": "{flightNumber} from {origin} to {destination} was a flight flown by {airline} on {date}.",
+        "summary_unscheduled_unknown_airline": "{flightNumber} from {origin} to {destination} was a flight on {date}.",
+        "times_unscheduled": "It departed at {actualDeparture} and landed at {actualArrival}.",
+        "times_unknown_departure_unscheduled": "It landed at {actualArrival}.",
+        "summary_diverted": "{flightNumber} from {origin} to {destination} was a flight flown by {airline} on {date} that diverted to {divertedTo}. It had a scheduled departure time of {scheduledDeparture}, and a scheduled arrival time of {scheduledArrival}.",
+        "summary_diverted_unknown_airline": "{flightNumber} from {origin} to {destination} was a flight on {date} that diverted to {divertedTo}. It had a scheduled departure time of {scheduledDeparture}, and a scheduled arrival time of {scheduledArrival}.",
+        "summary_diverted_unscheduled": "{flightNumber} from {origin} to {destination} was a flight flown by {airline} on {date} that diverted to {divertedTo}.",
+        "summary_diverted_unscheduled_unknown_airline": "{flightNumber} from {origin} to {destination} was a flight on {date} that diverted to {divertedTo}.",
+        "times_diverted": "It departed {departureDelay} at {actualDeparture}, and landed {flightTime} after takeoff at {actualArrival}.",
+        "times_diverted_unscheduled": "It departed at {actualDeparture}, and landed {flightTime} after takeoff at {actualArrival}."
+      },
+      "delay": {
+        "late": "{count} minute late | {count} minutes late",
+        "early": "{count} minute early | {count} minutes early",
+        "on_time": "on time"
+      },
+      "number": {
+        "title": "About {flightNumber}",
+        "summary": "{flightNumber} is a flight operated by {airline}.",
+        "summary_unknown_airline": "No operator is on record for {flightNumber}.",
+        "route": "In the last seven days, it was flown from {origin} to {destination}.",
+        "route_average": "In the last seven days, it was flown from {origin} to {destination} with an average flight time of {averageFlightTime}, typically arriving {averageArrivalDelay} late.",
+        "route_average_early": "In the last seven days, it was flown from {origin} to {destination} with an average flight time of {averageFlightTime}, typically arriving {averageArrivalDelay} early.",
+        "route_average_on_time": "In the last seven days, it was flown from {origin} to {destination} with an average flight time of {averageFlightTime}, typically arriving on time.",
+        "route_average_unknown_delay": "In the last seven days, it was flown from {origin} to {destination} with an average flight time of {averageFlightTime}.",
+        "routes": "In the last seven days, it was flown {routes}.",
+        "routes_item": "from {origin} to {destination}",
+        "routes_item_average": "from {origin} to {destination} with an average flight time of {averageFlightTime}",
+        "routes_separator": ", ",
+        "routes_separator_last": ", and "
+      },
+      "callsign": {
+        "title": "About {callsign}",
+        "summary": "{callsign} is a call sign used by the {aircraft} with registration / tail number {registration} on {date}.",
+        "summary_unknown_registration": "{callsign} is a call sign used by the {aircraft} on {date}.",
+        "summary_unknown_aircraft": "{callsign} is a call sign used by the aircraft with registration / tail number {registration} on {date}.",
+        "summary_plain": "{callsign} is a call sign tracked by Flightradar24 on {date}."
+      },
+      "route": {
+        "average": "The route has an average flight time of {averageFlightTime}, with flights typically arriving {averageArrivalDelay} late.",
+        "average_early": "The route has an average flight time of {averageFlightTime}, with flights typically arriving {averageArrivalDelay} early.",
+        "average_on_time": "The route has an average flight time of {averageFlightTime}, with flights typically arriving on time.",
+        "average_unknown_delay": "The route has an average flight time of {averageFlightTime}.",
+        "minutes": "{count} minute | {count} minutes",
+        "distance": "The great‑circle distance is {greatCircleDistance}.",
+        "distance_flown": "The great‑circle distance is {greatCircleDistance}, while the actual flown distance for this leg was {flownDistance}."
+      }
+    },
+    "history": {
+      "title": "Flight history",
+      "schedule_not_live": "Flight is not yet live",
+      "col_date": "Date",
+      "col_from": "From",
+      "col_to": "To",
+      "col_aircraft": "Aircraft",
+      "col_flight": "Flight",
+      "col_flight_time": "Flight time",
+      "col_std": "STD",
+      "col_atd": "ATD",
+      "col_sta": "STA",
+      "col_status": "Status",
+      "play": "Play",
+      "live_link": "Follow the flight on {date} live on the map",
+      "share_link": "Copy link to the flight on {date}",
+      "share": "Share",
+      "expand_flight": "Show details of the flight on {date}",
+      "collapse_flight": "Hide details of the flight on {date}",
+      "expand_flight_number": "Show details of {flight} on {date}",
+      "collapse_flight_number": "Hide details of {flight} on {date}",
+      "download": {
+        "label": "Download the flight on {date}",
+        "item": "Download {format}",
+        "locked": "Available with a Silver, Gold or Business plan",
+        "limit_title": "Download limit reached",
+        "limit_body": "You will be able to download files again on {date} (UTC).",
+        "unavailable_title": "No track to download",
+        "unavailable_body": "There is no recorded track for this flight. Tracks go back as far as your subscription's playback history.",
+        "error_title": "Cannot download file",
+        "error_body": "We cannot check your download limit right now. Please try again later."
+      },
+      "status_estimated": "Estimated {time}",
+      "status_estimated_departure": "Estimated dep. {time}",
+      "status_estimated_short": "Est. {time}",
+      "status_estimated_departure_short": "Est. dep. {time}",
+      "earlier_flights": "Earlier flights",
+      "later_flights": "Later flights",
+      "no_flights": "No flights found for this flight number.",
+      "not_available": "Not available",
+      "loading": "Loading flights",
+      "locked_promo": {
+        "free": "To get more than 7 days of flight history, please upgrade to a Silver (90 days), Gold (365 days) or Business (3 years) plan.",
+        "silver": "To get more than 90 days of flight history, please upgrade to a Gold (365 days) or Business (3 years) plan.",
+        "gold": "To get more than 365 days of flight history, please upgrade to a Business (3 years) plan.",
+        "max": "You have reached the maximum limit of flight history."
+      },
+      "upsell_cta": "7-day free trial {'|'} Learn more"
+    },
+    "meta": {
+      "title": "{airline} {flightNumber} flight tracking and history",
+      "title_unknown_airline": "{flightNumber} flight tracking and history",
+      "description": "Live flight status for {airline} flight {flightNumber}. Track flight {flightNumber} in real-time and view scheduled and past flights.",
+      "description_unknown_airline": "Live flight status for flight {flightNumber}. Track flight {flightNumber} in real-time and view scheduled and past flights.",
+      "callsign_title": "Flight history for call sign {callsign}",
+      "callsign_description": "{callsign} - Live flight status, past flights, flight arrival and departure times, flight tracks and playback, flight route and airport"
+    },
+    "share": {
+      "title_scheduled": "I'm flying to {city}. Track my flight on Flightradar24",
+      "title_scheduled_no_city": "Track my flight on Flightradar24",
+      "title_landed": "I've landed in {city}! See how I got here on Flightradar24",
+      "title_landed_no_city": "See how I got here on Flightradar24",
+      "title_airborne": "I'm in the air! Follow my flight live on Flightradar24",
+      "title_other": "Track this flight on Flightradar24",
+      "description_scheduled": "I'm flying on flight{details}. Track my flight live on Flightradar24.",
+      "description_landed": "I was on flight{details}. Click the map to watch playback of the flight on Flightradar24.",
+      "description_airborne": "I'm on board flight{details}. Click the map to track my flight in real-time on Flightradar24.",
+      "description_canceled": "Flight{details} was canceled. Track flights on Flightradar24.",
+      "description_unknown": "View flight{details} on Flightradar24.",
+      "description_no_info": "Track this flight on Flightradar24.",
+      "route_from": "from {city}",
+      "route_to": "to {city}"
+    },
+    "breadcrumb": "Flights",
+    "index": {
+      "title": "Search for flights",
+      "meta": {
+        "title": "Search for Flights",
+        "description": "Search flight data by flight number, origin or destination airport and see live and historic flight data playback."
+      },
+      "by_route": "Find by route",
+      "by_flight_number": "Find by flight number",
+      "flight_number_placeholder": "Flight number or call sign",
+      "flight_number_label": "Search for a flight number",
+      "results_title": "Flights from {from} to {to}",
+      "results_window": "Last {days} days",
+      "col_time": "Time",
+      "col_flight_number": "Flight number",
+      "col_link": "Flight details",
+      "no_flights": "No flights found in the last {days} days."
+    },
+    "playback_index": {
+      "title": "Search for flights to play",
+      "meta": {
+        "title": "Flight Playback",
+        "description": "Search by flight number or call sign and play back any flight that has landed."
+      },
+      "breadcrumb": "Playback",
+      "placeholder": "Flight number or call sign",
+      "search_label": "Search for a flight to play",
+      "results_title": "Flight history for {identifier}",
+      "results_window": "Last {days} days",
+      "results_window_years": "Last {years} years",
+      "no_flights": "No flights to play for {identifier} in the last {days} days.",
+      "no_flights_years": "No flights to play for {identifier} in the last {years} years.",
+      "kind_flight": "Flight number",
+      "kind_callsign": "Call sign"
+    },
+    "callsign_index": {
+      "title": "Search for call signs",
+      "meta": {
+        "title": "Search for Call Signs",
+        "description": "Search by call sign and see the history of every flight flown under it."
+      },
+      "breadcrumb": "Call signs",
+      "placeholder": "Call sign",
+      "search_label": "Search for a call sign",
+      "no_results": "No call signs found"
+    },
+    "facts": {
+      "title": "Facts",
+      "flight_number": "Flight number (IATA)",
+      "callsign": "Call sign (ICAO)",
+      "aircraft": "Aircraft",
+      "type_code": "Type code",
+      "registration": "Registration / Tail number",
+      "serial_number": "Serial number (MSN)",
+      "flight_time": "Flight time",
+      "average_flight_time": "Avg. flight time",
+      "flight_distance": "Flight distance",
+      "great_circle_distance": "Great circle distance"
+    },
+    "related": {
+      "title": "Related flights",
+      "previous": "Previous",
+      "next": "Next",
+      "same_flight_number": "Same flight number",
+      "same_callsign": "Same call sign",
+      "same_aircraft": "Same aircraft",
+      "none": "No other flights",
+      "locked": "Available with a Silver, Gold or Business plan",
+      "locked_promo_title": "Flight history",
+      "locked_promo_description": "See earlier flights under the same flight number, call sign and aircraft, and how each one went. How far back you're able to go depends on your subscription level."
+    },
+    "live": {
+      "title": "Live flight",
+      "show_on_map": "Show on map",
+      "on_time": "On time",
+      "delayed": "Delayed {duration}",
+      "diverting": "Diverting to {airport}",
+      "unscheduled": "Unscheduled flight",
+      "unscheduled_for": "Unscheduled flight · {duration}",
+      "unknown_airport": "N/A",
+      "departure": "Departure",
+      "arrival": "Arrival",
+      "scheduled_departure": "Scheduled departure",
+      "estimated_departure": "Estimated departure",
+      "departed": "Departed",
+      "scheduled_arrival": "Scheduled arrival",
+      "estimated_arrival": "Estimated arrival",
+      "landed": "Landed",
+      "short": {
+        "scheduled_departure": "Scheduled",
+        "estimated_departure": "Estimated",
+        "departed": "Departed",
+        "scheduled_arrival": "Scheduled",
+        "estimated_arrival": "Est. arrival",
+        "landed": "Landed"
+      },
+      "scheduled_time": "Scheduled {time}",
+      "terminal": "Terminal",
+      "gate": "Gate",
+      "runway": "Runway",
+      "not_available": "Not available",
+      "locked_runway": "Runway — available on a Business plan",
+      "runway_promo_description": "Access runway information for takeoffs and landings."
+    }
+  },
+  "data_disruptions": {
+    "breadcrumb": "Disruptions",
+    "copied_link": "Link copied",
+    "index": {
+      "title": "Disruptions",
+      "description": "Live flight cancellations and delays by airport, airline and country around the world.",
+      "cards": {
+        "airports": {
+          "title": "Airport disruptions",
+          "description": "Live cancellations and delays at major airports around the world."
+        },
+        "airlines": {
+          "title": "Airline disruptions",
+          "description": "Live cancellations and delays for major airlines around the world."
+        },
+        "countries": {
+          "title": "Country disruptions",
+          "description": "Live cancellations and delays for all countries around the world."
+        }
+      }
+    },
+    "pages": {
+      "airports": {
+        "title": "Airport Disruptions",
+        "description": "Cancellations and delays in the last 2 hours at major airports.",
+        "period_descriptions": {
+          "live": "Cancellations and delays in the last 2 hours at major airports.",
+          "yesterday": "Cancellations and delays yesterday at all airports.",
+          "today": "Cancellations and delays today at all airports.",
+          "tomorrow": "Cancellations and delays tomorrow at all airports."
+        }
+      },
+      "airlines": {
+        "title": "Airline Disruptions",
+        "description": "See cancellations and delays today for major airlines.",
+        "filtered_description": "See cancellations and delays {period} {scope}.",
+        "all_regions": "for major airlines",
+        "in_region": "for flights from {region}"
+      },
+      "countries": {
+        "title": "Country Disruptions",
+        "description": "See cancellations and delays today in all countries.",
+        "filtered_description": "See cancellations and delays {period} in {region}.",
+        "all_regions": "all countries"
+      }
+    },
+    "period_phrases": {
+      "yesterday": "yesterday",
+      "today": "today",
+      "tomorrow": "tomorrow"
+    },
+    "controls": {
+      "region": "Region",
+      "continents": "Continents",
+      "countries": "Countries",
+      "all_countries": "All countries",
+      "search_country": "Find country",
+      "search_airline": "Airline name or code",
+      "search_airport": "Airport, city or code",
+      "direction": "Direction",
+      "period": "Period",
+      "show_all": "Show all"
+    },
+    "periods": {
+      "yesterday": "Yesterday",
+      "today": "Today",
+      "live": "Live",
+      "tomorrow": "Tomorrow"
+    },
+    "directions": {
+      "both": "Flights",
+      "arrivals": "Arrivals",
+      "departures": "Departures"
+    },
+    "regions": {
+      "worldwide": "Worldwide",
+      "europe": "Europe",
+      "north-america": "North America",
+      "asia": "Asia",
+      "south-america": "South America",
+      "africa": "Africa",
+      "oceania": "Oceania"
+    },
+    "table": {
+      "caption_countries": "Countries ranked by canceled and delayed departures",
+      "caption_airports_live": "Airports ranked by disruption index",
+      "caption_airports": "Airports ranked by canceled and delayed flights",
+      "caption_airlines": "Airlines ranked by canceled and delayed departures",
+      "country": "Country",
+      "airport": "Airport",
+      "airline": "Airline",
+      "index": "Disruption index",
+      "index_short": "Index",
+      "trend_up": "Rising",
+      "trend_down": "Falling",
+      "flights": "Flights",
+      "canceled": "Canceled",
+      "delayed": "Delayed",
+      "canceled_count": "Canceled flights",
+      "canceled_percent": "Share of flights canceled",
+      "delayed_count": "Delayed flights",
+      "delayed_percent": "Share of flights delayed",
+      "average_delay": "Average delay",
+      "average_delay_short": "Avg.",
+      "average_delay_card": "Avg. delay",
+      "sorted_by": "Sorted by:",
+      "sort_options": {
+        "rank": "Ranking",
+        "name": "Name",
+        "index": "Disruption index",
+        "canceled": "Canceled flights",
+        "canceled_percent": "Canceled percent",
+        "delayed": "Delayed flights",
+        "delayed_percent": "Delayed percent",
+        "average_delay": "Average delay",
+        "total": "Total flights"
+      },
+      "total": "Total",
+      "total_count": "Total flights",
+      "minutes": "{minutes} min",
+      "rank": "Rank",
+      "bar_label": "{total} flight: {canceled} canceled, {delayed} delayed | {total} flights: {canceled} canceled, {delayed} delayed"
+    },
+    "bar_tooltip": {
+      "canceled": "Canceled",
+      "delayed": "Delayed",
+      "total": "Total",
+      "percent": "({percent}%)"
+    },
+    "about": {
+      "title": "About the data",
+      "description": "The Flightradar24 Disruption Index is a value between 0 and 5 that includes the number of delayed flights, the average delay, and the number of canceled flights. We calculate it for the {count} busiest airports in the world. The higher the value, the higher the number of cancelations and/or delays.",
+      "bands": {
+        "good": "Good traffic flow.",
+        "minor": "Minor problems with some delays or few cancellations.",
+        "major": "Major problems with long delays and several canceled flights."
+      }
+    },
+    "map": {
+      "label": "Map of disrupted airports",
+      "zoom_in": "Zoom in",
+      "zoom_out": "Zoom out",
+      "weather": "Weather",
+      "fullscreen": "Show map in full screen",
+      "exit_fullscreen": "Exit full screen"
+    },
+    "empty": {
+      "search_title": "No results",
+      "search_description": "Try another search.",
+      "live_title": "No live statistics",
+      "live_country": "This country has no airports with live disruption statistics. Select “Today” to see disruptions for the entire day.",
+      "live_region": "This region has no airports with live disruption statistics. Select “Today” to see disruptions for the entire day.",
+      "kinds": {
+        "both": "flights",
+        "arrivals": "arrivals",
+        "departures": "departures"
+      },
+      "in_region": "in {region}",
+      "worldwide": "worldwide",
+      "titles": {
+        "today": "No {kind} today",
+        "yesterday": "No {kind} yesterday",
+        "tomorrow": "No {kind} tomorrow"
+      },
+      "descriptions": {
+        "today": "There are no {kind} {place} today.",
+        "yesterday": "There were no {kind} {place} yesterday.",
+        "tomorrow": "There are no scheduled {kind} {place} tomorrow."
+      }
+    },
+    "links": {
+      "heading": "More statistics",
+      "airports": {
+        "title": "Airport disruptions",
+        "description": "Live cancellations and delays at major airports around the world."
+      },
+      "airlines": {
+        "title": "Airline disruptions",
+        "description": "Cancellations and delays for major airlines around the world."
+      },
+      "countries": {
+        "title": "Country disruptions",
+        "description": "Cancellations and delays for all countries around the world."
+      }
+    }
+  },
+  "data_pinned": {
+    "title": "Pinned flights",
+    "meta_title": "Pinned interesting flights - Real-time flight tracker",
+    "meta_description": "View historical flight tracking and ADS-B data for in-flight emergencies, incidents, failures and other interesting flights.",
+    "heading": "Flight {number}",
+    "heading_airline": "{airline} flight {number}",
+    "route": "From {origin} to {destination}",
+    "route_registration": "From {origin} to {destination} on {registration}",
+    "view_more": "View more"
+  },
+  "data_statistics": {
+    "title": "Flight tracking statistics",
+    "meta_title": "Flight tracking statistics - Real-time flight tracker",
+    "meta_description": "View ADS-B and flight tracking statistics at Flightradar24, including the number of daily flights and aircraft that we track.",
+    "breadcrumb": "Statistics",
+    "total_title": "Total number of flights tracked by Flightradar24, per day (UTC time)",
+    "commercial_title": "Number of commercial flights tracked by Flightradar24, per day (UTC time)",
+    "flights_series": "{year} Number of flights",
+    "average_series": "{year} 7-day moving average",
+    "y_axis_title": "Number of flights",
+    "tips_title": "Tips",
+    "tip_zoom": "Click and drag plot area to zoom in",
+    "tip_legend": "By clicking legend under each chart you can toggle graph for better visibility",
+    "tip_export": "Click the hamburger menu to download graph as image or CSV",
+    "commercial_flights": "Commercial flights",
+    "commercial_flights_definition": "Commercial passenger flights + cargo flights + charter flights + some business jet flights.",
+    "total_flights": "Total flights",
+    "total_flights_definition": "Commercial flights above + rest of business jet flights + private flights + gliders + most helicopter flights + most ambulance flights + government flights + some military flights + drones",
+    "covid_analysis": "See analysis of how COVID-19 has affected aviation on the Flightradar24 blog",
+    "data_services": "Learn what Flightradar24 flight tracking data can do for your business. Contact our commercial services team"
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "airport": {
+    "title": "机场",
+    "center_map_on_airport": "将地图居中至该机场",
+    "weather_not_available": "暂无天气信息",
+    "results": {
+      "found_n": "未找到机场 | 找到 1 个机场 | 找到 {n} 个机场"
+    },
+    "bookmarks": {
+      "add_airport": "将 {airport} 机场添加到收藏夹",
+      "remove_airport": "将 {airport} 机场从收藏夹移除"
+    },
+    "actions": {
+      "arrivals": "进港动态",
+      "departures": "出港动态",
+      "on_ground": "地面停场飞机",
+      "more": "更多",
+      "find_arriving_flight": "查找进港航班",
+      "find_departing_flight": "查找出港航班",
+      "add_bookmark": "将 {airport} 机场添加到收藏夹",
+      "remove_bookmark": "将 {airport} 机场从收藏夹移除",
+      "on_map": "在地图上显示"
+    },
+    "tabs": {
+      "general": "概览",
+      "arrivals": "进港",
+      "departures": "出港",
+      "on_ground": "地面",
+      "more": "更多"
+    },
+    "header": {
+      "elev_short": "标高 {elevation}"
+    },
+    "info": {
+      "terminal": "航站楼",
+      "gate": "登机口",
+      "baggage": "行李转盘"
+    },
+    "weather": {
+      "conditions": "天气状况",
+      "temperature": "气温",
+      "wind": "风向风速",
+      "cloudy": "多云",
+      "clear": "晴",
+      "calm": "静风",
+      "variable": "风向不定",
+      "sky_condition": {
+        "clear": "晴",
+        "cloudy": "多云",
+        "drizzle": "毛毛雨",
+        "fog": "雾",
+        "overcast": "阴",
+        "rain": "雨",
+        "snow": "雪",
+        "thunderstorm": "雷暴",
+        "unknown": "未知"
+      }
+    },
+    "general": {
+      "more_weather_metar_title": "更多天气与 METAR",
+      "scheduled_flights": "未来 7 天计划航班",
+      "flights": "航班",
+      "departures": "出港",
+      "departures_tooltip": "未来 7 天的计划航班总数。",
+      "busiest_route": "最繁忙航线",
+      "busiest_route_tooltip": "未来 7 天计划航班数量最多的航线。",
+      "airports_served": "通航机场",
+      "airports_served_tooltip": "从该机场出发可通达的目的地总数。",
+      "countries_served": "通航国家",
+      "countries_served_tooltip": "从该机场出发可通达的国家或地区总数。",
+      "complete_schedule": "完整航班时刻表与航线图",
+      "runway_details_title": "跑道详情",
+      "runway": "跑道",
+      "length": "长度",
+      "length_units": "米/英尺",
+      "surface": "道面材质",
+      "do_you_work_at_airport": "您在机场工作吗？",
+      "help_improve_ground_coverage": "协助我们改善地面覆盖",
+      "frequent_fliers_title": "常旅客",
+      "air_pressure": "气压",
+      "hpa": "hPa",
+      "dew_point": "露点温度",
+      "humidity": "湿度",
+      "sunrise": "日出",
+      "sunset": "日落",
+      "latest_metar": "最新 METAR",
+      "earlier_metar": "更早的 METAR 报文",
+      "read_reviews": "查看评价",
+      "users_rated": "位用户已评分",
+      "frequent_fliers_desc": "以上是往返 {city}（{iata}）次数最多的 myFlightradar24 用户。共有 {totalTravelers} 位用户到访过该机场。",
+      "start_logging_flights": "开始记录您的航班",
+      "no_frequent_fliers": "该机场暂无常旅客记录。",
+      "flier_flights_to_from": "次往返"
+    },
+    "common": {
+      "arrival_information": "进港信息",
+      "departure_information": "出港信息",
+      "airline": "航空公司",
+      "aircraft": "飞机",
+      "landed": "已降落",
+      "load_earlier_flights": "更早的航班",
+      "load_later_flights": "更晚的航班",
+      "no_scheduled_flights": "暂无计划航班",
+      "view_full_day": "查看全天"
+    },
+    "arrivals": {
+      "ambiguous": "* 进港机场当前时间已超过预计到达时间，但我们尚无法确认该航班是否已降落。这可能意味着航班延误，也可能表示进港信息暂不可用或尚未传送至我们的数据源。"
+    },
+    "departures": {
+      "ambiguous": "* 出港机场当前时间已超过预计出发时间，但该航班尚未起飞。这可能意味着航班延误或取消，也可能表示出港信息暂不可用或尚未传送至我们的数据源。"
+    },
+    "ground": {
+      "disclaimer": "免责声明：飞机将保留在列表中，直到我们确认其已从该机场起飞。请注意，数据可能存在误差。",
+      "landed_as": "进港航班号",
+      "no_aircraft_found": "未找到飞机"
+    },
+    "runway_type": {
+      "ASGR": "沥青/草皮",
+      "ASPH": "沥青",
+      "BITU": "沥青质",
+      "BRCK": "砖石",
+      "CLAY": "黏土",
+      "COAS": "混凝土/沥青",
+      "COGS": "混凝土/草皮",
+      "CONC": "混凝土",
+      "CORL": "珊瑚礁",
+      "DIRT": "土质",
+      "GRAS": "草皮",
+      "GRVL": "碎石",
+      "ICE": "冰面",
+      "LATE": "红土",
+      "MACA": "碎石路",
+      "MATS": "着陆钢板/道垫",
+      "META": "金属",
+      "MIX": "非沥青混合料",
+      "OTHR": "其他",
+      "PAVD": "硬化道面",
+      "PSP": "穿孔钢板 (PSP)",
+      "SAND": "沙地",
+      "SELD": "封层道面",
+      "SILT": "淤泥",
+      "SNOW": "雪地",
+      "SOIL": "泥土",
+      "STON": "石块",
+      "TARM": "柏油碎石",
+      "TRTD": "经处理道面",
+      "TURF": "草地",
+      "UNKN": "未知",
+      "UNPV": "非硬化道面",
+      "WATE": "水面"
+    }
+  },
+  "airport_panel": {
+    "graph": "图表",
+    "no_data_found": "暂无数据。",
+    "sections": {
+      "header": {
+        "timezone_local": "LT",
+        "timezone_utc_full": "协调世界时",
+        "timezone_local_full": "机场当地时间（{offset}）"
+      },
+      "weather": {
+        "title": "更多天气与 METAR",
+        "data": {
+          "conditions": "天气状况",
+          "temperature": "气温",
+          "wind": "风向风速",
+          "air_pressure": "气压",
+          "dew_point": "露点温度",
+          "humidity": "湿度",
+          "latest_metar": "最新 METAR"
+        },
+        "metar_description": "METAR 是机场用于向飞行员报告气象信息的标准格式。",
+        "earlier_metar": "更早的 METAR 报文"
+      },
+      "disruptions": {
+        "title": "延误异常"
+      },
+      "events": {
+        "title": "最新动态",
+        "title_tooltip": "查看各机场的历史起降数据，包括航空公司、呼号、航班号、机型和飞行时长，以及所选机场的最新降落和起飞动态。可回溯的时间范围取决于您的订阅等级。",
+        "landed": "降落",
+        "takeoff": "起飞",
+        "earlier": {
+          "landed": "更早的降落",
+          "takeoff": "更早的起飞"
+        },
+        "more": {
+          "landed": "更多降落",
+          "takeoff": "更多起飞"
+        },
+        "no_recent": {
+          "landed": "暂无近期降落动态。",
+          "takeoff": "暂无近期起飞动态。"
+        }
+      },
+      "statistics": {
+        "title": "机场统计",
+        "last_7_days": "近 7 天",
+        "data": {
+          "airports_served": "通航机场",
+          "airports_served_tooltip": "从该机场出发可通达的目的地总数。",
+          "countries_served": "通航国家",
+          "countries_served_tooltip": "从该机场出发可通达的国家或地区总数。",
+          "busiest_routes": "最繁忙航线",
+          "busiest_routes_tooltip": "近 7 天计划航班数量最多的航线。",
+          "n_flights": "{count} 架次",
+          "complete_schedule_and_route_map": "完整航班时刻表与航线图"
+        },
+        "airport_movements": {
+          "title": "机场起降架次",
+          "total": "总计",
+          "takeoffs": "起飞",
+          "landings": "降落"
+        },
+        "movements_per_day": {
+          "title": "每日起降架次",
+          "date": "日期",
+          "total": "总计",
+          "takeoffs": "起飞",
+          "landings": "降落"
+        },
+        "runway_usage": {
+          "title": "跑道使用情况",
+          "runway": "跑道",
+          "total": "总计",
+          "takeoffs": "起飞",
+          "landings": "降落",
+          "description": "仅当在机场上空低空接收到应答机信号时，才会生成跑道使用统计数据。如果应答机信号较弱或不佳，跑道数据可能会缺失、有误或显示为 N/A。"
+        }
+      },
+      "runways": {
+        "title": "机场与跑道详情",
+        "airport_facts": "机场概况",
+        "data": {
+          "airport_name": "机场名称",
+          "iata_code": "IATA 代码",
+          "icao_code": "ICAO 代码",
+          "faa_lid_code": "FAA LID 代码",
+          "state": "州/省",
+          "timezone": "时区",
+          "airport_elevation": "机场标高",
+          "sunrise": "日出",
+          "sunset": "日落"
+        },
+        "airport_satellite_photo": "机场卫星影像",
+        "runway_details": "跑道详情",
+        "details": {
+          "runway": "跑道",
+          "length": "长度（米/英尺）",
+          "surface": "道面材质"
+        }
+      },
+      "travelers": {
+        "title": "旅客"
+      }
+    },
+    "schedules": {
+      "no_flights_found": "未找到航班",
+      "details": {
+        "arrival_information": "进港信息",
+        "departure_information": "出港信息",
+        "arrivals_ambiguous": "进港机场当前时间已超过预计到达时间，但我们尚无法确认该航班是否已降落。这可能意味着航班延误，也可能表示进港信息暂不可用或尚未传送至我们的数据源。",
+        "departures_ambiguous": "出港机场当前时间已超过预计出发时间，但该航班尚未起飞。这可能意味着航班延误或取消，也可能表示出港信息暂不可用或尚未传送至我们的数据源。",
+        "scheduled_departure": "计划起飞",
+        "actual_departure": "实际起飞",
+        "scheduled_arrival": "计划到达",
+        "status": "状态",
+        "flight_time": "飞行时长",
+        "equipment": "机型",
+        "callsign": "呼号",
+        "flight": "航班",
+        "airline": "航空公司",
+        "aircraft": "飞机",
+        "category": "类别",
+        "departure_runway": "起飞跑道",
+        "arrival_runway": "降落跑道",
+        "terminal": "航站楼",
+        "gate": "登机口",
+        "baggage_belt": "行李转盘",
+        "checkin": "值机柜台"
+      },
+      "errors": {
+        "cannot_load_data": "出错了，无法加载数据，请重试。"
+      },
+      "onground": {
+        "airline": "航空公司",
+        "aircraft": "飞机",
+        "landed": "已降落",
+        "landed_as": "进港航班号 {flight}",
+        "load_more": "加载更多",
+        "disclaimer": "免责声明：飞机将保留在列表中，直到我们确认其已从该机场起飞。请注意，数据可能存在误差。"
+      }
+    },
+    "promos": {
+      "common": {
+        "cta_trial": "7 天免费试用 {'|'} 了解更多",
+        "cta_upgrade": "升级 {'|'} 了解更多"
+      },
+      "departures": {
+        "guest": "如需查看超过 12 小时的出港动态，请注册免费账户（24 小时），或升级至银卡（36 小时）、金卡（48 小时）或商业版（72 小时）方案。",
+        "basic": "如需查看超过 24 小时的出港动态，请升级至银卡（36 小时）、金卡（48 小时）或商业版（72 小时）方案。",
+        "silver": "如需查看超过 36 小时的出港动态，请升级至金卡（48 小时）或商业版（72 小时）方案。",
+        "gold": "如需查看超过 48 小时的出港动态，请升级至商业版（72 小时）方案。",
+        "limit": "已达到出港动态的最大查询时长。"
+      },
+      "arrivals": {
+        "guest": "如需查看超过 12 小时的进港动态，请注册免费账户（24 小时），或升级至银卡（36 小时）、金卡（48 小时）或商业版（72 小时）方案。",
+        "basic": "如需查看超过 24 小时的进港动态，请升级至银卡（36 小时）、金卡（48 小时）或商业版（72 小时）方案。",
+        "silver": "如需查看超过 36 小时的进港动态，请升级至金卡（48 小时）或商业版（72 小时）方案。",
+        "gold": "如需查看超过 48 小时的进港动态，请升级至商业版（72 小时）方案。",
+        "limit": "已达到进港动态的最大查询时长。"
+      },
+      "onground": {
+        "guest": "如需查看超过 1 小时的地面停场飞机历史记录，请注册免费账户（2 小时），或升级至银卡（7 天）、金卡（30 天）或商业版（90 天）方案。",
+        "basic": "如需查看超过 2 小时的地面停场飞机历史记录，请升级至银卡（7 天）、金卡（30 天）或商业版（90 天）方案。",
+        "silver": "如需查看超过 7 天的地面停场飞机历史记录，请升级至金卡（30 天）或商业版（90 天）方案。",
+        "gold": "如需查看超过 30 天的地面停场飞机历史记录，请升级至商业版（90 天）方案。",
+        "limit": "已达到地面停场飞机历史记录的最大查询时长。"
+      },
+      "latest_events": {
+        "description": "查看所选机场的最新降落和起飞动态。",
+        "subscription_requirements": "银卡（90 天）、金卡（365 天）或商业版（3 年）方案可使用最新动态功能。"
+      },
+      "movements_per_day": {
+        "description": "查看所选机场近 7 天的每日起降动态。",
+        "subscription_requirements": "金卡或商业版方案可使用每日起降架次功能。"
+      },
+      "runway_usage": {
+        "description": "查看所选机场近 7 天按跑道统计的起降总数。",
+        "subscription_requirements": "金卡或商业版方案可使用跑道使用情况功能。"
+      },
+      "runway_details": {
+        "description": "查看机场及其跑道的详细信息。",
+        "subscription_requirements": "银卡、金卡或商业版方案可使用机场与跑道详情功能。"
+      }
+    },
+    "alerts": {
+      "most_disrupted": "延误异常最严重机场第 {rank} 名"
+    },
+    "media": {
+      "live_now": "正在直播",
+      "dock_video": "停靠机场视频",
+      "open_pip": "在悬浮播放器中打开视频",
+      "video_title_fallback": "机场视频"
+    },
+    "share": {
+      "x_text": "Flightradar24.com 上的 {code}",
+      "x_hashtags": "flightradar24",
+      "email_subject": "Flightradar24 上的 {code}",
+      "email_body": "{url}"
+    }
+  },
+  "airport_history": {
+    "title": "机场历史航班",
+    "airport": "机场",
+    "date": "日期",
+    "name_city_or_code": "机场名称、城市或代码",
+    "no_flights_found": "未找到航班。",
+    "button_label": "机场历史航班",
+    "details": {
+      "no_callsign": "N/A",
+      "airline": "航空公司",
+      "flight": "航班",
+      "equipment": "机型",
+      "callsign": "呼号",
+      "aircraft": "飞机",
+      "departure_runway": "起飞跑道",
+      "arrival_runway": "降落跑道",
+      "flight_time": "飞行时长",
+      "category": "类别"
+    },
+    "type": {
+      "arrivals": "降落",
+      "departures": "起飞"
+    },
+    "type_date": {
+      "landed": "降落 - {date}",
+      "takeoff": "起飞 - {date}"
+    },
+    "actions": {
+      "select": "选择"
+    },
+    "share": {
+      "x_text": "Flightradar24.com 上 {code} 在 {date} 的动态历史",
+      "x_hashtags": "flightradar24",
+      "email_subject": "Flightradar24 上 {code} 在 {date} 的动态历史",
+      "email_body": "{url}"
+    },
+    "popup": {
+      "title": {
+        "upgrade": "升级以查看分享的机场历史航班",
+        "invalid": "分享链接存在问题"
+      },
+      "message": {
+        "subscription": "{plans} 方案可使用机场历史航班功能。",
+        "upgrade": "如需查看超过 {time} 的机场历史航班，请升级至 {plans} 方案。",
+        "invalid": "请与发送者核实后重试。"
+      }
+    },
+    "calendar_limit": {
+      "message": "如需查看超过 {time} 的机场历史航班，请升级至 {plans} 方案。",
+      "upgrade_to": "升级至 {plan}",
+      "reached": "已达到机场历史航班的最大查询天数。"
+    },
+    "tooltips": {
+      "view_airport_history": "查看选定日期的机场进出港历史记录"
+    },
+    "latest_events": {
+      "title": "最新动态",
+      "type": {
+        "landed": "降落",
+        "takeoff": "起飞"
+      },
+      "more": {
+        "landed": "更多降落",
+        "takeoff": "更多起飞"
+      },
+      "earlier": {
+        "landed": "更早的降落",
+        "takeoff": "更早的起飞"
+      },
+      "see_latest": "查看所选机场的最新降落和起飞动态。",
+      "needs_subscription": "{plans} 方案可使用最新动态功能。",
+      "no_recent": {
+        "landed": "暂无近期降落动态",
+        "takeoff": "暂无近期起飞动态"
+      }
+    }
+  },
+  "airport_delay": {
+    "current_disruptions": "当前延误异常",
+    "average_delay": "平均延误",
+    "disruption_index": "延误异常指数",
+    "arrivals_board": "进港动态",
+    "departures_board": "出港动态",
+    "flight_disruptions": "航班延误异常（{day}）",
+    "flights_delayed": "延误航班",
+    "flights_canceled": "取消航班",
+    "disruption_tooltip": {
+      "desc": "该数值介于 0 至 5 之间，综合衡量延误航班数量、平均延误时长和取消航班数量。数值越高，取消或延误的航班越多。",
+      "trend_desc": "箭头表示当前延误异常指数的变化趋势。",
+      "availability_desc": "延误异常指数覆盖全球约 300 个最繁忙的机场。",
+      "good": "运行顺畅",
+      "good_range": "0 - 1.9",
+      "average": "轻微异常，存在部分延误或少量取消。",
+      "average_range": "2.0 - 3.4",
+      "bad": "严重异常，存在长时间延误及多班取消。",
+      "bad_range": "3.5 - 5"
+    },
+    "current": "当前",
+    "more_disruptions": "更多延误异常",
+    "days": {
+      "today": "今日",
+      "yesterday": "昨日",
+      "tomorrow": "明日"
+    },
+    "flight_type": {
+      "total": "总计",
+      "arrivals": "进港",
+      "departures": "出港"
+    }
+  },
+  "disruptions": {
+    "title": "机场延误异常地图",
+    "subtitle": "受影响最严重的机场",
+    "description": "查看 {continent} 机场延误异常地图，了解最新的延误与取消信息。",
+    "sort_by": "排序方式",
+    "continents": {
+      "worldwide": "全球",
+      "europe": "欧洲",
+      "asia": "亚洲",
+      "north_america": "北美洲",
+      "south_america": "南美洲",
+      "africa": "非洲",
+      "oceania": "大洋洲",
+      "antarctica": "南极洲"
+    },
+    "period": {
+      "live": "今日（实时）",
+      "today": "今日（累计）",
+      "yesterday": "昨日",
+      "tomorrow": "明日"
+    },
+    "type": {
+      "arrivals": "进港",
+      "departures": "出港"
+    },
+    "explainer": {
+      "about_the_data": "关于数据",
+      "value_between_0_and_5": "该数值介于 0 至 5 之间，综合衡量延误航班数量、平均延误时长和取消航班数量。数值越高，取消或延误的航班越多。",
+      "good_traffic_flow": "运行顺畅。",
+      "minor_problems": "轻微异常，存在部分延误或少量取消。",
+      "major_problems": "严重异常，存在长时间延误及多班取消。",
+      "arrows_desc": "箭头表示当前延误异常指数的变化趋势。",
+      "availability_desc": "延误异常指数覆盖全球约 300 个最繁忙的机场。"
+    },
+    "major_airports_experiencing": "主要机场面临",
+    "severe": "严重异常",
+    "medium": "轻微异常",
+    "minor": "运行顺畅",
+    "in": "位于",
+    "flight_disruptions": "航班延误异常",
+    "fr24_disruption_index": "Flightradar24 延误异常指数",
+    "disruption_index": "延误异常指数",
+    "disruption_index_desc": "该数值介于 0 至 5 之间，综合衡量延误航班数量、平均延误时长和取消航班数量。数值越高，取消或延误的航班越多。",
+    "rank": "排名",
+    "canceled_flights": "取消航班",
+    "delayed_flights": "延误航班",
+    "average_delay": "平均延误",
+    "airport_name": "名称",
+    "country": "国家/地区",
+    "view_airport_on_map": "在实时地图上查看该机场"
+  },
+  "gps_jamming": {
+    "title": "GPS 压制与信号干扰地图",
+    "description": "查看全球 GPS 压制与信号干扰地图，数据基于最新的飞机 GPS 精度数据，每 6 小时更新一次。",
+    "resolution": {
+      "title": "时间分辨率",
+      "hours": "{hours} 小时"
+    },
+    "picker": {
+      "date": "日期",
+      "time_utc": "时间（UTC）",
+      "title": "选择日期",
+      "show": "确认",
+      "upgrade_text": "如需查看超过 {time} 的回放历史，请升级至 {plans} 订阅方案。",
+      "upgrade_playback": "{value} 回放"
+    },
+    "date": "日期",
+    "page": {
+      "title": "GPS 干扰/压制地图",
+      "key": "图例",
+      "low_interference": "低干扰",
+      "high_interference": "高干扰",
+      "errors": {
+        "api": {
+          "message": "无法加载 GPS 干扰/压制数据。",
+          "will_retry": "将在 {time} 后重试。",
+          "retry": "立即重试。"
+        },
+        "missing": {
+          "message": "所选日期暂无可用数据。"
+        },
+        "too_old": {
+          "message": "您无权查看早于 {time} 的数据。"
+        },
+        "unauthorized": {
+          "message": "如需查看超过 {time} 的回放历史，请升级至 {plans} 订阅方案。"
+        },
+        "out_of_bounds": {
+          "message": "2023 年 11 月 15 日之前暂无 GPS 干扰/压制数据。"
+        }
+      },
+      "explainer": {
+        "about_the_data": "关于数据",
+        "items_left": [
+          "ADS-B 报文包含来自全球导航卫星系统（GNSS，如 GPS、Galileo、GLONASS、BeiDou 等）的位置信息。",
+          "我们无法直接测量 GNSS 干扰，但可以计算 ADS-B 报文中的导航完好性类别 (NIC)。",
+          "NIC 数值用于编码飞机所接收导航数据的质量与一致性。"
+        ],
+        "items_right": [
+          "单架飞机出现较低的 NIC 数值，可能仅表明该机设备故障或所处位置不利。但如果在同一时段内，多架临近飞机同时出现此情况，则表明可能存在干扰 GNSS 正常运行的无线电信号。"
+        ]
+      },
+      "from_to": "{from} - {to}"
+    },
+    "news": {
+      "title": "GPS 干扰/压制动态"
+    },
+    "faqs": [
+      {
+        "question": "为什么会出现 GPS 信号干扰？",
+        "answer": "GPS 信号干扰可能由多种因素引起，包括附近电子设备的电磁辐射、蓄意压制、大气条件和太阳活动。来自无线电设备、手机或电力线等干扰源的电磁干扰会扰乱 GPS 信号，导致定位不准或连接中断。蓄意压制常被恶意使用，或由有关部门在敏感区域实施，其发射的信号会压制正常 GPS 信号。电离层扰动等大气条件会在信号穿过地球大气层时使其发生畸变。太阳活动（尤其是太阳耀斑）也会产生带电粒子，干扰卫星与接收机之间的通信，从而影响 GPS 信号。"
+      },
+      {
+        "question": "GPS 干扰/压制与 GPS 信号干扰有什么区别？",
+        "answer": "GPS 压制是指蓄意发射信号以破坏或阻断合法的 GPS 信号。相比之下，GPS 信号干扰通常是指由电磁辐射、大气条件或太阳活动等多种因素引起的非蓄意中断。与压制不同，信号干扰是无意发生的，同样会导致 GPS 信号接收不准或中断。这两种现象都会影响 GPS 的可靠性与可用性，二者的核心区别在于意图与来源。"
+      },
+      {
+        "question": "这些数据的来源是什么？",
+        "answer": "GPS 信号干扰数据源于我们通过 ADS-B 协议接收到的导航完好性类别 (NIC) 数值。如果某一区域内有大量航班报告较低的 NIC 数值，我们便会将该区域标记为受影响区域。"
+      },
+      {
+        "question": "这些数据多久更新一次？",
+        "answer": "我们会在每次 ADS-B 更新时接收 NIC 数值，本页面上的数据每 6 小时更新一次。"
+      },
+      {
+        "question": "GPS 压制的原理是什么？",
+        "answer": "GPS 压制通过在与 GPS 卫星相同的频率上发射射频信号来发挥作用。这些信号会压制或干扰 GPS 接收机收到的合法 GPS 信号，使其无法准确计算位置、速度或时间。"
+      },
+      {
+        "question": "GPS 信号干扰会对飞机造成什么影响？",
+        "answer": "GPS 信号干扰可能损害飞机的导航与通信系统，带来安全风险，从而对飞机产生重大影响。飞机高度依赖 GPS 进行精确定位、航路引导和态势感知。信号干扰可能扰乱 GPS 信号，导致导航误差、高度读数错误或定位精度下降。这可能引发偏航、复飞甚至潜在碰撞风险，尤其是在起飞、降落或低能见度仪表进近等关键飞行阶段。尽管飞机配备了冗余系统，飞行员也接受过应对 GPS 中断的训练，但 GPS 信号干扰仍是一个日益严峻的问题。"
+      },
+      {
+        "question": "GPS 信号干扰会对航班追踪造成什么影响？",
+        "answer": "尽管飞机配备了冗余系统，飞行员也接受过训练以降低 GPS 干扰/压制带来的风险，但航班追踪数据仍可能受到影响。在受 GPS 干扰/压制影响的区域内，应答机发送的数据可能会出错，甚至导致 ADS-B 数据完全中断。Flightradar24 正持续改进数据采集与处理方法，以减轻 GPS 干扰/压制对航班追踪的影响。在条件允许的情况下，Flightradar24 会转用多点定位 (MLAT) 技术追踪遭遇 GPS 干扰/压制的飞机，从而摆脱对 ADS-B 位置报告的依赖，继续准确绘制飞机位置。"
+      }
+    ],
+    "accessibility": {
+      "prev": "上一个日期和时间",
+      "next": "下一个日期和时间",
+      "stop": "停止回放",
+      "start": "开始回放",
+      "select_date": "选择日期和时间"
+    }
+  }
+}

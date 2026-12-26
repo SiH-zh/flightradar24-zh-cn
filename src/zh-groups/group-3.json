@@ -1,0 +1,549 @@
+{
+  "filters": {
+    "title": "筛选器",
+    "tabs": {
+      "categories": "类别",
+      "custom": "自定义"
+    },
+    "new_filter": "新建筛选器",
+    "remaining": "剩余",
+    "hidden_conditions_short": "{count} 项隐藏",
+    "hidden_conditions": "{count} 个条件无法在此处显示或编辑，保存时会保留。 | {count} 个条件无法在此处显示或编辑，保存时会保留。",
+    "enable_filtering": "启用筛选",
+    "to_filter_by_aircraft_cat": "要按航空器类别筛选，请升级至银卡 (Silver)（10 个筛选器）、金卡 (Gold)（25 个）或商业版 (Business)（60 个）。",
+    "aircraft_categories": "航空器类别",
+    "deselect_all": "取消全选",
+    "select_all": "全选",
+    "or_visit_blog": "或访问我们的{link}，获取筛选器使用完整指南。",
+    "visit_blog": "访问我们的{link}，获取筛选器使用完整指南。",
+    "visit_blog_link": "博客",
+    "select_type_of_filter": [
+      "选择要添加的",
+      "筛选器类型。"
+    ],
+    "change_imported_filter": "保存前可以修改已导入筛选器的条件",
+    "save": "保存",
+    "save_filter": "保存筛选器",
+    "show_on_map": "在地图上显示",
+    "cancel": "取消",
+    "discard": "放弃",
+    "disable": "停用",
+    "close": "关闭",
+    "edit": "编辑",
+    "edit_with_name": "编辑 – {filter_name}",
+    "delete": "删除",
+    "filter_name": "筛选器名称",
+    "filter_name_error": "请填写筛选器名称",
+    "filter_min_length_name_error": "筛选器名称至少需要 3 个字符",
+    "characters_left": "个字符剩余",
+    "delete_filter": "删除筛选器",
+    "delete_filter_desc": "确定要删除 {filter} 吗？",
+    "want_to_clear": "清除更改",
+    "want_to_clear_desc": "确定要清除所做的更改吗？",
+    "want_to_save": "保存更改",
+    "want_to_save_desc": "如果未保存就返回上一页，更改将会丢失。",
+    "filter_with_category_active_title": "当前启用了包含类别条件的筛选器",
+    "filter_with_category_active_desc": "为避免筛选冲突，使用类别面板前请先停用当前筛选器，或编辑移除其中的类别条件。",
+    "invalid_route": "航线无效",
+    "invalid_route_reason": "必须至少指定一个{from}和一个{to}条件。",
+    "invalid_route_disclaimer": "如果返回上一页，当前航线筛选器的更改将会丢失。",
+    "filters_disabled_while_editing": "创建或编辑筛选器期间，当前启用的筛选器将暂时停用。",
+    "add": "添加",
+    "continue": "继续",
+    "types": {
+      "callsign": "呼号",
+      "registration": "注册号",
+      "squawk": "应答机代码",
+      "radar": "雷达",
+      "speed": "地速",
+      "altitude": "气压高度",
+      "age": "机龄"
+    },
+    "airports_in_country": "{country}的机场",
+    "add_filter_by_airline": "按航空公司添加筛选器",
+    "find_airline": "查找航空公司",
+    "enter_airline_name_or_icao_code": "输入航空公司名称或 ICAO 代码",
+    "enter_airline_name_or_icao_code_desc": "输入航空公司名称或 ICAO 代码。多个 ICAO 代码请用逗号分隔，例如 BAW, UAL，以筛选多家航空公司。",
+    "results": "条结果",
+    "cant_find_what_youre_looking_for": "找不到需要的内容？",
+    "most_popular_airlines": "最热门航空公司",
+    "try_most_popular_airlines": "试试查看最热门航空公司列表。",
+    "more": "更多",
+    "painted_as": "涂装所属",
+    "aircraft_painted_as": "航空器涂装所属",
+    "aircraft_painted_as_desc": "采用某航空公司涂装的飞机，但不一定由该航司实际运营，例如支线航司代飞干线航司航班。",
+    "operating_as": "实际承运",
+    "aircraft_operating_as": "航空器实际承运",
+    "aircraft_operating_as_desc": "使用某航空公司呼号执飞的飞机，但不一定归该航司所有，例如向其他航司租赁的飞机。",
+    "selected_airline": "已选航空公司",
+    "selected_aircraft": "已选机型",
+    "selected_airport": "已选机场",
+    "selected_route": "已选航线",
+    "selected_categoriesfilter": "已选类别",
+    "no_filters_saved": "你还没有保存任何筛选器",
+    "must_have_account": "需要登录账号才能解锁自定义筛选器功能",
+    "account_required": "使用筛选器需要登录账号。",
+    "create_account": "创建账号",
+    "already_have_account": "已有账号？{login}",
+    "login": "登录",
+    "add_filter_by_clicking": "点击下方的“添加筛选器”按钮以添加筛选器。",
+    "add_filter": "添加新筛选器",
+    "special": "特殊",
+    "selectively_unblocked": "选择性解封",
+    "clear": "清除",
+    "custom_fleet": "自定义机队",
+    "unblocked_fleet": "已解封机队",
+    "my_receivers": "接收机",
+    "limit_notice": {
+      "upgrade": "要添加超过 1 个筛选器，请升级至 {nextPlans} 方案。 | 要添加超过 {limit} 个筛选器，请升级至 {nextPlans} 方案。",
+      "upgrade_only_one_left": "要添加超过 1 个筛选器，请升级至 {nextPlans} 方案。 | 要添加超过 {limit} 个筛选器，请升级至 {nextPlans} 方案。",
+      "upgrade_restore_previous_filters": "要恢复之前的筛选器，请升级至 {nextPlans} 方案。 | 要恢复之前的筛选器，请升级至 {nextPlans} 方案。",
+      "reached": "已达到可用筛选器数量上限。如需添加更多筛选器，请先删除现有筛选器。"
+    },
+    "to_use_categories_filters": "要使用类别筛选器，请升级至付费方案。",
+    "to_use_advanced_filters": "要使用高级筛选器，请升级至付费方案。",
+    "add_advanced_filter": "添加高级筛选器",
+    "categories": {
+      "passenger": [
+        "客运航班",
+        "以载客为主要用途的商业航空器"
+      ],
+      "cargo": [
+        "货运航班",
+        "仅运载货物的航空器"
+      ],
+      "military_and_govt": [
+        "军用或政府航空器",
+        "由军队或政府机构运营的航空器"
+      ],
+      "business_jets": [
+        "公务机",
+        "较大型私人飞机，如湾流、庞巴迪和皮拉图斯"
+      ],
+      "general_aviation": [
+        "通用航空",
+        "非商业运输飞行，包括私人、医疗救护、航测、飞行训练和校验飞行航空器"
+      ],
+      "helicopter": [
+        "直升机",
+        "旋翼航空器"
+      ],
+      "lighter_than_air": [
+        "轻于空气航空器",
+        "包括各类充气飞艇在内的轻于空气航空器"
+      ],
+      "gliders": [
+        "滑翔机",
+        "无动力航空器"
+      ],
+      "drones": [
+        "无人机",
+        "从小型消费级无人机到大型无人机系统的无人驾驶航空器"
+      ],
+      "ground_vehicles": [
+        "地面车辆",
+        "配备应答机的车辆，如飞机牵引车、消防车和机场运行保障车"
+      ],
+      "other": [
+        "其他",
+        "Flightradar24 上未归入其他类别的航空器（如国际空间站、不明飞行物、圣诞老人等）"
+      ],
+      "non_categorized": [
+        "未分类",
+        "Flightradar24 数据库中尚未归入具体类别的航空器"
+      ]
+    },
+    "condition_types": {
+      "airline": "航空公司",
+      "aircraft": "机型",
+      "airport": "机场",
+      "route": "航线",
+      "categoriesfilter": "类别",
+      "advanced": "高级"
+    },
+    "show": {
+      "less": "收起",
+      "more": "展开其余 {count} 项"
+    },
+    "all_categories": "全部类别",
+    "new": "新",
+    "notifications": {
+      "filter_created": "已添加到筛选器。",
+      "filter_removed": "已从筛选器中移除",
+      "error_filter_created": "无法添加筛选器。",
+      "error_filter_updated": "无法更新筛选器。",
+      "error_filter_removed": "无法移除筛选器。",
+      "try_again": "请稍后重试。如果问题仍然存在，请",
+      "contact_support": "联系支持团队",
+      "no_aircraft_visible": "所有航空器类别均已停用，当前无可见航空器。",
+      "restore_categories": "恢复全部航空器类别",
+      "filters_disabled_while_editing": "创建或编辑筛选器期间，当前启用的筛选器将暂时停用。"
+    },
+    "hints": {
+      "callsign": "呼号可包含 3 至 8 位字母和数字组合。可在开头或结尾使用 * 匹配所有可能组合，例如 UAL1* 显示所有以 UAL1 开头的呼号，*123 显示所有以 123 结尾的呼号。多个呼号请用逗号分隔，例如 CPA847,BA55W。",
+      "registration": "注册号可包含 2 至 12 位字母和数字组合。可在开头或结尾使用 * 匹配所有可能组合，例如 M-* 显示所有以 M- 开头的注册号，*HV 显示所有以 HV 结尾的注册号。多个注册号请用逗号分隔，例如 D-AIHV,M-ILAN。",
+      "squawk": "应答机代码为 4 位 0 至 7 的数字，不含字母。多个应答机代码请用逗号分隔，例如 2000,7000。",
+      "radar": "雷达代码可包含 5 至 10 位字符（A-Z、0-9 和连字符 -）。多个雷达代码请用逗号分隔，例如 T-KJFK567,F-ESSB2。"
+    },
+    "errors": {
+      "callsign": "呼号可包含 3 至 8 位字母和数字组合。最多可添加 3 个不同值。",
+      "registration": "注册号可包含 2 至 12 位字母和数字组合。",
+      "squawk": "应答机代码为 4 位 0 至 7 的数字，不含字母。",
+      "radar": "雷达代码可包含 5 至 10 位字符（A-Z、0-9 和连字符 -）。",
+      "limit": "单个筛选器最多支持 100 个值，请另建筛选器。"
+    },
+    "add_filter_by_aircraft": "按机型添加筛选器",
+    "find_aircraft": "查找机型",
+    "enter_aircraft_name_or_icao_code": "输入机型 ICAO 代码",
+    "enter_aircraft_name_or_icao_code_desc": "输入 ICAO 代码或从下方列表中选择。筛选器现采用精确匹配，例如 C17 仅显示 C17，不再同时显示 C172。使用 * 字符可匹配部分 ICAO 代码，例如 B77* 匹配所有波音 777 系列机型。多个条目请用逗号分隔，例如 A35*,B789 可同时查看所有空客 A350 系列和波音 787-9。",
+    "most_popular_aircraft": "最热门机型",
+    "try_most_popular_aircraft": "试试查看最热门机型列表。",
+    "add_filter_by_airport": "按机场添加筛选器",
+    "find_airports": "查找机场",
+    "route_from": "出发地",
+    "route_to": "目的地",
+    "enter_airport_name_or_iata_code": "输入机场名称或 IATA 代码",
+    "enter_airport_name_or_iata_code_desc": "输入机场名称、IATA 代码或从下方列表中选择。多个机场请用逗号分隔，例如 JFK, ARN。",
+    "add_filter_by_route": "按航线添加筛选器",
+    "add_filter_by_category": "按类别添加筛选器",
+    "most_popular_airports": "最热门机场",
+    "try_most_popular_airports": "试试查看最热门机场列表。",
+    "country": "国家/地区",
+    "inbound": "进港",
+    "outbound": "出港",
+    "both": "全部",
+    "icao": "ICAO"
+  },
+  "widgets": {
+    "title": "小组件",
+    "settings": {
+      "airport_disruptions": "机场延误异常",
+      "airport_disruptions_desc": "查看取消航班最多、延误时间最长的前 10 个机场。",
+      "drag_n_drop_instructions": "点击此图标拖放小组件面板，调整它们在地图上的显示顺序",
+      "drag_n_drop": "拖放排序",
+      "already_added": "已添加",
+      "enable_widgets": "启用小组件",
+      "most_tracked_title": "最多追踪航班",
+      "most_tracked_desc": "查看其他 Flightradar24 用户当前正在追踪的前 10 个航班。",
+      "bookmarks_title": "书签",
+      "bookmarks_desc": "集中管理你收藏的航空器、航班、机场和位置。",
+      "last_clicked_title": "最近点击航班",
+      "last_clicked_desc": "查看你在网站上最近点击过的 10 个航班。",
+      "statistics_title": "统计",
+      "statistics_desc": "各数据源当前正在追踪的航空器数量",
+      "tweets_title": "最新推文",
+      "tweets_desc": "来自 Flightradar24 官方 Twitter 账号的最新推文",
+      "blog_title": "最新博客文章",
+      "blog_desc": "由行业专业人士撰写的最新博客文章链接，每次发布新文章时更新。"
+    },
+    "most_tracked_flights": {
+      "title": "最多追踪航班",
+      "help": "查看其他 Flightradar24 用户当前正在追踪的前 10 个航班。",
+      "no_callsign": "暂无"
+    },
+    "airport_disruptions": {
+      "title": "机场延误异常",
+      "help": "查看取消航班最多、延误时间最长的前 10 个机场。",
+      "good_traffic": "运行顺畅",
+      "minor_problems": "轻微异常，部分航班延误或少量取消。",
+      "major_problems": "严重异常，大面积长时间延误及多架航班取消。",
+      "weather_not_available": "当前天气信息暂不可用。",
+      "no_region": "暂无",
+      "variable": "风向不定",
+      "calm": "静风",
+      "disruption_map": "延误异常地图"
+    },
+    "bookmarks": {
+      "title": "书签",
+      "help": "集中管理你收藏的航空器、航班、机场和位置。",
+      "aircraft": {
+        "title": "航空器",
+        "flying": "飞行中",
+        "on_ground_at": "停场于 {airport}",
+        "status_na": "状态暂不可用"
+      },
+      "flights": {
+        "title": "航班",
+        "eta": "预计到达 {time}",
+        "not_tracked": "当前未被追踪"
+      },
+      "airports": {
+        "title": "机场",
+        "wind_calm": "静风",
+        "wind_variable": "风向不定",
+        "weather_not_available": "当前天气信息暂不可用"
+      },
+      "locations": {
+        "title": "位置"
+      },
+      "actions": {
+        "add_bookmark": "添加书签",
+        "reload": "重新加载"
+      },
+      "limit_notice": {
+        "upgrade": "要添加超过 1 个书签，请升级至 {nextPlans} 订阅。 | 要添加超过 {limit} 个书签，请升级至 {nextPlans} 订阅。",
+        "reached": "已达到 {limit} 个书签的上限。"
+      },
+      "plans": {
+        "basic": "免费版 (1)",
+        "silver": "银卡 (Silver) (10)",
+        "gold": "金卡 (Gold) (25)",
+        "business": "商业版 (Business) (60)"
+      },
+      "search": {
+        "select_what_to_bookmark": "选择要添加为书签的内容",
+        "already_added": "已添加",
+        "aircraft": "航空器",
+        "flight": "航班",
+        "airport": "机场",
+        "location": "位置",
+        "characters_left": "0 个字符剩余 | 剩余 1 个字符 | 剩余 {n} 个字符",
+        "locations_title": "新位置",
+        "locations_placeholder": "输入位置名称",
+        "locations_description": "将保存当前地图所在位置及缩放级别。",
+        "locations_submit": "将位置添加到书签",
+        "locations_error": "请输入位置名称",
+        "aircraft_title": "飞机注册号",
+        "aircraft_placeholder": "例如：D-AIHV",
+        "aircraft_error": "格式不正确或航空器不存在",
+        "flights_title": "航班号",
+        "flights_placeholder": "例如：SQ232 或 AM22",
+        "flights_error": "格式不正确或航班不存在",
+        "airports_title": "机场名称、IATA 或 ICAO 代码",
+        "airports_placeholder": "例如：London Heathrow 或 LHR",
+        "airports_error": "格式不正确或机场不存在"
+      },
+      "sort": {
+        "sort_by": "排序方式",
+        "edit": "编辑",
+        "save": "保存",
+        "aircraft_alphabetical": "注册号 A-Z",
+        "aircraft_last_added": "最近添加",
+        "aircraft_custom": "自定义",
+        "aircraft_status": "状态",
+        "flights_alphabetical": "A-Z",
+        "flights_last_added": "最近添加",
+        "flights_custom": "自定义",
+        "flights_status": "状态",
+        "airports_airport_name": "机场名称 A-Z",
+        "airports_iata_code": "IATA 代码 A-Z",
+        "airports_last_added": "最近添加",
+        "airports_custom": "自定义",
+        "locations_alphabetical": "A-Z",
+        "locations_last_added": "最近添加",
+        "locations_custom": "自定义"
+      },
+      "notifications": {
+        "bookmark_created": "已添加到书签",
+        "bookmark_removed": "已从书签中移除",
+        "error_bookmark_created": "无法添加书签。",
+        "error_bookmark_removed": "无法移除书签。",
+        "error_limit_reached_title": "已达到书签上限",
+        "error_limit_reached_body": "已达到 {limit} 个书签的上限。如需添加更多，请先删除其他书签。",
+        "try_again": "请稍后重试。如果问题仍然存在，请",
+        "contact_support": "联系支持团队",
+        "error_save_custom_sort": "无法保存自定义排序。"
+      },
+      "no_data": {
+        "aircraft": {
+          "title": "将航空器添加到书签",
+          "content": "点击下方的“添加书签”按钮，或在网站任意航班面板顶部点击星标图标即可添加。"
+        },
+        "flights": {
+          "title": "将航班添加到书签",
+          "content": "点击下方的“添加书签”按钮，或在网站任意航班面板顶部点击星标图标即可添加。"
+        },
+        "airports": {
+          "title": "将机场添加到书签",
+          "content": "点击下方的“添加书签”按钮，或在网站任意机场面板顶部点击星标图标即可添加。"
+        },
+        "locations": {
+          "title": "将位置添加到书签",
+          "content": "点击下方的“添加书签”按钮添加位置。将保存当前地图所在位置及缩放级别。"
+        }
+      },
+      "not_allowed": {
+        "content": "创建免费的 Flightradar24 账号可添加 1 个书签，或升级至 {nextPlans} 订阅以添加更多项目。"
+      }
+    },
+    "last_clicked": {
+      "title": "最近点击航班",
+      "help": "查看你在网站上最近点击过的 10 个航班。",
+      "no_flights": "暂无点击过的航班。",
+      "click_on_flight": "点击地图上的航班，即可在此小组件中查看最近点击的航班。",
+      "clear_list": "清空列表"
+    },
+    "statistics": {
+      "title": "统计",
+      "help": "各数据源当前正在追踪的航班数量。",
+      "help_playback": "指定日期和时间下各数据源追踪的航空器数量。",
+      "data_source": "数据源",
+      "view": "查看",
+      "global": "全球",
+      "total": "总计",
+      "daily_flight_tracking_statistics": "每日航班追踪统计",
+      "types": {
+        "adsb": "地面 ADS-B",
+        "mlat": "地面多点定位 (MLAT)",
+        "aireon": "星基 ADS-B",
+        "satellite": "星基 ADS-C",
+        "faa": "机场场面监视雷达 (ASDE-X)",
+        "uat": "UAT",
+        "aus": "澳大利亚官方雷达",
+        "spidertracks": "Spidertracks",
+        "flarm": "OGN/Flarm",
+        "estimated": "航迹估算",
+        "other_data_source": "其他"
+      }
+    },
+    "tweets": {
+      "title": "推文",
+      "more": "更多",
+      "follow_us": "在 Twitter 上关注我们"
+    },
+    "blog_posts": {
+      "title": "博客文章",
+      "more": "更多"
+    }
+  },
+  "views": {
+    "common": {
+      "link_separate_window": "链接将在新窗口中打开",
+      "filter": "筛选",
+      "errors": {
+        "loading_data": "发生错误，请重试。",
+        "something_went_wrong": "出错了",
+        "reload": "重新加载"
+      },
+      "settings": {
+        "columns_show_hide": "显示/隐藏列",
+        "columns": {
+          "icao": "ICAO 24位地址码",
+          "registration": "注册号",
+          "aircraft": "机型",
+          "callsign": "呼号",
+          "flight": "航班",
+          "from": "出发地",
+          "to": "目的地",
+          "fromTo": "出发地/目的地",
+          "altitude": "气压高度",
+          "speed": "速度",
+          "vspeed": "垂直速率",
+          "heading": "航向",
+          "squawk": "应答机代码",
+          "std": "计划起飞时间 (STD)",
+          "atd": "实际起飞时间 (ATD)",
+          "sta": "计划到达时间 (STA)",
+          "eta": "预计到达时间 (ETA)",
+          "progress": "进度",
+          "live": "",
+          "airline": "航空公司",
+          "schedule": "计划时间",
+          "scheduleStatus": "状态"
+        }
+      },
+      "tooltips": {
+        "min_2_columns": "每次至少显示两列。勾选或取消勾选相应列以修改偏好设置。",
+        "max_8_columns": "每次最多显示八列。勾选或取消勾选相应列以修改偏好设置。",
+        "columns": {
+          "icao": "ICAO 24位地址码",
+          "registration": "飞机注册号",
+          "aircraft": "机型",
+          "flight": "航班号",
+          "from": "始发地",
+          "to": "目的地",
+          "altitude": "气压高度",
+          "vspeed": "垂直速率",
+          "std": "计划起飞时间 (STD)",
+          "atd": "实际起飞时间 (ATD)",
+          "sta": "计划到达时间 (STA)",
+          "eta": "预计到达时间 (ETA)",
+          "progress": "航班进度",
+          "schedule": "计划时间"
+        },
+        "filter": "筛选",
+        "settings": "设置"
+      },
+      "columns": {
+        "icao": "24位地址",
+        "registration": "注册号",
+        "aircraft": "机型",
+        "callsign": "呼号",
+        "flight": "航班",
+        "from": "出发地",
+        "to": "目的地",
+        "altitude": "高度",
+        "fromTo": "出发/到达",
+        "speed": "速度",
+        "vspeed": "垂直速率",
+        "heading": "航向",
+        "squawk": "应答机代码",
+        "std": "计划起飞",
+        "atd": "实际起飞",
+        "sta": "计划到达",
+        "eta": "预计到达",
+        "progress": "进度",
+        "live": "",
+        "airline": "航空公司",
+        "schedule": "时间",
+        "scheduleStatus": "状态"
+      }
+    },
+    "listView": {
+      "title": "地图上的航空器",
+      "subtitle": "列表视图"
+    },
+    "fleetView": {
+      "subtitle": "机队视图",
+      "settings": {
+        "list": "航空器列表",
+        "live_flights_only": "仅实时航班",
+        "map": "地图",
+        "show_on_map": "在地图上显示",
+        "show_on_map_all": "全部航空器",
+        "show_on_map_highlight": "高亮显示机队",
+        "show_on_map_only": "仅显示机队"
+      }
+    },
+    "airportView": {
+      "title": "机场视图",
+      "departures": "出港",
+      "arrivals": "进港",
+      "settings": {
+        "mode": "视图",
+        "mode_arrivals_departures": "进港/出港",
+        "mode_arrivals": "进港",
+        "mode_departures": "出港",
+        "automatic_refresh": "自动刷新",
+        "automatic_refresh_off": "关闭",
+        "automatic_refresh_minutes": "{minutes} 分钟",
+        "map": "地图",
+        "default_zoom": "默认机场缩放级别",
+        "show_airport_flights": "仅显示该机场航班",
+        "airport_radius_circles": "机场距离参考圆",
+        "circles": "参考圆",
+        "circles_color": "参考圆颜色",
+        "circles_distance": "参考圆距离 (NM)",
+        "automatic_flight_shuffle": "航班自动轮播",
+        "shuffle": "轮播",
+        "shuffle_speed": "轮播速度",
+        "shuffle_speed_seconds": "{seconds} 秒"
+      },
+      "tooltips": {
+        "scroll_to_current_time": "滚动至当前时间"
+      },
+      "change_airport": "切换机场",
+      "flightScheduleStatus": {
+        "estimated_departure": "预计起飞 {time}",
+        "estimated_arrival": "预计到达 {time}",
+        "landed": "已降落 {time}",
+        "departed": "已起飞 {time}",
+        "unknown": "未知",
+        "canceled": "已取消",
+        "diverted": "已备降",
+        "scheduled": "计划 {time}",
+        "delayed": "延误 {time}"
+      }
+    }
+  }
+}

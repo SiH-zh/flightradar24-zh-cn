@@ -1,0 +1,609 @@
+{
+  "airport": {
+    "title": "Airports",
+    "center_map_on_airport": "Center map on airport",
+    "weather_not_available": "Weather is currently not available",
+    "results": {
+      "found_n": "no airport found  | 1 airport found  | {n} airports found"
+    },
+    "bookmarks": {
+      "add_airport": "Add {airport} airport to bookmarks",
+      "remove_airport": "Remove {airport} airport from bookmarks"
+    },
+    "actions": {
+      "arrivals": "Arrival board",
+      "departures": "Departure board",
+      "on_ground": "Aircraft on ground",
+      "more": "More",
+      "find_arriving_flight": "Find arriving flight",
+      "find_departing_flight": "Find departing flight",
+      "add_bookmark": "Add {airport} airport to bookmarks",
+      "remove_bookmark": "Remove {airport} airport from bookmarks",
+      "on_map": "Show on map"
+    },
+    "tabs": {
+      "general": "General",
+      "arrivals": "Arrivals",
+      "departures": "Departures",
+      "on_ground": "On ground",
+      "more": "More"
+    },
+    "header": {
+      "elev_short": "Elev. {elevation}"
+    },
+    "info": {
+      "terminal": "Terminal",
+      "gate": "Gate",
+      "baggage": "Baggage belt"
+    },
+    "weather": {
+      "conditions": "Conditions",
+      "temperature": "Temperature",
+      "wind": "Wind",
+      "cloudy": "Cloudy",
+      "clear": "Clear",
+      "calm": "Calm",
+      "variable": "Variable",
+      "sky_condition": {
+        "clear": "Clear",
+        "cloudy": "Cloudy",
+        "drizzle": "Drizzle",
+        "fog": "Fog",
+        "overcast": "Overcast",
+        "rain": "Rain",
+        "snow": "Snow",
+        "thunderstorm": "Thunderstorm",
+        "unknown": "Unknown"
+      }
+    },
+    "general": {
+      "more_weather_metar_title": "More weather & METAR",
+      "scheduled_flights": "Scheduled flights - next 7 days",
+      "flights": "flights",
+      "departures": "Departures",
+      "departures_tooltip": "Total number of scheduled flights in the next 7 days.",
+      "busiest_route": "Busiest route",
+      "busiest_route_tooltip": "The route with the most number of scheduled flights over the next 7 days.",
+      "airports_served": "Airports served",
+      "airports_served_tooltip": "Total number of destinations from this airport.",
+      "countries_served": "Countries served",
+      "countries_served_tooltip": "Total number of countries served from this airport.",
+      "complete_schedule": "Complete schedule and route map",
+      "runway_details_title": "Runway details",
+      "runway": "Runway",
+      "length": "Length",
+      "length_units": "m/ft",
+      "surface": "Surface",
+      "do_you_work_at_airport": "Do you work at an airport?",
+      "help_improve_ground_coverage": "Help us improve ground coverage",
+      "frequent_fliers_title": "Frequent fliers",
+      "air_pressure": "Air pressure",
+      "hpa": "hpa",
+      "dew_point": "Dew point",
+      "humidity": "Humidity",
+      "sunrise": "Sunrise",
+      "sunset": "Sunset",
+      "latest_metar": "Latest metar",
+      "earlier_metar": "Earlier METAR reports",
+      "read_reviews": "Read reviews",
+      "users_rated": "users have rated",
+      "frequent_fliers_desc": "Above are the myFlightradar24 users that have flown to/from {city} ({iata}) the most. A total of {totalTravelers} users have visited this airport.",
+      "start_logging_flights": "Start logging your flights",
+      "no_frequent_fliers": "No frequent fliers for this airport.",
+      "flier_flights_to_from": "flights to/from"
+    },
+    "common": {
+      "arrival_information": "Arrival information",
+      "departure_information": "Departure information",
+      "airline": "Airline",
+      "aircraft": "Aircraft",
+      "landed": "Landed",
+      "load_earlier_flights": "Earlier flights",
+      "load_later_flights": "Later flights",
+      "no_scheduled_flights": "No scheduled flights",
+      "view_full_day": "View full day"
+    },
+    "arrivals": {
+      "ambiguous": "* It is currently later at the arriving airport than the expected arrival time and we have not been able to confirm that the flight has landed. While this may indicate a delay, it may also be that the arrival information is not available or has not yet reached one of our data sources."
+    },
+    "departures": {
+      "ambiguous": "* It is currently later at the departing airport than the expected departure time and the flight is not yet active. While this may indicate a delay or cancellation, it may also be that the departure information is not available or has not yet reached one of our data sources."
+    },
+    "ground": {
+      "disclaimer": "Disclaimer: An aircraft will remain on the list until we can confirm that it has departed from the airport. Please note that the data could contain inaccuracies.",
+      "landed_as": "Landed as",
+      "no_aircraft_found": "No aircraft found"
+    },
+    "runway_type": {
+      "ASGR": "Asphalt/Grass",
+      "ASPH": "Asphalt",
+      "BITU": "Bituminous",
+      "BRCK": "Bricks",
+      "CLAY": "Clay",
+      "COAS": "Concrete/Asphalt",
+      "COGS": "Concrete/Grass",
+      "CONC": "Concrete",
+      "CORL": "Coral",
+      "DIRT": "Dirt",
+      "GRAS": "Grass",
+      "GRVL": "Gravel",
+      "ICE": "Ice",
+      "LATE": "Laterite",
+      "MACA": "Macadam",
+      "MATS": "Landing mat",
+      "META": "Metal",
+      "MIX": "Non Bituminous mix",
+      "OTHR": "Other",
+      "PAVD": "Paved",
+      "PSP": "Pierced Steel",
+      "SAND": "Sand",
+      "SELD": "Sealed",
+      "SILT": "Silt",
+      "SNOW": "Snow",
+      "SOIL": "Soil",
+      "STON": "Stone",
+      "TARM": "Tarmac",
+      "TRTD": "Treated",
+      "TURF": "Turf",
+      "UNKN": "Unknown",
+      "UNPV": "Unpaved",
+      "WATE": "Water"
+    }
+  },
+  "airport_panel": {
+    "graph": "graph",
+    "no_data_found": "No data found.",
+    "sections": {
+      "header": {
+        "timezone_local": "LT",
+        "timezone_utc_full": "Coordinated Universal Time",
+        "timezone_local_full": "Local airport time ({offset})"
+      },
+      "weather": {
+        "title": "More weather & METAR",
+        "data": {
+          "conditions": "Conditions",
+          "temperature": "Temperature",
+          "wind": "Wind",
+          "air_pressure": "Air pressure",
+          "dew_point": "Dew point",
+          "humidity": "Humidity",
+          "latest_metar": "Latest metar"
+        },
+        "metar_description": "METAR is a format that airports use for reporting weather information to pilots.",
+        "earlier_metar": "Earlier METAR reports"
+      },
+      "disruptions": {
+        "title": "Disruptions"
+      },
+      "events": {
+        "title": "Latest events",
+        "title_tooltip": "See historical takeoff and landing data for each airport, including airline, call sign, flight number, aircraft type, flight time. Plus, see the latest landings and takeoffs for your chosen airport. How far back you’re able to go depends on your subscription level.",
+        "landed": "Landings",
+        "takeoff": "Takeoffs",
+        "earlier": {
+          "landed": "Earlier landings",
+          "takeoff": "Earlier takeoffs"
+        },
+        "more": {
+          "landed": "More landings",
+          "takeoff": "More takeoffs"
+        },
+        "no_recent": {
+          "landed": "No recent landing events available.",
+          "takeoff": "No recent takeoff events available."
+        }
+      },
+      "statistics": {
+        "title": "Airport statistics",
+        "last_7_days": "Last 7 days",
+        "data": {
+          "airports_served": "Airports served",
+          "airports_served_tooltip": "Total number of destinations from this airport.",
+          "countries_served": "Countries served",
+          "countries_served_tooltip": "Total number of countries served from this airport.",
+          "busiest_routes": "Busiest routes",
+          "busiest_routes_tooltip": "The routes with the most number of scheduled flights over the last 7 days.",
+          "n_flights": "{count} flights",
+          "complete_schedule_and_route_map": "Complete schedule and route map"
+        },
+        "airport_movements": {
+          "title": "Airport movements",
+          "total": "Total",
+          "takeoffs": "Takeoffs",
+          "landings": "Landings"
+        },
+        "movements_per_day": {
+          "title": "Movements per day",
+          "date": "Date",
+          "total": "Total",
+          "takeoffs": "Takeoffs",
+          "landings": "Landings"
+        },
+        "runway_usage": {
+          "title": "Runway usage",
+          "runway": "Runway",
+          "total": "Total",
+          "takeoffs": "Takeoffs",
+          "landings": "Landings",
+          "description": "Runway usage statistics are only generated when the transponder signal can be received at a low altitude above the airport. If the transponder signal is low or bad, the runway data may be missing, incorrect or show as N/A."
+        }
+      },
+      "runways": {
+        "title": "Airport & runway details",
+        "airport_facts": "Airport facts",
+        "data": {
+          "airport_name": "Airport name",
+          "iata_code": "IATA code",
+          "icao_code": "ICAO code",
+          "faa_lid_code": "FAA LID code",
+          "state": "State",
+          "timezone": "Timezone",
+          "airport_elevation": "Airport elevation",
+          "sunrise": "Sunrise",
+          "sunset": "Sunset"
+        },
+        "airport_satellite_photo": "Airport satellite photo",
+        "runway_details": "Runway details",
+        "details": {
+          "runway": "Runway",
+          "length": "Length (m/ft)",
+          "surface": "Surface"
+        }
+      },
+      "travelers": {
+        "title": "Travelers"
+      }
+    },
+    "schedules": {
+      "no_flights_found": "No flights found",
+      "details": {
+        "arrival_information": "Arrival information",
+        "departure_information": "Departure information",
+        "arrivals_ambiguous": "It is currently later at the arriving airport than the expected arrival time and we have not been able to confirm that the flight has landed. While this may indicate a delay, it may also be that the arrival information is not available or has not yet reached one of our data sources.",
+        "departures_ambiguous": "It is currently later at the departing airport than the expected departure time and the flight is not yet active. While this may indicate a delay or cancellation, it may also be that the departure information is not available or has not yet reached one of our data sources.",
+        "scheduled_departure": "Scheduled departure",
+        "actual_departure": "Actual departure",
+        "scheduled_arrival": "Scheduled arrival",
+        "status": "Status",
+        "flight_time": "Flight time",
+        "equipment": "Equipment",
+        "callsign": "Callsign",
+        "flight": "Flight",
+        "airline": "Airline",
+        "aircraft": "Aircraft",
+        "category": "Category",
+        "departure_runway": "Departure runway",
+        "arrival_runway": "Arrival runway",
+        "terminal": "Terminal",
+        "gate": "Gate",
+        "baggage_belt": "Baggage belt",
+        "checkin": "Checkin"
+      },
+      "errors": {
+        "cannot_load_data": "Something went wrong, we couldn't load the data. Please, try again."
+      },
+      "onground": {
+        "airline": "Airline",
+        "aircraft": "Aircraft",
+        "landed": "Landed",
+        "landed_as": "Landed as {flight}",
+        "load_more": "Load more",
+        "disclaimer": "Disclaimer: An aircraft will remain on the list until we can confirm that it has departed from the airport. Please note that the data could contain inaccuracies."
+      }
+    },
+    "promos": {
+      "common": {
+        "cta_trial": "7 days free trial {'|'} Learn more",
+        "cta_upgrade": "Upgrade {'|'} Learn more"
+      },
+      "departures": {
+        "guest": "To get more than 12 hours of departures, please create a free account (24 hours) or upgrade to a Silver (36), Gold (48) or Business (72) plan.",
+        "basic": "To get more than 24 hours of departures, please upgrade to a Silver (36),  Gold (48) or Business (72) plan.",
+        "silver": "To get more than 36 hours of departures, please upgrade to a Gold (48) or Business (72) plan.",
+        "gold": "To get more than 48 hours of departures, please upgrade to a Business (72) plan.",
+        "limit": "You have reached the maximum number of hours for departures."
+      },
+      "arrivals": {
+        "guest": "To get more than 12 hours of arrivals, please create a free account (24 hours) or upgrade to a Silver (36), Gold (48) or Business (72) plan.",
+        "basic": "To get more than 24 hours of arrivals, please upgrade to a Silver (36),  Gold (48) or Business (72) plan.",
+        "silver": "To get more than 36 hours of arrivals, please upgrade to a Gold (48) or Business (72) plan.",
+        "gold": "To get more than 48 hours of arrivals, please upgrade to a Business (72) plan.",
+        "limit": "You have reached the maximum number of hours for arrivals."
+      },
+      "onground": {
+        "guest": "To get more than 1 hour of aircraft on ground history, please create a free account (2 hours) or upgrade to a Silver (7 days), Gold (30) or Business (90) plan.",
+        "basic": "To get more than 2 hours of aircraft on ground history, please upgrade to a Silver (7 days),  Gold (30) or Business (90) plan.",
+        "silver": "To get more than 7 days of aircraft on ground history, please upgrade to a Gold (30) or Business (90) plan.",
+        "gold": "To get more than 30 days of aircraft on ground history, please upgrade to a Business (90) plan.",
+        "limit": "You have reached the maximum number of hours for aircraft on ground history."
+      },
+      "latest_events": {
+        "description": "See the latest landings and takeoffs for your chosen airport.",
+        "subscription_requirements": "Latest events are available with a Silver (90 days), Gold (365) or Business (3 years) plan."
+      },
+      "movements_per_day": {
+        "description": "See the last 7 days of daily flight events for your chosen airport.",
+        "subscription_requirements": "Movements per day are available with a Gold or Business plan."
+      },
+      "runway_usage": {
+        "description": "See the last 7 days of total takeoffs and landings by runway for your chosen airport.",
+        "subscription_requirements": "Runway usage is available with a Gold or Business plan."
+      },
+      "runway_details": {
+        "description": "See detailed information about an airport and its runways.",
+        "subscription_requirements": "Airport & runway details are available with a Silver, Gold or Business plan."
+      }
+    },
+    "alerts": {
+      "most_disrupted": "#{rank} Most disrupted airport"
+    },
+    "media": {
+      "live_now": "Live now",
+      "dock_video": "Dock airport video",
+      "open_pip": "Open video in floating player",
+      "video_title_fallback": "Airport video"
+    },
+    "share": {
+      "x_text": "{code} on Flightradar24.com",
+      "x_hashtags": "flightradar24",
+      "email_subject": "{code} on Flightradar24",
+      "email_body": "{url}"
+    }
+  },
+  "airport_history": {
+    "title": "Airport flight history",
+    "airport": "Airport",
+    "date": "Date",
+    "name_city_or_code": "Airport name, city or code",
+    "no_flights_found": "No flights found.",
+    "button_label": "Airport flight history",
+    "details": {
+      "no_callsign": "N/A",
+      "airline": "Airline",
+      "flight": "Flight",
+      "equipment": "Equipment",
+      "callsign": "Call sign",
+      "aircraft": "Aircraft",
+      "departure_runway": "Departure Runway",
+      "arrival_runway": "Arrival Runway",
+      "flight_time": "Flight time",
+      "category": "Category"
+    },
+    "type": {
+      "arrivals": "Landings",
+      "departures": "Takeoffs"
+    },
+    "type_date": {
+      "landed": "LANDINGS - {date}",
+      "takeoff": "TAKEOFFS - {date}"
+    },
+    "actions": {
+      "select": "Select"
+    },
+    "share": {
+      "x_text": "{code} event history for {date} on Flightradar24.com",
+      "x_hashtags": "flightradar24",
+      "email_subject": "{code} event history for {date} on Flightradar24",
+      "email_body": "{url}"
+    },
+    "popup": {
+      "title": {
+        "upgrade": "Upgrade to see shared Airport flight history",
+        "invalid": "There's an issue with your shared link"
+      },
+      "message": {
+        "subscription": "Airport history is available with a {plans} plan.",
+        "upgrade": "To get more than {time} of Airport flight history, please upgrade to a {plans} plan.",
+        "invalid": "Please check with the sender and try again."
+      }
+    },
+    "calendar_limit": {
+      "message": "To get more than {time} of Airport flight history, please upgrade to a {plans} plan.",
+      "upgrade_to": "Upgrade to {plan}",
+      "reached": "You have reached the maximum number of days for Airport flight history."
+    },
+    "tooltips": {
+      "view_airport_history": "View airport arrival and departure history for a selected date"
+    },
+    "latest_events": {
+      "title": "Latest events",
+      "type": {
+        "landed": "Landings",
+        "takeoff": "Takeoffs"
+      },
+      "more": {
+        "landed": "More landings",
+        "takeoff": "More takeoffs"
+      },
+      "earlier": {
+        "landed": "Earlier landings",
+        "takeoff": "Earlier takeoffs"
+      },
+      "see_latest": "See the latest landings and takeoffs for your chosen airport.",
+      "needs_subscription": "Latest events are available with a {plans} plan.",
+      "no_recent": {
+        "landed": "No recent landing events available",
+        "takeoff": "No recent takeoff events available"
+      }
+    }
+  },
+  "airport_delay": {
+    "current_disruptions": "Current disruptions",
+    "average_delay": "Average delay",
+    "disruption_index": "Disruption index",
+    "arrivals_board": "Arrival board",
+    "departures_board": "Departure board",
+    "flight_disruptions": "Flight disruptions ({day})",
+    "flights_delayed": "Flights delayed",
+    "flights_canceled": "Flights canceled",
+    "disruption_tooltip": {
+      "desc": "The value between 0 and 5 is a balanced value that includes number of delayed flights, average delay and number of canceled flights. The higher number, the higher number of cancelations and/or delays.",
+      "trend_desc": "The arrows display the current disruption index trend.",
+      "availability_desc": "Disruption index is available for about 300 of the busiest airports.",
+      "good": "Good traffic flow",
+      "good_range": "0 - 1.9",
+      "average": "Minor problems with some delays or few cancellations.",
+      "average_range": "2.0 - 3.4",
+      "bad": "Major problems with long delays and several canceled flights.",
+      "bad_range": "3.5 - 5"
+    },
+    "current": "Current",
+    "more_disruptions": "More disruptions",
+    "days": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "tomorrow": "Tomorrow"
+    },
+    "flight_type": {
+      "total": "Total",
+      "arrivals": "Arrivals",
+      "departures": "Departures"
+    }
+  },
+  "disruptions": {
+    "title": "Airport disruption map",
+    "subtitle": "The most impacted airports",
+    "description": "View our {continent} airport disruption map and see the latest delay and cancellation information.",
+    "sort_by": "Sort by",
+    "continents": {
+      "worldwide": "Worldwide",
+      "europe": "Europe",
+      "asia": "Asia",
+      "north_america": "North America",
+      "south_america": "South America",
+      "africa": "Africa",
+      "oceania": "Oceania",
+      "antarctica": "Antarctica"
+    },
+    "period": {
+      "live": "Today (Live)",
+      "today": "Today (Total)",
+      "yesterday": "Yesterday",
+      "tomorrow": "Tomorrow"
+    },
+    "type": {
+      "arrivals": "Arrivals",
+      "departures": "Departures"
+    },
+    "explainer": {
+      "about_the_data": "About the data",
+      "value_between_0_and_5": "The value between 0 and 5 is a balanced value that includes the number of delayed flights, average delay, and number of canceled flights. The higher the value, the higher the number of cancelations and/or delays.",
+      "good_traffic_flow": "Good traffic flow.",
+      "minor_problems": "Minor problems with some delays or few cancellations.",
+      "major_problems": "Major problems with long delays and several canceled flights.",
+      "arrows_desc": "The arrows display the current disruption index trend.",
+      "availability_desc": "Disruption index is available for about 300 of the busiest airports."
+    },
+    "major_airports_experiencing": "Major airports experiencing",
+    "severe": "Major problems",
+    "medium": "Minor problems",
+    "minor": "Good traffic flow",
+    "in": "in",
+    "flight_disruptions": "flight disruptions",
+    "fr24_disruption_index": "Flightradar24 disruption index",
+    "disruption_index": "Disruption index",
+    "disruption_index_desc": "The value between 0 and 5 is a balanced value that includes number of delayed flights, average delay and number of canceled flights. The higher number, the higher number of cancelations and/or delays.",
+    "rank": "Rank",
+    "canceled_flights": "Canceled flights",
+    "delayed_flights": "Delayed flights",
+    "average_delay": "Average delay",
+    "airport_name": "Name",
+    "country": "Country",
+    "view_airport_on_map": "View airport on live map"
+  },
+  "gps_jamming": {
+    "title": "GPS jamming & interference map",
+    "description": "View a map of global GPS jamming and interference, provided by the latest aircraft GPS accuracy data and updated every 6 hours.",
+    "resolution": {
+      "title": "Resolution",
+      "hours": "{hours}hrs"
+    },
+    "picker": {
+      "date": "Date",
+      "time_utc": "Time (UTC)",
+      "title": "Select date",
+      "show": "Confirm",
+      "upgrade_text": "To get more than {time} of Playback history, please upgrade to a {plans} subscription.",
+      "upgrade_playback": "{value} playback"
+    },
+    "date": "Date",
+    "page": {
+      "title": "GPS jamming map",
+      "key": "Key",
+      "low_interference": "Low interference",
+      "high_interference": "High interference",
+      "errors": {
+        "api": {
+          "message": "Could not load the GPS jamming data.",
+          "will_retry": "Will retry in {time}.",
+          "retry": "Retry now."
+        },
+        "missing": {
+          "message": "Data is unavailable for the selected date."
+        },
+        "too_old": {
+          "message": "You are not allowed to see data older than {time}."
+        },
+        "unauthorized": {
+          "message": "To get more than {time} of Playback history, please upgrade to a {plans} subscription."
+        },
+        "out_of_bounds": {
+          "message": "No GPS jamming data is available before November 15, 2023."
+        }
+      },
+      "explainer": {
+        "about_the_data": "About the data",
+        "items_left": [
+          "ADS-B messages include position information from Global Navigation Satellite Systems (GNSS), like GPS, Galileo, GLONASS, BeiDou, etc.",
+          "It is not possible to directly measure GNSS interference, but we do calculate the NIC (Navigation integrity category) for ADS-B messages.",
+          "The NIC value encodes the quality and consistency of navigational data received by the aircraft."
+        ],
+        "items_right": [
+          "Poor NIC values alone might indicate a problem with an aircraft’s equipment or unfavorable positioning. However, when observed in multiple aircraft in close proximity during the same time frame, it suggests the presence of a radio signal interfering with normal GNSS operation."
+        ]
+      },
+      "from_to": "{from} - {to}"
+    },
+    "news": {
+      "title": "GPS jamming news"
+    },
+    "faqs": [
+      {
+        "question": "Why does GPS interference occur?",
+        "answer": "GPS interference occurs due to various factors such as electromagnetic radiation from nearby electronic devices, intentional jamming, atmospheric conditions, and solar activity. Electromagnetic interference from sources like radios, cell phones, or power lines can disrupt GPS signals, leading to inaccuracies or loss of connection. Intentional jamming, often used maliciously or by authorities in sensitive areas, emits signals that overpower GPS signals. Atmospheric conditions like ionospheric disturbances can distort signals as they pass through the Earth's atmosphere. Solar activity, particularly solar flares, can also affect GPS signals by generating charged particles that interfere with communication between satellites and receivers."
+      },
+      {
+        "question": "What is the difference between GPS jamming and GPS interference?",
+        "answer": "GPS jamming is the intentional transmission of signals to disrupt or block legitimate GPS signals. Conversely, GPS interference refers to unintentional disruptions caused by various factors such as electromagnetic radiation, atmospheric conditions, or solar activity. Unlike jamming, interference occurs inadvertently and can lead to inaccuracies or loss of GPS signal reception. Both phenomena pose challenges to GPS reliability and functionality, but their distinctions lie in their intent and origin."
+      },
+      {
+        "question": "What is the source of this data?",
+        "answer": "The GPS interference data is derived from NIC (navigation integrity category) values that we receive as part of the ADS-B protocol. We mark regions as affected if a significant number of flights in that area report lowered NIC values."
+      },
+      {
+        "question": "How often is this data updated?",
+        "answer": "We receive NICs with every ADS-B update and the data on this page is updated every 6 hours."
+      },
+      {
+        "question": "How does GPS jamming work?",
+        "answer": "GPS jamming works by transmitting radio frequency signals on the same frequencies used by GPS satellites. These signals overpower or interfere with legitimate GPS signals received by GPS receivers, rendering them unable to accurately determine their position, velocity, or time."
+      },
+      {
+        "question": "How does GPS interference impact aircraft?",
+        "answer": "GPS interference can significantly impact aircraft by compromising navigation and communication systems, posing safety risks. Aircraft rely heavily on GPS for precise positioning, route guidance, and situational awareness. Interference can disrupt GPS signals, leading to navigation errors, incorrect altitude readings, or loss of position accuracy. This can result in flight deviations, missed approaches, or potential collisions, especially in critical phases such as takeoff, landing, or during instrument approaches in low visibility conditions. Aircraft are equipped with redundant systems and pilots are trained for GPS disruption, but the GPS interference is still a growing concern."
+      },
+      {
+        "question": "How does GPS interference impact flight tracking?",
+        "answer": "While aircraft are equipped with redundant systems and pilots are trained to mitigate the dangers posed by GPS jamming, flight tracking data may suffer as a result. Data sent by the transponder in areas affected by GPS jamming may be erroneous or ADS-B data may stop entirely. Flightradar24 is working on methods of data collection and processing to mitigate the effects of GPS jamming on flight tracking. Where possible, Flightradar24 reverts to tracking aircraft experiencing GPS jamming with MLAT, allowing us to continue to properly plot the aircraft's position independent of the ADS-B position reports."
+      }
+    ],
+    "accessibility": {
+      "prev": "Previous date and time",
+      "next": "Next date and time",
+      "stop": "Stop playback",
+      "start": "Start playback",
+      "select_date": "Select date and time"
+    }
+  }
+}

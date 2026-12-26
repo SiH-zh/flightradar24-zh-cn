@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Flightradar24 专业中文汉化
 // @namespace    https://github.com/SiH-zh/flightradar24-zh-cn
-// @version      1.0.3
+// @version      1.0.4
 // @description  通过注入 Flightradar24 原生 vue-i18n 语言包实现专业民航术语精准汉化，杜绝机翻误译缩写，支持一键中英切换与自定义词典覆盖
 // @author       SiH-zh
 // @license      LicenseRef-MITNC-1.0
@@ -218,6 +218,33 @@
     navEnToZh = map;
   }
 
+  function createProtectedEnMessages(sourceObj) {
+    const backing = deepClone(sourceObj || {});
+    return new Proxy(backing, {
+      set(target, prop, value) {
+        if (
+          !isInternalI18nWrite &&
+          typeof prop === 'string' &&
+          value &&
+          typeof value === 'object' &&
+          !Array.isArray(value)
+        ) {
+          // 拦截 FR24 懒加载器 bn.global.messages.value['en'][ns] = c.default 直接属性赋值
+          origEn[prop] = deepClone(value);
+          rebuildZhCatalog();
+          if (currentLang === 'zh' && zhEn && zhEn[prop] !== undefined) {
+            target[prop] = deepClone(zhEn[prop]);
+            return true;
+          }
+          target[prop] = deepClone(origEn[prop]);
+          return true;
+        }
+        target[prop] = value;
+        return true;
+      }
+    });
+  }
+
   function applyOverrides(target, overrides) {
     const out = deepClone(target);
     for (const [k, v] of Object.entries(overrides || {})) {
@@ -419,12 +446,11 @@
     if (i18nGlobal && origEn && zhEn && rawSetLocaleMessage) {
       isInternalI18nWrite = true;
       try {
-        // 始终传递深拷贝，防止 vue-i18n 内部 mergeLocaleMessage 原地篡改缓存的 zhEn / origEn
-        if (currentLang === 'zh') {
-          rawSetLocaleMessage('en', deepClone(zhEn));
-        } else {
-          rawSetLocaleMessage('en', deepClone(origEn));
-        }
+        // 始终传入带 Proxy 保护的深拷贝对象：
+        // 1) 防止 vue-i18n 原地篡改缓存的 zhEn / origEn
+        // 2) 拦截 FR24 懒加载器直接执行 messages.value['en'][ns] = c.default 覆写中文
+        const payload = currentLang === 'zh' ? zhEn : origEn;
+        rawSetLocaleMessage('en', createProtectedEnMessages(payload));
       } finally {
         isInternalI18nWrite = false;
       }
@@ -643,10 +669,10 @@
         }
         origEn = deepClone(message);
         rebuildZhCatalog();
-        const payload = currentLang === 'zh' ? deepClone(zhEn) : deepClone(origEn);
+        const payload = currentLang === 'zh' ? zhEn : origEn;
         isInternalI18nWrite = true;
         try {
-          return rawSetLocaleMessage(locale, payload);
+          return rawSetLocaleMessage(locale, createProtectedEnMessages(payload));
         } finally {
           isInternalI18nWrite = false;
         }

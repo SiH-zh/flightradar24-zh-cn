@@ -2,6 +2,19 @@
 
 本项目遵循语义化版本号规则，全部版本均提供对应的发布包与 SHA-256 校验摘要。
 
+## [1.0.4] - 2026-12-26
+
+### 修复
+
+- 彻底修复「设置 → 显示（Visibility）」等懒加载模块仍会变回英文的问题：
+  - 真正根因：Flightradar24 在 `__modulepreload__` 中内置了覆盖 36 个模块的按需懒加载器（含 `settings`、`weather`、`filters`、`widgets`、`views`、`aircraft`、`airport` 等），触发时会动态加载 `en-*.js` 并直接执行 `bn.global.messages.value['en'][ns] = c.default`，完全绕过了 `mergeLocaleMessage` 与 `setLocaleMessage`。
+  - 修复：新增 `createProtectedEnMessages()`，为 `messages.value['en']` 包裹一层 `Proxy` 直接拦截所有命名空间属性赋值（同时保留 `mergeLocaleMessage` / `setLocaleMessage` 包装），在赋值发生瞬间将英文原版写入 `origEn`、中文模式下自动替换为中文译文（`target[prop] = deepClone(zhEn[prop])`），避免回流进 Vue 3 外层 Proxy 导致递归。
+
+### 验证
+
+- 在 Chrome 实装页面直接验证 `g.messages.value['__test_p']['settings'] = { title: 'Settings' }`（同时验证 `Object.defineProperty`），确认 Vue 3 响应式 `ref` 下 `Proxy` 拦截 100% 生效且无报错、无栈溢出。
+- 实测切换 `中 | EN` 与设置页签（`地图 → 显示 → 通用 → 显示`）均正常保持中文。
+
 ## [1.0.3] - 2026-12-26
 
 ### 修复

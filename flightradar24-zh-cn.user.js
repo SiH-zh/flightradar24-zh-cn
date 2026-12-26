@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Flightradar24 专业中文汉化
 // @namespace    https://github.com/SiH-zh/flightradar24-zh-cn
-// @version      1.0.2
+// @version      1.0.3
 // @description  通过注入 Flightradar24 原生 vue-i18n 语言包实现专业民航术语精准汉化，杜绝机翻误译缩写，支持一键中英切换与自定义词典覆盖
 // @author       SiH-zh
 // @license      LicenseRef-MITNC-1.0
@@ -107,6 +107,7 @@
   let i18nGlobal = null;
   let origEn = null;
   let zhEn = null;
+  let navEnToZh = null;
   let rawMergeLocaleMessage = null;
   let rawSetLocaleMessage = null;
   let isInternalI18nWrite = false;
@@ -197,6 +198,24 @@
 
   function rebuildZhCatalog() {
     zhEn = applyOverrides(deepMerge(origEn, ZH_MESSAGES), USER_CUSTOM_OVERRIDES);
+    // 自动从官方 navigation 节点生成英->中映射，用于修复侧边菜单及其折叠子菜单静态缓存未响应问题
+    const map = Object.create(null);
+    const enNav = origEn && origEn.navigation;
+    const zhNav = zhEn && zhEn.navigation;
+    if (enNav && zhNav && typeof enNav === 'object' && typeof zhNav === 'object') {
+      for (const k of Object.keys(enNav)) {
+        const ev = enNav[k];
+        const zv = zhNav[k];
+        if (typeof ev === 'string' && typeof zv === 'string') {
+          const et = ev.trim();
+          const zt = zv.trim();
+          if (et && zt && et !== zt) {
+            map[et] = zt;
+          }
+        }
+      }
+    }
+    navEnToZh = map;
   }
 
   function applyOverrides(target, overrides) {
@@ -245,6 +264,45 @@
     return false;
   }
 
+  function patchSideMenu() {
+    if (currentLang !== 'zh' || !navEnToZh) return;
+    const sideMenu = pageDoc.getElementById('aside-main-menu') || pageDoc.querySelector('[data-testid="sidemenu-content"]');
+    if (!sideMenu) return;
+    const walker = pageDoc.createTreeWalker(sideMenu, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.nodeType === 1) {
+        if (isInsideProtectedZone(node, SKIP_ATTR_TAGS)) continue;
+        for (const attr of PATCH_ATTRS) {
+          const val = node.getAttribute(attr);
+          if (!val) continue;
+          const trimmed = val.trim();
+          const zh = navEnToZh[trimmed];
+          if (zh) {
+            let map = origAttrs.get(node);
+            if (!map) { map = {}; origAttrs.set(node, map); }
+            if (!(attr in map)) map[attr] = val;
+            if (val !== zh) node.setAttribute(attr, zh);
+          }
+        }
+      } else if (node.nodeType === 3) {
+        const parent = node.parentElement;
+        if (!parent || isInsideProtectedZone(parent, SKIP_TEXT_TAGS)) continue;
+        const raw = node.nodeValue;
+        const trimmed = raw && raw.trim();
+        if (!trimmed) continue;
+        const zh = navEnToZh[trimmed];
+        if (zh) {
+          if (!origTextNodes.has(node)) {
+            origTextNodes.set(node, raw);
+          }
+          const replaced = raw.replace(trimmed, zh);
+          if (raw !== replaced) node.nodeValue = replaced;
+        }
+      }
+    }
+  }
+
   function patchDomNode(root) {
     if (!root || currentLang !== 'zh') return;
     const walker = pageDoc.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
@@ -280,6 +338,7 @@
         }
       }
     }
+    patchSideMenu();
   }
 
   function restoreDom() {

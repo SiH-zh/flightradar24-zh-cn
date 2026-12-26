@@ -2,7 +2,7 @@
 
 面向 [Flightradar24](https://www.flightradar24.com/) 网页端的专业中文汉化油猴脚本。通过直接注入页面原生的 `vue-i18n` 语言包，精准汉化全站 **92 个模块、5,020 条**界面词条，避免浏览器自带机翻把呼号、注册号、机型代码和航空缩写翻错。
 
-**当前版本：1.0.0** · **油猴脚本** · **MITNC-1.0**
+**当前版本：1.0.1** · **油猴脚本** · **MITNC-1.0**
 
 **[安装 / 更新脚本](https://raw.githubusercontent.com/SiH-zh/flightradar24-zh-cn/main/flightradar24-zh-cn.user.js)** · [打开 Flightradar24](https://www.flightradar24.com/) · [全部版本与发布包](https://github.com/SiH-zh/flightradar24-zh-cn/releases) · [反馈问题](https://github.com/SiH-zh/flightradar24-zh-cn/issues)
 
@@ -14,7 +14,7 @@
 - **全站 100% 词条覆盖**：完整涵盖主界面、顶部导航、搜索、航班详情侧边栏、机场面板、设置、天气、筛选器、小组件、回放、3D 视图、延误异常、GPS 干扰、航空数据库、接收机统计与账户订阅页面，共 **5,020 / 5,020** 条。
 - **零误译动态航空数据**：航班号（如 `NH271`）、呼号（如 `ANA271`）、注册号（如 `JA817A`）、机型代码（如 `B788`）、机场代码（如 `HND` / `PEK`）、飞行情报区代码（如 `RJJJ`）以及标准物理单位符号（`kts`、`ft`、`fpm`、`NM`、`km/h`、`m/s`）均原样保留。
 - **防二次机翻**：中文模式下自动为页面根节点添加 `translate="no"` 与 `notranslate`，防止 Chrome 自带翻译再次篡改术语。
-- **一键中英实时切换**：左下角提供极简 `中 / EN` 悬浮按钮，并在 Tampermonkey 菜单中提供「切换中文 / 英文」与「显示 / 隐藏悬浮切换按钮」，状态本地持久化。
+- **一键中英实时切换**：右上角世界协调时（`UTC`）左侧内嵌双段式 `中 | EN` 切换开关（中文时左侧「中」实心亮金选中，英文时整体转为素白低调态），并在 Tampermonkey 菜单中提供「切换中文 / 英文」与「显示 / 隐藏顶栏切换按钮」，状态本地持久化。
 - **定点 DOM 兜底**：额外覆盖 Google Maps 控件标签及搜索框占位符等非 `vue-i18n` 或运行时缓存属性文本，保证动态切换语言时同步还原与汉化。
 - **支持个人自定义词典**：在脚本顶部 `USER_CUSTOM_OVERRIDES` 对象中可直接覆写任意词条，优先级高于内置词库。
 
@@ -102,6 +102,7 @@ npm run release:prepare
 
 | 版本 | 说明 |
 | --- | --- |
+| [1.0.1](https://github.com/SiH-zh/flightradar24-zh-cn/releases/tag/v1.0.1) | 将中英切换开关移至右上角世界协调时（`UTC`）左侧，改为双段式 `中 | EN` 亮金选中 / 素白未选中样式 |
 | [1.0.0](https://github.com/SiH-zh/flightradar24-zh-cn/releases/tag/v1.0.0) | 首个正式版：基于原生 `vue-i18n` 注入 5,020 条校准民航中文词条，支持一键 `中 / EN` 切换、防二次机翻与自定义术语覆盖 |
 
 ## 相关文档与协议

@@ -412,11 +412,12 @@ const userscript = `// ==UserScript==
   }
 
   function scheduleDomPatch() {
-    if (currentLang !== 'zh' || domPatchScheduled) return;
+    if (domPatchScheduled) return;
     domPatchScheduled = true;
     const run = () => {
       domPatchScheduled = false;
-      if (pageDoc.body) patchDomNode(pageDoc.body);
+      ensureToggleBtnPosition();
+      if (currentLang === 'zh' && pageDoc.body) patchDomNode(pageDoc.body);
     };
     if (typeof requestAnimationFrame === 'function') {
       requestAnimationFrame(run);
@@ -428,7 +429,7 @@ const userscript = `// ==UserScript==
   function startDomObserver() {
     if (domObserver || !pageDoc.body) return;
     domObserver = new MutationObserver(() => {
-      if (currentLang === 'zh') scheduleDomPatch();
+      scheduleDomPatch();
     });
     domObserver.observe(pageDoc.body, {
       childList: true,
@@ -490,63 +491,159 @@ const userscript = `// ==UserScript==
     updateToggleBtn();
   }
 
+  let toggleParts = null;
+
+  function applyBtnPlacement(btn, inHeader) {
+    const base = [
+      'display:' + (btnVisible ? 'inline-flex' : 'none'),
+      'align-items:center',
+      'justify-content:center',
+      'height:28px',
+      'padding:2px',
+      'gap:2px',
+      'border-radius:9999px',
+      'font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif',
+      'line-height:1',
+      'cursor:pointer',
+      'user-select:none',
+      'white-space:nowrap',
+      'flex-shrink:0',
+      'pointer-events:auto',
+      'backdrop-filter:blur(6px)',
+      'box-sizing:border-box',
+      'transition:all 0.18s ease',
+    ];
+    if (inHeader) {
+      base.push('position:relative');
+      base.push('margin:0');
+    } else {
+      base.push('position:fixed');
+      base.push('top:12px');
+      base.push('right:16px');
+      base.push('z-index:2147483000');
+    }
+    btn.dataset.fr24Mode = inHeader ? 'header' : 'fixed';
+    btn.style.cssText = base.join(';');
+  }
+
   function updateToggleBtn() {
-    if (!toggleBtn) return;
+    if (!toggleBtn || !toggleParts) return;
     toggleBtn.style.display = btnVisible ? 'inline-flex' : 'none';
-    toggleBtn.textContent = currentLang === 'zh' ? '中 / EN' : 'EN / 中';
-    toggleBtn.title = currentLang === 'zh'
-      ? '当前：专业中文（点击切换英文）'
-      : '当前：English（点击切换中文）';
-    toggleBtn.style.borderColor = currentLang === 'zh'
-      ? 'rgba(245, 194, 66, 0.7)'
-      : 'rgba(148, 163, 184, 0.45)';
-    toggleBtn.style.color = currentLang === 'zh' ? '#f5c242' : '#e2e8f0';
+    const { zhSpan, enSpan } = toggleParts;
+    if (currentLang === 'zh') {
+      // 中文激活态：左侧“中”实心亮金选中滑块，右侧“EN”暗灰透明未选中
+      toggleBtn.style.background = 'rgba(15, 23, 42, 0.72)';
+      toggleBtn.style.border = '1px solid rgba(245, 194, 66, 0.75)';
+      toggleBtn.style.boxShadow = '0 0 10px rgba(245, 194, 66, 0.32)';
+      toggleBtn.title = '当前：专业中文（点击切换英文）';
+
+      zhSpan.style.padding = '0 9px';
+      zhSpan.style.background = '#f5c242';
+      zhSpan.style.color = '#111827';
+      zhSpan.style.fontSize = '12px';
+      zhSpan.style.fontWeight = '700';
+      zhSpan.style.boxShadow = '0 1px 4px rgba(0, 0, 0, 0.35)';
+
+      enSpan.style.padding = '0 8px';
+      enSpan.style.background = 'transparent';
+      enSpan.style.color = 'rgba(255, 255, 255, 0.45)';
+      enSpan.style.fontSize = '11px';
+      enSpan.style.fontWeight = '500';
+      enSpan.style.boxShadow = 'none';
+    } else {
+      // 英文未启用汉化态：整体素白低调，金色熄灭，“EN”纯白微底，“中”暗灰无底
+      toggleBtn.style.background = 'rgba(255, 255, 255, 0.08)';
+      toggleBtn.style.border = '1px solid rgba(255, 255, 255, 0.42)';
+      toggleBtn.style.boxShadow = 'none';
+      toggleBtn.title = '当前：English（点击切换中文）';
+
+      zhSpan.style.padding = '0 8px';
+      zhSpan.style.background = 'transparent';
+      zhSpan.style.color = 'rgba(255, 255, 255, 0.42)';
+      zhSpan.style.fontSize = '11px';
+      zhSpan.style.fontWeight = '400';
+      zhSpan.style.boxShadow = 'none';
+
+      enSpan.style.padding = '0 8px';
+      enSpan.style.background = 'rgba(255, 255, 255, 0.18)';
+      enSpan.style.color = '#ffffff';
+      enSpan.style.fontSize = '11px';
+      enSpan.style.fontWeight = '600';
+      enSpan.style.boxShadow = 'none';
+    }
+  }
+
+  function ensureToggleBtnPosition() {
+    if (!toggleBtn || !pageDoc.body) return;
+    const rightContainer = pageDoc.querySelector('[data-testid="header__right-elements"]');
+    if (rightContainer) {
+      const clockEl = rightContainer.querySelector('[data-testid="header__current-time"]');
+      const needsMove = toggleBtn.parentElement !== rightContainer ||
+        (clockEl && toggleBtn.nextElementSibling !== clockEl);
+      if (needsMove) {
+        applyBtnPlacement(toggleBtn, true);
+        if (clockEl) {
+          rightContainer.insertBefore(toggleBtn, clockEl);
+        } else {
+          rightContainer.prepend(toggleBtn);
+        }
+        updateToggleBtn();
+      } else if (toggleBtn.dataset.fr24Mode !== 'header') {
+        applyBtnPlacement(toggleBtn, true);
+        updateToggleBtn();
+      }
+    } else if (toggleBtn.parentElement !== pageDoc.body || toggleBtn.dataset.fr24Mode !== 'fixed') {
+      applyBtnPlacement(toggleBtn, false);
+      pageDoc.body.appendChild(toggleBtn);
+      updateToggleBtn();
+    }
   }
 
   function mountToggleBtn() {
-    if (toggleBtn || !pageDoc.body) return;
+    if (!pageDoc.body) return;
+    if (toggleBtn && toggleBtn.isConnected) {
+      ensureToggleBtnPosition();
+      return;
+    }
+    const existing = pageDoc.getElementById('fr24-zh-toggle-btn');
+    if (existing) existing.remove();
+
     const btn = pageDoc.createElement('button');
     btn.id = 'fr24-zh-toggle-btn';
     btn.type = 'button';
     btn.setAttribute('translate', 'no');
-    btn.style.cssText = [
-      'position:fixed',
-      'left:12px',
-      'bottom:28px',
-      'z-index:2147483000',
-      'display:inline-flex',
-      'align-items:center',
-      'justify-content:center',
-      'padding:4px 10px',
-      'border-radius:9999px',
-      'border:1px solid rgba(245,194,66,0.7)',
-      'background:rgba(15,23,42,0.82)',
-      'color:#f5c242',
-      'font-size:12px',
-      'font-weight:600',
-      'line-height:1.2',
-      'font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif',
-      'cursor:pointer',
-      'backdrop-filter:blur(6px)',
-      'box-shadow:0 2px 10px rgba(0,0,0,0.35)',
-      'user-select:none',
-      'transition:transform 0.15s ease,opacity 0.15s ease',
-      'opacity:0.88',
-    ].join(';');
-    btn.addEventListener('mouseenter', () => { btn.style.opacity = '1'; btn.style.transform = 'translateY(-1px)'; });
-    btn.addEventListener('mouseleave', () => { btn.style.opacity = '0.88'; btn.style.transform = 'none'; });
+
+    const segBase = 'display:inline-flex;align-items:center;justify-content:center;height:22px;border-radius:9999px;line-height:1;transition:all 0.18s ease;';
+    const zhSpan = pageDoc.createElement('span');
+    zhSpan.textContent = '中';
+    zhSpan.style.cssText = segBase;
+
+    const enSpan = pageDoc.createElement('span');
+    enSpan.textContent = 'EN';
+    enSpan.style.cssText = segBase;
+
+    btn.append(zhSpan, enSpan);
+    toggleParts = { zhSpan, enSpan };
+
+    btn.addEventListener('mouseenter', () => {
+      btn.style.filter = 'brightness(1.1)';
+    });
+    btn.addEventListener('mouseleave', () => {
+      btn.style.filter = 'none';
+    });
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
       applyLanguage(currentLang === 'zh' ? 'en' : 'zh');
     });
-    pageDoc.body.appendChild(btn);
+
     toggleBtn = btn;
+    ensureToggleBtnPosition();
     updateToggleBtn();
   }
 
   function registerMenus() {
     gmMenu('切换中文 / 英文', () => applyLanguage(currentLang === 'zh' ? 'en' : 'zh'));
-    gmMenu('显示 / 隐藏悬浮切换按钮', () => {
+    gmMenu('显示 / 隐藏顶栏切换按钮', () => {
       btnVisible = !btnVisible;
       gmSet(STORE_BTN_VISIBLE, btnVisible);
       updateToggleBtn();
